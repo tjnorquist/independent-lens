@@ -110,6 +110,116 @@
       "bucket": "timeless",
       "source": "Dallas Willard",
       "manual": true
+    },
+    "2ff811b400df23680066a0dc": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://www.democracynow.org/2026/11/23/bishop_barber_dem_elections"
+      ],
+      "guid": "",
+      "key": "c4022b23a214c4cd445dfa11",
+      "bucket": "journalism",
+      "source": "Amy Goodman",
+      "manual": true
+    },
+    "46770a7b7d08246728b8c84b": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://www.democracynow.org/2026/11/24/seattle_ice"
+      ],
+      "guid": "",
+      "key": "15f3e81bb32f220822cba251",
+      "bucket": "journalism",
+      "source": "Amy Goodman",
+      "manual": true
+    },
+    "fcff210ca3d2195b3753bbfa": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://www.youtube.com/watch?v=c8-_jwhr4ug"
+      ],
+      "guid": "",
+      "key": "20a59a4f3567b3c99b7f94c7",
+      "bucket": "journalism",
+      "source": "Krystal Ball and Saagar Enjeti",
+      "manual": true
+    },
+    "2f46acd93f3176ab78aba405": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://www.youtube.com/watch?v=XFYSy-gsBdQ"
+      ],
+      "guid": "",
+      "key": "35321de7925fe939c1f3ecc5",
+      "bucket": "original",
+      "source": "Peter Santenello",
+      "manual": true
+    },
+    "2674774471f6626ea693fb9d": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://www.youtube.com/watch?v=xmxKUwB8VFQ"
+      ],
+      "guid": "",
+      "key": "8b7c83cde2f8c533c6cc0dc7",
+      "bucket": "original",
+      "source": "Beau Miles",
+      "manual": true
+    },
+    "d2ec7baa088443cdcfadd794": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://www.hubermanlab.com/episode/rick-rubin-protocols-to-access-creative-energy-and-process"
+      ],
+      "guid": "",
+      "key": "af9cb3dca56578105b80553f",
+      "bucket": "original",
+      "source": "Rick Rubin",
+      "manual": true
+    },
+    "1b1a394f4136bc195de308da": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://www.youtube.com/watch?v=EvT5XS7j-Dc"
+      ],
+      "guid": "",
+      "key": "",
+      "bucket": "original",
+      "source": "Beau Miles",
+      "manual": true
+    },
+    "4666632e93f2155d1d7892ad": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://www.youtube.com/watch?v=HiujW50uZ84"
+      ],
+      "guid": "",
+      "key": "0e231ece23de286d470ff013",
+      "bucket": "timeless",
+      "source": "N.T. Wright",
+      "manual": true
+    },
+    "0a9a1b1e05f4478028f15093": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://www.youtube.com/watch?v=lsTzXI7cJGA"
+      ],
+      "guid": "",
+      "key": "121b0c0b0cd3c4809cb77d59",
+      "bucket": "timeless",
+      "source": "Timothy Keller",
+      "manual": true
+    },
+    "21f8b20b49a316b144d0482c": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://www.youtube.com/watch?v=77O9QfpC1Pg"
+      ],
+      "guid": "",
+      "key": "e9511dc05433c59199da3db1",
+      "bucket": "timeless",
+      "source": "Pete Enns",
+      "manual": true
     }
   },
   "active": {
@@ -279,6 +389,186 @@
       "format": "Archival essay",
       "id": "bd08625ab0f09119e5f3f39b",
       "addedOn": "2026-11-26",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "2ff811b400df23680066a0dc": {
+      "title": "William Barber on what Democrats should do after the midterms",
+      "author": "Amy Goodman",
+      "category": "The World Today",
+      "url": "https://www.democracynow.org/2026/11/23/bishop_barber_dem_elections",
+      "publishedAt": "2026-11-23",
+      "summary": "Barber argues that Democrats should put health care, wages, and the cost of war at the center of their agenda.",
+      "why": "It makes the policy choices behind the post-election debate concrete. A transcript is available.",
+      "kind": "reporting",
+      "archive": false,
+      "format": "Watch · Interview",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "2ff811b400df23680066a0dc",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "46770a7b7d08246728b8c84b": {
+      "title": "Families and advocates respond to an ICE arrest at Seattle’s airport",
+      "author": "Amy Goodman",
+      "category": "The World Today",
+      "url": "https://www.democracynow.org/2026/11/24/seattle_ice",
+      "publishedAt": "2026-11-24",
+      "summary": "Goodman speaks with people responding to a family’s detention by immigration officers at Seattle’s airport.",
+      "why": "It puts local voices next to a national policy debate. A transcript is available.",
+      "kind": "reporting",
+      "archive": false,
+      "format": "Watch · Reporting and interviews",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "46770a7b7d08246728b8c84b",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "fcff210ca3d2195b3753bbfa": {
+      "title": "Breaking Points considers the risk of fuel shortages",
+      "author": "Krystal Ball and Saagar Enjeti",
+      "category": "Outside the Mainstream",
+      "url": "https://www.youtube.com/watch?v=c8-_jwhr4ug",
+      "publishedAt": "2026-09-15",
+      "summary": "The hosts discuss warnings from oil executives and what a potential supply squeeze could mean.",
+      "why": "Watch it as an example of how commentators read a market warning, not as a current forecast.",
+      "kind": "reporting",
+      "archive": true,
+      "format": "Watch · Opinion",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "fcff210ca3d2195b3753bbfa",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "2f46acd93f3176ab78aba405": {
+      "title": "Inside America’s Forgotten Timber Country",
+      "author": "Peter Santenello",
+      "category": "Outside the Mainstream",
+      "url": "https://www.youtube.com/watch?v=XFYSy-gsBdQ",
+      "publishedAt": "2026-10-17",
+      "summary": "Santenello visits Washington’s Olympic Peninsula to hear how people describe a region shaped by logging.",
+      "why": "It shows how the same industry can shape a place’s work, identity, and sense of loss.",
+      "kind": "original",
+      "archive": true,
+      "format": "Watch · Community documentary",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "2f46acd93f3176ab78aba405",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "2674774471f6626ea693fb9d": {
+      "title": "Bad River: Kayaking Sydney’s Cooks River",
+      "author": "Beau Miles",
+      "category": "The World Today",
+      "url": "https://www.youtube.com/watch?v=xmxKUwB8VFQ",
+      "publishedAt": "2022-07-28",
+      "summary": "Miles follows the Cooks River by kayak to see what a city’s neglected waterway looks like from the water.",
+      "why": "It makes urban pollution visible at a human scale.",
+      "kind": "original",
+      "archive": true,
+      "format": "Watch · Documentary · 24 min",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "2674774471f6626ea693fb9d",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "d2ec7baa088443cdcfadd794": {
+      "title": "Rick Rubin on creative energy and process",
+      "author": "Rick Rubin",
+      "category": "Through the Artist's Eyes",
+      "url": "https://www.hubermanlab.com/episode/rick-rubin-protocols-to-access-creative-energy-and-process",
+      "publishedAt": "2023-12-25",
+      "summary": "Rubin and Andrew Huberman discuss practices for noticing ideas, protecting attention, and making creative work.",
+      "why": "An extended look at the habits behind Rubin’s work rather than a list of rules for making art.",
+      "kind": "original",
+      "archive": true,
+      "format": "Watch · Creative interview",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "d2ec7baa088443cdcfadd794",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "1b1a394f4136bc195de308da": {
+      "title": "A Mile an Hour",
+      "author": "Beau Miles",
+      "category": "The Art of Living",
+      "url": "https://www.youtube.com/watch?v=EvT5XS7j-Dc",
+      "publishedAt": "2018-08-18",
+      "summary": "Miles runs a mile every hour for a day, filling the time in between with odd jobs and experiments close to home.",
+      "why": "A funny, inventive case for treating an ordinary neighborhood as a place worth exploring.",
+      "kind": "original",
+      "archive": true,
+      "format": "Watch · Short film · 17 min",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "1b1a394f4136bc195de308da",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "4666632e93f2155d1d7892ad": {
+      "title": "The Revolutionary Resurrection",
+      "author": "N.T. Wright",
+      "category": "Faith and the Human Condition",
+      "url": "https://www.youtube.com/watch?v=HiujW50uZ84",
+      "publishedAt": "2024-07-08",
+      "summary": "Wright places the Christian claim about resurrection within the Jewish debate that appears in Acts.",
+      "why": "A short way into the historical and theological stakes of the passage.",
+      "kind": "timeless",
+      "archive": true,
+      "format": "Watch · Bible teaching",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "4666632e93f2155d1d7892ad",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "0a9a1b1e05f4478028f15093": {
+      "title": "The Prodigal Sons",
+      "author": "Timothy Keller",
+      "category": "Faith and the Human Condition",
+      "url": "https://www.youtube.com/watch?v=lsTzXI7cJGA",
+      "publishedAt": "2015-08-10",
+      "summary": "In this archived sermon, Keller reads Jesus’ parable through both brothers, not just the one who left.",
+      "why": "It asks what grace means for the rule-keeper as well as the rule-breaker.",
+      "kind": "timeless",
+      "archive": true,
+      "format": "Watch · Sermon",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "0a9a1b1e05f4478028f15093",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "21f8b20b49a316b144d0482c": {
+      "title": "A Whole Different Way of Reading Genesis",
+      "author": "Pete Enns",
+      "category": "Faith and the Human Condition",
+      "url": "https://www.youtube.com/watch?v=77O9QfpC1Pg",
+      "publishedAt": "2021-06-27",
+      "summary": "Enns discusses how reading Genesis in its ancient setting changes the questions readers bring to the book.",
+      "why": "A different approach to Scripture to compare with Wright’s historical teaching and Keller’s sermon.",
+      "kind": "timeless",
+      "archive": true,
+      "format": "Watch · Bible discussion",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "21f8b20b49a316b144d0482c",
       "expiresOn": "2026-11-29",
       "image": null,
       "imageCredit": null

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-11-26T13:58:00+00:00",
+  "updatedAt": "2026-11-26T16:04:00.354673+00:00",
   "editionDate": "2026-11-26",
   "reflection": {
     "title": "A Thought Worth Carrying",
@@ -112,6 +112,42 @@
       "imageCredit": null
     },
     {
+      "title": "Families and advocates respond to an ICE arrest at Seattle’s airport",
+      "author": "Amy Goodman",
+      "category": "The World Today",
+      "url": "https://www.democracynow.org/2026/11/24/seattle_ice",
+      "publishedAt": "2026-11-24",
+      "summary": "Goodman speaks with people responding to a family’s detention by immigration officers at Seattle’s airport.",
+      "why": "It puts local voices next to a national policy debate. A transcript is available.",
+      "kind": "reporting",
+      "archive": false,
+      "format": "Watch · Reporting and interviews",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "46770a7b7d08246728b8c84b",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "William Barber on what Democrats should do after the midterms",
+      "author": "Amy Goodman",
+      "category": "The World Today",
+      "url": "https://www.democracynow.org/2026/11/23/bishop_barber_dem_elections",
+      "publishedAt": "2026-11-23",
+      "summary": "Barber argues that Democrats should put health care, wages, and the cost of war at the center of their agenda.",
+      "why": "It makes the policy choices behind the post-election debate concrete. A transcript is available.",
+      "kind": "reporting",
+      "archive": false,
+      "format": "Watch · Interview",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "2ff811b400df23680066a0dc",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    {
       "title": "The Most Powerful Attitude You Can Take Toward Your Life and the Life of the World",
       "author": "Maria Popova",
       "category": "The Art of Living",
@@ -163,6 +199,150 @@
       "imageCredit": null
     },
     {
+      "title": "Inside America’s Forgotten Timber Country",
+      "author": "Peter Santenello",
+      "category": "Outside the Mainstream",
+      "url": "https://www.youtube.com/watch?v=XFYSy-gsBdQ",
+      "publishedAt": "2026-10-17",
+      "summary": "Santenello visits Washington’s Olympic Peninsula to hear how people describe a region shaped by logging.",
+      "why": "It shows how the same industry can shape a place’s work, identity, and sense of loss.",
+      "kind": "original",
+      "archive": true,
+      "format": "Watch · Community documentary",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "2f46acd93f3176ab78aba405",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "Breaking Points considers the risk of fuel shortages",
+      "author": "Krystal Ball and Saagar Enjeti",
+      "category": "Outside the Mainstream",
+      "url": "https://www.youtube.com/watch?v=c8-_jwhr4ug",
+      "publishedAt": "2026-09-15",
+      "summary": "The hosts discuss warnings from oil executives and what a potential supply squeeze could mean.",
+      "why": "Watch it as an example of how commentators read a market warning, not as a current forecast.",
+      "kind": "reporting",
+      "archive": true,
+      "format": "Watch · Opinion",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "fcff210ca3d2195b3753bbfa",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "The Revolutionary Resurrection",
+      "author": "N.T. Wright",
+      "category": "Faith and the Human Condition",
+      "url": "https://www.youtube.com/watch?v=HiujW50uZ84",
+      "publishedAt": "2024-07-08",
+      "summary": "Wright places the Christian claim about resurrection within the Jewish debate that appears in Acts.",
+      "why": "A short way into the historical and theological stakes of the passage.",
+      "kind": "timeless",
+      "archive": true,
+      "format": "Watch · Bible teaching",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "4666632e93f2155d1d7892ad",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "Rick Rubin on creative energy and process",
+      "author": "Rick Rubin",
+      "category": "Through the Artist's Eyes",
+      "url": "https://www.hubermanlab.com/episode/rick-rubin-protocols-to-access-creative-energy-and-process",
+      "publishedAt": "2023-12-25",
+      "summary": "Rubin and Andrew Huberman discuss practices for noticing ideas, protecting attention, and making creative work.",
+      "why": "An extended look at the habits behind Rubin’s work rather than a list of rules for making art.",
+      "kind": "original",
+      "archive": true,
+      "format": "Watch · Creative interview",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "d2ec7baa088443cdcfadd794",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "Bad River: Kayaking Sydney’s Cooks River",
+      "author": "Beau Miles",
+      "category": "The World Today",
+      "url": "https://www.youtube.com/watch?v=xmxKUwB8VFQ",
+      "publishedAt": "2022-07-28",
+      "summary": "Miles follows the Cooks River by kayak to see what a city’s neglected waterway looks like from the water.",
+      "why": "It makes urban pollution visible at a human scale.",
+      "kind": "original",
+      "archive": true,
+      "format": "Watch · Documentary · 24 min",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "2674774471f6626ea693fb9d",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "A Whole Different Way of Reading Genesis",
+      "author": "Pete Enns",
+      "category": "Faith and the Human Condition",
+      "url": "https://www.youtube.com/watch?v=77O9QfpC1Pg",
+      "publishedAt": "2021-06-27",
+      "summary": "Enns discusses how reading Genesis in its ancient setting changes the questions readers bring to the book.",
+      "why": "A different approach to Scripture to compare with Wright’s historical teaching and Keller’s sermon.",
+      "kind": "timeless",
+      "archive": true,
+      "format": "Watch · Bible discussion",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "21f8b20b49a316b144d0482c",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "A Mile an Hour",
+      "author": "Beau Miles",
+      "category": "The Art of Living",
+      "url": "https://www.youtube.com/watch?v=EvT5XS7j-Dc",
+      "publishedAt": "2018-08-18",
+      "summary": "Miles runs a mile every hour for a day, filling the time in between with odd jobs and experiments close to home.",
+      "why": "A funny, inventive case for treating an ordinary neighborhood as a place worth exploring.",
+      "kind": "original",
+      "archive": true,
+      "format": "Watch · Short film · 17 min",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "1b1a394f4136bc195de308da",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "The Prodigal Sons",
+      "author": "Timothy Keller",
+      "category": "Faith and the Human Condition",
+      "url": "https://www.youtube.com/watch?v=lsTzXI7cJGA",
+      "publishedAt": "2015-08-10",
+      "summary": "In this archived sermon, Keller reads Jesus’ parable through both brothers, not just the one who left.",
+      "why": "It asks what grace means for the rule-keeper as well as the rule-breaker.",
+      "kind": "timeless",
+      "archive": true,
+      "format": "Watch · Sermon",
+      "mediaType": "video",
+      "addedOn": "2026-11-26",
+      "id": "0a9a1b1e05f4478028f15093",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    {
       "title": "Spiritual Formation in Christ: A Perspective on What it is and How it Might be Done",
       "author": "Dallas Willard",
       "category": "Faith and the Human Condition",
@@ -181,16 +361,125 @@
     }
   ],
   "health": {
-    "mode": "seed-only",
-    "lastAttemptAt": null,
+    "mode": "online",
+    "lastAttemptAt": "2026-11-26T16:04:00.354673+00:00",
     "sourceCount": 52,
     "enabledSources": 9,
-    "failedSources": 0,
-    "activeArticles": 10,
-    "newToday": 10,
-    "sources": [],
+    "failedSources": 2,
+    "activeArticles": 20,
+    "newToday": 20,
+    "sources": [
+      {
+        "id": "maria-popova",
+        "name": "Maria Popova",
+        "feed": "https://www.themarginalian.org/feed/",
+        "status": "ok",
+        "eligible": 16,
+        "attempted": 4,
+        "verified": 4,
+        "excluded": {
+          "outside publication window": 3
+        }
+      },
+      {
+        "id": "ryan-holiday",
+        "name": "Ryan Holiday",
+        "feed": "https://ryanholiday.net/feed/",
+        "status": "ok",
+        "eligible": 2,
+        "attempted": 2,
+        "verified": 2,
+        "excluded": {
+          "outside publication window": 8
+        }
+      },
+      {
+        "id": "cory-doctorow",
+        "name": "Cory Doctorow",
+        "feed": "https://pluralistic.net/feed/",
+        "status": "source unavailable",
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
+        "excluded": {
+          "response too large": 1
+        }
+      },
+      {
+        "id": "tim-urban",
+        "name": "Tim Urban",
+        "feed": "https://waitbutwhy.com/feed",
+        "status": "ok",
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
+        "excluded": {
+          "outside publication window": 10
+        }
+      },
+      {
+        "id": "seth-godin",
+        "name": "Seth Godin",
+        "feed": "https://seths.blog/feed/",
+        "status": "ok",
+        "eligible": 9,
+        "attempted": 4,
+        "verified": 2,
+        "excluded": {
+          "substantive public article not established": 2
+        }
+      },
+      {
+        "id": "beau-miles",
+        "name": "Beau Miles",
+        "feed": "https://beaumiles.com/feed/",
+        "status": "ok",
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
+        "excluded": {
+          "outside publication window": 10
+        }
+      },
+      {
+        "id": "courtney-carver",
+        "name": "Courtney Carver",
+        "feed": "https://bemorewithless.com/feed/",
+        "status": "ok",
+        "eligible": 4,
+        "attempted": 4,
+        "verified": 4,
+        "excluded": {
+          "outside publication window": 6
+        }
+      },
+      {
+        "id": "philip-yancey",
+        "name": "Philip Yancey",
+        "feed": "https://philipyancey.com/feed/",
+        "status": "source unavailable",
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
+        "excluded": {
+          "robots.txt rate exceeds job window": 1
+        }
+      },
+      {
+        "id": "reasons-to-be-cheerful",
+        "name": "Reasons to be Cheerful",
+        "feed": "https://reasonstobecheerful.world/feed/",
+        "status": "ok",
+        "eligible": 4,
+        "attempted": 4,
+        "verified": 4,
+        "excluded": {
+          "outside publication window": 5
+        }
+      }
+    ],
     "withdrawn": {},
     "unconfirmedActive": {},
-    "status": "offline"
+    "status": "ok"
   }
 }
