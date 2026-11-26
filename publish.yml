@@ -1,0 +1,110 @@
+name: Publish the Independent Lens
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '0 6 * * *'
+      timezone: America/Chicago
+
+concurrency:
+  group: independent-lens-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    # Avoid paid minutes or spending commitments: this workflow runs on a public
+    # repository using standard Linux GitHub-hosted runners only.
+    if: github.event.repository.private == false && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - name: Check out the current default branch
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Test the build and editorial rules
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_*.py'
+          node --test tests/browser-core.test.mjs
+
+      - name: Curate today's edition
+        # A static design edit should not fetch again or race with the daily edition.
+        if: github.event_name != 'push'
+        run: |
+          python3 scripts/update_feed.py
+          python3 scripts/update_interests.py
+
+      - name: Prepare the first edition if needed
+        if: github.event_name == 'push'
+        run: |
+          if [ ! -f public/data/feed.json ] || [ ! -f data/history.json ]; then
+            python3 scripts/update_feed.py --offline
+          fi
+          python3 scripts/update_interests.py --offline
+
+      - name: Keep the durable deduplication ledger and edition
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git add data/history.json public/data
+          find data/interest-history -name "*.json" -print0 | xargs -0 -r git add --
+          if ! git diff --cached --quiet; then
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Publish Independent Lens edition"
+            git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
+          fi
+
+      - name: Record health in the workflow summary
+        if: always()
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+          file = Path("public/data/feed.json")
+          if not file.exists():
+              print("No edition artifact produced. See the failed build step.")
+              raise SystemExit(0)
+          feed = json.loads(file.read_text())
+          h = feed["health"]
+          print("## Independent Lens edition:", feed["editionDate"])
+          print(f"{h['newToday']} new · {h['activeArticles']} active · {h['failedSources']} failing / {h['enabledSources']} enabled feeds.")
+          print(f"Last successful verification: {feed['updatedAt'] or 'none'}")
+          print()
+          for s in h["sources"]:
+              name = s["name"].replace("\n", " ")
+              reasons = "; ".join(f"{k}: {v}" for k,v in s["excluded"].items()) or "none"
+              print(f"- {name}: {s['status']}; {s['verified']} new candidates verified; exclusions: {reasons}")
+          for reason,count in h.get("withdrawn", {}).items():
+              print(f"- Active articles withdrawn, {reason}: {count}")
+          PY
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload the public edition only
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: public/
+
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy the edition
+        uses: actions/deploy-pages@v4
+        id: deployment

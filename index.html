@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f0e6"><meta name="description" content="An independent reading magazine for curious minds. Curated essays, independent reporting and timeless perspectives.">
+<title>The Independent Lens</title>
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/lens.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./icons/lens-192.png"><link rel="stylesheet" href="./style.css"><script src="./app.mjs" type="module"></script>
+</head>
+<body>
+<a class="skip" href="#reading">Skip to reading</a>
+<header class="mast">
+  <div class="mast-inner"><a class="brand" href="./"><img src="./icons/lens.svg" width="33" height="33" alt=""> <span>The Independent Lens</span></a>
+  <nav aria-label="Magazine controls"><button id="saved-tab" class="pill" type="button" aria-pressed="false">Saved <span id="saved-count">0</span></button><button id="theme" aria-label="Switch to dark mode" class="round" type="button"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13a9 9 0 1 1-10-10c-.35.95-.53 1.96-.53 3a7.5 7.5 0 0 0 7.5 7.5c1.04 0 2.06-.18 3.03-.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></button></nav></div>
+</header>
+<main id="reading" tabindex="-1" class="wrap">
+<section class="cover" aria-label="The Independent Lens">
+<div class="cover-copy"><div class="eyebrow"><span></span> A journal for curious minds</div>
+<h1>The Independent <br><em>Lens.</em></h1>
+<p class="tagline">Think freely. Live authentically. Walk faithfully.</p></div>
+<div class="cover-illustration" aria-hidden="true"><img src="./icons/cover.svg" alt="" width="480" height="320"></div>
+</section>
+<section class="reflection" id="reflection" hidden aria-labelledby="reflection-title"><div class="reflection-label"><p class="eyebrow">Editor's note</p><h2 id="reflection-title">A Thought Worth Carrying</h2></div><p id="reflection-text"></p></section>
+<section class="reading" aria-labelledby="feed-title">
+<div class="section-title"><div><p class="eyebrow" id="feed-kicker">The reading room</p><h2 id="feed-title">The latest edition</h2></div><p class="updated" id="updated">Checking the edition…</p></div>
+<div class="interest-bar">
+  <div><p class="eyebrow">Your interests</p><p class="interest-hint" id="interest-hint">Switch editions or narrow the main magazine with a personal filter.</p></div>
+  <div class="interest-controls"><select id="interest" aria-label="Reading feed" aria-describedby="interest-hint"><option value="">Main edition</option></select><button class="pill" id="new-interest" type="button">Personal filter</button><button class="pill" id="edit-interest" type="button" hidden>Edit feed</button></div>
+</div>
+<div class="toolbar" role="search" aria-label="Find articles">
+<label class="search"><span class="sr">Search articles</span><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="query" type="search" placeholder="Search articles…" autocomplete="off"></label>
+<label><span class="sr">Category</span><select id="category" aria-label="Category"><option value="">All categories</option></select></label>
+<label><span class="sr">Author</span><select id="author" aria-label="Author"><option value="">All authors</option></select></label>
+</div>
+<p id="count" class="count" aria-live="polite"></p>
+<div id="cards" class="articles"></div>
+<noscript><p>Turn on JavaScript to read and bookmark the edition.</p></noscript>
+</section>
+</main>
+<footer class="wrap footer"><div><strong>The Independent Lens</strong><p>Original perspectives, thoughtfully curated.</p></div><button class="pill" id="install" type="button">Install on Android</button></footer>
+<dialog id="install-help"><h2>Add The Independent Lens</h2><p>In Chrome on Android, open the three-dot menu and choose <strong>Install and create shortcut</strong>, <strong>Install app</strong>, or <strong>Add to Home screen</strong>, depending on your Chrome version.</p><form method="dialog"><button class="pill">Done</button></form></dialog>
+<dialog id="interest-dialog" aria-labelledby="interest-title">
+<form id="interest-form">
+  <h2 id="interest-title">New interest feed</h2>
+  <p>Make a view of the magazine for one interest. Leave a field blank if it should not limit the feed.</p>
+  <label class="field">Feed name<input id="interest-name" required maxlength="55" placeholder="e.g. Creative practice"></label>
+  <fieldset><legend>Topics</legend><div id="interest-topics" class="subject-grid"></div></fieldset>
+  <label class="field">Authors <span>(comma-separated)</span><input id="interest-authors" maxlength="240" placeholder="e.g. Austin Kleon, Maria Popova"></label>
+  <label class="field">Include words or phrases <span>(any match, comma-separated)</span><input id="interest-include" maxlength="240" placeholder="e.g. painting, creative practice"></label>
+  <label class="field">Exclude words or phrases <span>(optional)</span><input id="interest-exclude" maxlength="240" placeholder="e.g. podcast, video"></label>
+  <p id="interest-error" role="alert" hidden></p>
+  <div class="dialog-actions"><button class="pill primary" type="submit">Save feed</button><button class="pill" id="cancel-interest" type="button">Cancel</button><button class="pill" id="delete-interest" type="button" hidden>Delete feed</button></div>
+</form>
+</dialog>
+</body></html>
