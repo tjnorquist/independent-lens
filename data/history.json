@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "seen": {
+    "dd87847a4f1e49d1923890e1": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://reasonstobecheerful.world/portland-urban-gleaners"
+      ],
+      "guid": "",
+      "key": "1ff83d027f8429890bbf6675",
+      "bucket": "journalism",
+      "source": "Hannah Wallace",
+      "manual": true
+    },
+    "d5313bcef84a33cf168b8ca9": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://seths.blog/2026/11/thats-on-me"
+      ],
+      "guid": "",
+      "key": "",
+      "bucket": "original",
+      "source": "Seth Godin",
+      "manual": true
+    },
+    "70719787e8efe75215eab931": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://www.democracynow.org/2026/11/25/abdelrahman_elgendy_national_book_award"
+      ],
+      "guid": "",
+      "key": "cee951572116bacdac86bc81",
+      "bucket": "journalism",
+      "source": "Amy Goodman",
+      "manual": true
+    },
+    "6e541a5c39de92cdf10231bf": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://pluralistic.net/2026/11/25/empire-state-strikes-back"
+      ],
+      "guid": "",
+      "key": "be81a30536f8fc3272966ad1",
+      "bucket": "original",
+      "source": "Cory Doctorow",
+      "manual": true
+    },
+    "bff8821254c0c955bec815bb": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://thecreativeindependent.com/people/artist-anne-libby-on-finding-what-youre-attracted-to"
+      ],
+      "guid": "",
+      "key": "4bd7481e93776d02bf3540eb",
+      "bucket": "original",
+      "source": "Samantha Ayson",
+      "manual": true
+    },
+    "655008c9ed0d273751f17d96": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://thecreativeindependent.com/people/multi-disciplinary-artist-and-filmmaker-shikeith-on-how-to-know-when-to-let-an-idea-go"
+      ],
+      "guid": "",
+      "key": "ae43d70dc5493d5d64aa4f78",
+      "bucket": "original",
+      "source": "Tara Fay Coleman",
+      "manual": true
+    },
+    "a886e4360b41d8920b3c087d": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://www.themarginalian.org/2026/11/22/richard-powers-advice"
+      ],
+      "guid": "",
+      "key": "81ef8012a9769055a211df6f",
+      "bucket": "original",
+      "source": "Maria Popova",
+      "manual": true
+    },
+    "0f12c094046eb14213dc6d93": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://austinkleon.substack.com/p/thanks-are-the-highest-form-of-thought"
+      ],
+      "guid": "",
+      "key": "49d36b9866efe9cf1c98eb9c",
+      "bucket": "original",
+      "source": "Austin Kleon",
+      "manual": true
+    },
+    "0509f9049467292f96a5af8a": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://www.desiringgod.org/interviews/are-my-prayers-selfish"
+      ],
+      "guid": "",
+      "key": "2953b4bc66e75c1c8f1d18bc",
+      "bucket": "original",
+      "source": "John Piper",
+      "manual": true
+    },
+    "bd08625ab0f09119e5f3f39b": {
+      "addedOn": "2026-11-26",
+      "aliases": [
+        "https://dwillard.org/resources/articles/spiritual-formation-in-christ-a-perspective-on-what-it-is-and-how-it-might-be-done"
+      ],
+      "guid": "",
+      "key": "4192eafa407595a2ad3504a3",
+      "bucket": "timeless",
+      "source": "Dallas Willard",
+      "manual": true
+    }
+  },
+  "active": {
+    "dd87847a4f1e49d1923890e1": {
+      "title": "The Portlanders Turning Rescued Food Into Restaurant-Quality Meals",
+      "author": "Hannah Wallace",
+      "category": "One Good Thing",
+      "url": "https://reasonstobecheerful.world/portland-urban-gleaners/",
+      "publishedAt": "2026-11-26",
+      "summary": "Wallace follows Portland’s Urban Gleaners as chefs turn donated surplus into prepared meals and volunteers distribute the food through neighborhood pantries.",
+      "why": "The reporting goes beyond the idea of food rescue to show who makes it work and how they move food into neighborhoods.",
+      "kind": "reporting",
+      "archive": false,
+      "format": "Solutions reporting",
+      "id": "dd87847a4f1e49d1923890e1",
+      "addedOn": "2026-11-26",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "d5313bcef84a33cf168b8ca9": {
+      "title": "“That’s on me”",
+      "author": "Seth Godin",
+      "category": "Business and Opportunity",
+      "url": "https://seths.blog/2026/11/thats-on-me/",
+      "publishedAt": "2026-11-26",
+      "summary": "Godin argues that convenience can steer us away from the work we meant to do. When the outcome matters, he suggests asking who has already worked out the harder route.",
+      "why": "A quick read before you decide which shortcut is saving time and which is lowering your standard.",
+      "kind": "original",
+      "archive": false,
+      "format": "Opinion",
+      "id": "d5313bcef84a33cf168b8ca9",
+      "addedOn": "2026-11-26",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "70719787e8efe75215eab931": {
+      "title": "“Huna”: Egyptian Author Abdelrahman ElGendy on Prison, National Book Award & Being Denied U.S. Visa",
+      "author": "Amy Goodman",
+      "category": "The World Today",
+      "url": "https://www.democracynow.org/2026/11/25/abdelrahman_elgendy_national_book_award",
+      "publishedAt": "2026-11-25",
+      "summary": "In this written interview transcript, ElGendy tells Goodman about writing after imprisonment in Egypt and missing the ceremony where his memoir won the National Book Award for nonfiction.",
+      "why": "Hear the author describe how his early writing reached readers and why an independent Egyptian newspaper matters to him.",
+      "kind": "reporting",
+      "archive": false,
+      "format": "Interview transcript",
+      "id": "70719787e8efe75215eab931",
+      "addedOn": "2026-11-26",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "6e541a5c39de92cdf10231bf": {
+      "title": "Pluralistic: New York vs auto-enshittification (25 Nov 2026)",
+      "author": "Cory Doctorow",
+      "category": "The Emerging World",
+      "url": "https://pluralistic.net/2026/11/25/empire-state-strikes-back/",
+      "publishedAt": "2026-11-25",
+      "summary": "Doctorow argues that repair rules for connected cars matter because manufacturers can use software to limit what owners and independent mechanics can do. He compares New York’s approach to connected cars with its earlier electronics repair law.",
+      "why": "The commentary links to specific bills, so you can read the proposals alongside the author’s argument.",
+      "kind": "original",
+      "archive": false,
+      "format": "Commentary",
+      "id": "6e541a5c39de92cdf10231bf",
+      "addedOn": "2026-11-26",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "bff8821254c0c955bec815bb": {
+      "title": "Artist Anne Libby on finding what you're attracted to",
+      "author": "Samantha Ayson",
+      "category": "Through the Artist's Eyes",
+      "url": "https://thecreativeindependent.com/people/artist-anne-libby-on-finding-what-youre-attracted-to/",
+      "publishedAt": "2026-11-25",
+      "summary": "Libby tells Ayson how motherhood and a changing schedule have altered her studio practice. She explains how experimenting with familiar objects, including window blinds, led to new ways of working with light.",
+      "why": "Good company for anyone trying to make room for creative work in a life that won’t stand still.",
+      "kind": "original",
+      "archive": false,
+      "format": "Artist interview",
+      "id": "bff8821254c0c955bec815bb",
+      "addedOn": "2026-11-26",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "655008c9ed0d273751f17d96": {
+      "title": "Multi-disciplinary artist and filmmaker Shikeith on how to know when to let an idea go",
+      "author": "Tara Fay Coleman",
+      "category": "Through the Artist's Eyes",
+      "url": "https://thecreativeindependent.com/people/multi-disciplinary-artist-and-filmmaker-shikeith-on-how-to-know-when-to-let-an-idea-go/",
+      "publishedAt": "2026-11-24",
+      "summary": "Shikeith tells Coleman why he shelved a documentary sequel and how time spent revising taught him to distinguish a project worth pursuing from one he was forcing.",
+      "why": "The unfinished film makes the advice concrete: not completing a piece can still teach you what your next piece needs.",
+      "kind": "original",
+      "archive": false,
+      "format": "Artist interview",
+      "id": "655008c9ed0d273751f17d96",
+      "addedOn": "2026-11-26",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "a886e4360b41d8920b3c087d": {
+      "title": "The Most Powerful Attitude You Can Take Toward Your Life and the Life of the World",
+      "author": "Maria Popova",
+      "category": "The Art of Living",
+      "url": "https://www.themarginalian.org/2026/11/22/richard-powers-advice/",
+      "publishedAt": "2026-11-22",
+      "summary": "Popova uses a letter by novelist Richard Powers to explore how small choices can matter even when the problems facing us feel immense. She contrasts open-ended discovery with online recommendations that reflect what we already like.",
+      "why": "It’s a good prompt to follow a curiosity you didn’t start the day with.",
+      "kind": "original",
+      "archive": false,
+      "format": "Essay",
+      "id": "a886e4360b41d8920b3c087d",
+      "addedOn": "2026-11-26",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "0f12c094046eb14213dc6d93": {
+      "title": "Thanks are the highest form of thought",
+      "author": "Austin Kleon",
+      "category": "The Art of Living",
+      "url": "https://austinkleon.substack.com/p/thanks-are-the-highest-form-of-thought",
+      "publishedAt": "2026-11-20",
+      "summary": "Kleon’s weekly letter shares a printable gratitude zine, a community food-bank event, and a set of creative recommendations spanning books, music and sketchbooks.",
+      "why": "The zine is an easy way to turn gratitude into something you can make and share at the table.",
+      "kind": "original",
+      "archive": false,
+      "format": "Newsletter",
+      "id": "0f12c094046eb14213dc6d93",
+      "addedOn": "2026-11-26",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "0509f9049467292f96a5af8a": {
+      "title": "Are My Prayers Selfish?",
+      "author": "John Piper",
+      "category": "Faith and the Human Condition",
+      "url": "https://www.desiringgod.org/interviews/are-my-prayers-selfish",
+      "publishedAt": "2026-11-19",
+      "summary": "In a written transcript of Ask Pastor John, Piper answers a reader who wonders whether asking God for something she wants is selfish. He distinguishes bringing desires to God honestly from insisting on a particular answer.",
+      "why": "It makes room for an honest prayer even when you’re not sure what the right outcome would be.",
+      "kind": "original",
+      "archive": false,
+      "format": "Teaching transcript",
+      "id": "0509f9049467292f96a5af8a",
+      "addedOn": "2026-11-26",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "bd08625ab0f09119e5f3f39b": {
+      "title": "Spiritual Formation in Christ: A Perspective on What it is and How it Might be Done",
+      "author": "Dallas Willard",
+      "category": "Faith and the Human Condition",
+      "url": "https://dwillard.org/resources/articles/spiritual-formation-in-christ-a-perspective-on-what-it-is-and-how-it-might-be-done",
+      "publishedAt": "2000-12-01",
+      "summary": "In this archival essay, Willard argues that Christian formation reaches beyond knowing doctrine or performing disciplines: it involves the gradual reshaping of the person in the likeness of Christ.",
+      "why": "It asks a question still worth sitting with: what have your ordinary habits been training you to love?",
+      "kind": "timeless",
+      "archive": true,
+      "format": "Archival essay",
+      "id": "bd08625ab0f09119e5f3f39b",
+      "addedOn": "2026-11-26",
+      "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    }
+  }
+}
