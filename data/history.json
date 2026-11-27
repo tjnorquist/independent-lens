@@ -220,6 +220,83 @@
       "bucket": "timeless",
       "source": "Pete Enns",
       "manual": true
+    },
+    "ea84bfb39e39f972e50ac0c1": {
+      "addedOn": "2026-11-27",
+      "aliases": [
+        "https://www.themarginalian.org/2026/11/26/donald-hall-the-third-thing"
+      ],
+      "guid": "maria-popova:https://www.themarginalian.org/?p=77719",
+      "key": "a5f39e4a8692be339991b9ae",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
+    },
+    "0c79be71a34ee5379eadbc88": {
+      "addedOn": "2026-11-27",
+      "aliases": [
+        "https://www.themarginalian.org/2026/11/26/nabokov-on-what-makes-a-good-reader"
+      ],
+      "guid": "maria-popova:http://www.brainpickings.org/?p=23915",
+      "key": "617418436230a1a694c6ebfc",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
+    },
+    "16b159022208bccfc1af1d24": {
+      "addedOn": "2026-11-27",
+      "aliases": [
+        "https://seths.blog/2026/11/different-rules-for-the-boss"
+      ],
+      "guid": "seth-godin:https://seths.blog/?p=57790",
+      "key": "66cbc6fcdee6e1705c819387",
+      "bucket": "original",
+      "source": "seth-godin",
+      "manual": false
+    },
+    "d1a7153aa9ad9083d1f84cf6": {
+      "addedOn": "2026-11-27",
+      "aliases": [
+        "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas"
+      ],
+      "guid": "reasons-to-be-cheerful:https://reasonstobecheerful.world/?p=29525",
+      "key": "b3e373b0fe260485b207d483",
+      "bucket": "journalism",
+      "source": "reasons-to-be-cheerful",
+      "manual": false
+    },
+    "e43b6886e6ced925a737a23b": {
+      "addedOn": "2026-11-27",
+      "aliases": [
+        "https://reasonstobecheerful.world/what-were-reading-walkable-utah-city"
+      ],
+      "guid": "reasons-to-be-cheerful:https://reasonstobecheerful.world/?p=29557",
+      "key": "bba21d6fd02693a3fbb7a120",
+      "bucket": "journalism",
+      "source": "reasons-to-be-cheerful",
+      "manual": false
+    },
+    "135c812bf9c82ce86a781246": {
+      "addedOn": "2026-11-27",
+      "aliases": [
+        "https://reasonstobecheerful.world/pontevedra-car-free-city"
+      ],
+      "guid": "reasons-to-be-cheerful:https://reasonstobecheerful.world/?p=29463",
+      "key": "6718ede04bed4b58faf96441",
+      "bucket": "journalism",
+      "source": "reasons-to-be-cheerful",
+      "manual": false
+    },
+    "88fe6adc4b53146199d12180": {
+      "addedOn": "2026-11-27",
+      "aliases": [
+        "https://reasonstobecheerful.world/montreal-harnessing-ocean-sounds-countering-traffic-noise"
+      ],
+      "guid": "reasons-to-be-cheerful:https://reasonstobecheerful.world/?p=29477",
+      "key": "e4759480e18eee7c9cd155db",
+      "bucket": "journalism",
+      "source": "reasons-to-be-cheerful",
+      "manual": false
     }
   },
   "active": {
@@ -570,6 +647,132 @@
       "addedOn": "2026-11-26",
       "id": "21f8b20b49a316b144d0482c",
       "expiresOn": "2026-11-29",
+      "image": null,
+      "imageCredit": null
+    },
+    "ea84bfb39e39f972e50ac0c1": {
+      "id": "ea84bfb39e39f972e50ac0c1",
+      "title": "The Third Thing: Poet Donald Hall on the Secret to Lasting Love",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/11/26/donald-hall-the-third-thing/",
+      "publishedAt": "2026-11-26T17:33:39+00:00",
+      "addedOn": "2026-11-27",
+      "expiresOn": "2026-11-30",
+      "summary": "Topics in the article: poetry, jane, pond.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "0c79be71a34ee5379eadbc88": {
+      "id": "0c79be71a34ee5379eadbc88",
+      "title": "Vladimir Nabokov on What Makes a Good Reader",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/11/26/nabokov-on-what-makes-a-good-reader/",
+      "publishedAt": "2026-11-27T04:31:33+00:00",
+      "addedOn": "2026-11-27",
+      "expiresOn": "2026-11-30",
+      "summary": "Topics in the article: book, painting, sense.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "16b159022208bccfc1af1d24": {
+      "id": "16b159022208bccfc1af1d24",
+      "title": "Different rules for the boss",
+      "author": "Seth Godin",
+      "source": "Seth Godin",
+      "category": "Business and Opportunity",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://seths.blog/2026/11/different-rules-for-the-boss/",
+      "publishedAt": "2026-11-24T10:03:00+00:00",
+      "addedOn": "2026-11-27",
+      "expiresOn": "2026-11-30",
+      "summary": "Topics in the article: kings, easier, subjects.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "d1a7153aa9ad9083d1f84cf6": {
+      "id": "d1a7153aa9ad9083d1f84cf6",
+      "title": "Making Peace With a Himalayan ‘Ghost’",
+      "author": "Geetanjali Krishna",
+      "source": "Reasons to be Cheerful",
+      "category": "One Good Thing",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
+      "publishedAt": "2026-11-27T08:00:59+00:00",
+      "addedOn": "2026-11-27",
+      "expiresOn": "2026-11-30",
+      "summary": "Topics in the article: snow, leopard, leopards.",
+      "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": null,
+      "imageCredit": null
+    },
+    "e43b6886e6ced925a737a23b": {
+      "id": "e43b6886e6ced925a737a23b",
+      "title": "What We’re Reading: Building a Walkable City From Scratch",
+      "author": "RTBC Staff",
+      "source": "Reasons to be Cheerful",
+      "category": "One Good Thing",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://reasonstobecheerful.world/what-were-reading-walkable-utah-city/",
+      "publishedAt": "2026-11-25T14:09:59+00:00",
+      "addedOn": "2026-11-27",
+      "expiresOn": "2026-11-30",
+      "summary": "Topics in the article: shared, states, bison.",
+      "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": null,
+      "imageCredit": null
+    },
+    "135c812bf9c82ce86a781246": {
+      "id": "135c812bf9c82ce86a781246",
+      "title": "The City That Kicked Out Cars Before It Was Cool",
+      "author": "Peter Yeung",
+      "source": "Reasons to be Cheerful",
+      "category": "One Good Thing",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://reasonstobecheerful.world/pontevedra-car-free-city/",
+      "publishedAt": "2026-11-23T08:00:33+00:00",
+      "addedOn": "2026-11-27",
+      "expiresOn": "2026-11-30",
+      "summary": "Topics in the article: pontevedra, cities, vehicles.",
+      "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": null,
+      "imageCredit": null
+    },
+    "88fe6adc4b53146199d12180": {
+      "id": "88fe6adc4b53146199d12180",
+      "title": "Montreal Is Harnessing Soothing Ocean Sounds to Combat Traffic Noise",
+      "author": "Peter Yeung",
+      "source": "Reasons to be Cheerful",
+      "category": "One Good Thing",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://reasonstobecheerful.world/montreal-harnessing-ocean-sounds-countering-traffic-noise/",
+      "publishedAt": "2026-11-20T08:00:05+00:00",
+      "addedOn": "2026-11-27",
+      "expiresOn": "2026-11-30",
+      "summary": "Topics in the article: sound, space, madelinots.",
+      "why": "Read the original account and assess its evidence and perspective for yourself.",
       "image": null,
       "imageCredit": null
     }
