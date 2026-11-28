@@ -1,10 +1,46 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-11-27T13:02:24.528473+00:00",
-  "editionDate": "2026-11-27",
+  "updatedAt": "2026-11-28T12:51:01.767984+00:00",
+  "editionDate": "2026-11-28",
   "reflection": null,
   "articles": [
+    {
+      "id": "59019c31549bf9daafa99a36",
+      "title": "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/11/27/dark-wood-margaret-wise-brown-ofra-amit/",
+      "publishedAt": "2026-11-28T04:47:12+00:00",
+      "addedOn": "2026-11-28",
+      "expiresOn": "2026-12-01",
+      "summary": "Topics in the article: michael, love, book.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "id": "cb5ef62b5e0e87228d87fa88",
+      "title": "The Pain in You and the God in You: Carl Jung on the Relationship Between Psychological Suffering and Creativity",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/11/27/carl-jung-neurosis-creativity/",
+      "publishedAt": "2026-11-27T21:51:07+00:00",
+      "addedOn": "2026-11-28",
+      "expiresOn": "2026-12-01",
+      "summary": "Topics in the article: creative, neurosis, question.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
     {
       "id": "d1a7153aa9ad9083d1f84cf6",
       "title": "Making Peace With a Himalayan ‘Ghost’",
@@ -484,12 +520,12 @@
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-11-27T13:02:24.528473+00:00",
+    "lastAttemptAt": "2026-11-28T12:51:01.767984+00:00",
     "sourceCount": 52,
     "enabledSources": 9,
     "failedSources": 4,
-    "activeArticles": 27,
-    "newToday": 7,
+    "activeArticles": 29,
+    "newToday": 2,
     "sources": [
       {
         "id": "maria-popova",
@@ -500,7 +536,7 @@
         "attempted": 4,
         "verified": 4,
         "excluded": {
-          "outside publication window": 3
+          "outside publication window": 1
         }
       },
       {
@@ -544,11 +580,11 @@
         "name": "Seth Godin",
         "feed": "https://seths.blog/feed/",
         "status": "ok",
-        "eligible": 9,
+        "eligible": 8,
         "attempted": 4,
-        "verified": 1,
+        "verified": 0,
         "excluded": {
-          "substantive public article not established": 3
+          "substantive public article not established": 4
         }
       },
       {
@@ -584,7 +620,7 @@
         "attempted": 0,
         "verified": 0,
         "excluded": {
-          "robots.txt rate exceeds job window": 1
+          "HTTP 415": 1
         }
       },
       {
@@ -592,11 +628,11 @@
         "name": "Reasons to be Cheerful",
         "feed": "https://reasonstobecheerful.world/feed/",
         "status": "ok",
-        "eligible": 4,
-        "attempted": 4,
-        "verified": 4,
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
-          "outside publication window": 5
+          "outside publication window": 6
         }
       }
     ],
