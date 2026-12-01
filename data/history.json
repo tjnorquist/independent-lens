@@ -396,45 +396,64 @@
       "bucket": "original",
       "source": "courtney-carver",
       "manual": false
+    },
+    "eda2766a9254fc3b9a1caa73": {
+      "addedOn": "2026-12-01",
+      "aliases": [
+        "https://www.themarginalian.org/2026/11/30/and-there-was-light-jacques-lusseyran"
+      ],
+      "guid": "maria-popova:https://www.themarginalian.org/?p=80862",
+      "key": "528c64d293642310898eabfb",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
+    },
+    "d0ce648e4adf6d19c691f954": {
+      "addedOn": "2026-12-01",
+      "aliases": [
+        "https://bemorewithless.com/simple-holidays"
+      ],
+      "guid": "courtney-carver:https://bemorewithless.com/?p=125187",
+      "key": "cab37bdfd33bf76c08f8728f",
+      "bucket": "original",
+      "source": "courtney-carver",
+      "manual": false
+    },
+    "baab7f138a7aa776380dc88d": {
+      "addedOn": "2026-12-01",
+      "aliases": [
+        "https://www.themarginalian.org/2026/11/30/rose-macaulay-personal-pleasures"
+      ],
+      "guid": "maria-popova:https://www.themarginalian.org/?p=82640",
+      "key": "401a02a0de340f4a968d8a7a",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
+    },
+    "7f6a7c8cf8f2fc0dc82dfdcf": {
+      "addedOn": "2026-12-01",
+      "aliases": [
+        "https://reasonstobecheerful.world/heat-insurance-india-workers"
+      ],
+      "guid": "reasons-to-be-cheerful:https://reasonstobecheerful.world/?p=29597",
+      "key": "31122706aa95cc0c11523cb3",
+      "bucket": "journalism",
+      "source": "reasons-to-be-cheerful",
+      "manual": false
+    },
+    "372268e4db4e3f78daeb90fc": {
+      "addedOn": "2026-12-01",
+      "aliases": [
+        "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs"
+      ],
+      "guid": "reasons-to-be-cheerful:https://reasonstobecheerful.world/?p=29582",
+      "key": "36be40c68a812dbd1b714f22",
+      "bucket": "journalism",
+      "source": "reasons-to-be-cheerful",
+      "manual": false
     }
   },
   "active": {
-    "cb5ef62b5e0e87228d87fa88": {
-      "id": "cb5ef62b5e0e87228d87fa88",
-      "title": "The Pain in You and the God in You: Carl Jung on the Relationship Between Psychological Suffering and Creativity",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/11/27/carl-jung-neurosis-creativity/",
-      "publishedAt": "2026-11-27T21:51:07+00:00",
-      "addedOn": "2026-11-28",
-      "expiresOn": "2026-12-01",
-      "summary": "Topics in the article: creative, neurosis, question.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    "59019c31549bf9daafa99a36": {
-      "id": "59019c31549bf9daafa99a36",
-      "title": "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/11/27/dark-wood-margaret-wise-brown-ofra-amit/",
-      "publishedAt": "2026-11-28T04:47:12+00:00",
-      "addedOn": "2026-11-28",
-      "expiresOn": "2026-12-01",
-      "summary": "Topics in the article: michael, love, book.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
     "b98648388bb176317e3ad6ae": {
       "id": "b98648388bb176317e3ad6ae",
       "title": "Nobel-Winning Biochemist Gerty Cori on the Single Most Important Element of a Meaningful Life",
@@ -558,6 +577,96 @@
       "expiresOn": "2026-12-03",
       "summary": "Topics in the article: book, libro, life.",
       "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "eda2766a9254fc3b9a1caa73": {
+      "id": "eda2766a9254fc3b9a1caa73",
+      "title": "How to See the Light: A Blind Hero of the French Resistance on Contacting the Heart of Life",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/11/30/and-there-was-light-jacques-lusseyran/",
+      "publishedAt": "2026-11-30T14:39:02+00:00",
+      "addedOn": "2026-12-01",
+      "expiresOn": "2026-12-04",
+      "summary": "Topics in the article: world, lusseyran, came.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "d0ce648e4adf6d19c691f954": {
+      "id": "d0ce648e4adf6d19c691f954",
+      "title": "How to Enjoy the Holidays: 10 Tips for Reducing Stress and Increasing Joy",
+      "author": "Tammy Strobel",
+      "source": "Courtney Carver",
+      "category": "The Art of Living",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://bemorewithless.com/simple-holidays/",
+      "publishedAt": "2026-11-30T23:30:00+00:00",
+      "addedOn": "2026-12-01",
+      "expiresOn": "2026-12-04",
+      "summary": "Topics in the article: holiday, loved, ones.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "baab7f138a7aa776380dc88d": {
+      "id": "baab7f138a7aa776380dc88d",
+      "title": "The Pleasure of Being Left Alone",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/11/30/rose-macaulay-personal-pleasures/",
+      "publishedAt": "2026-12-01T03:15:06+00:00",
+      "addedOn": "2026-12-01",
+      "expiresOn": "2026-12-04",
+      "summary": "Topics in the article: book, books, peace.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "7f6a7c8cf8f2fc0dc82dfdcf": {
+      "id": "7f6a7c8cf8f2fc0dc82dfdcf",
+      "title": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
+      "author": "Geetanjali Krishna",
+      "source": "Reasons to be Cheerful",
+      "category": "One Good Thing",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
+      "publishedAt": "2026-12-01T08:00:51+00:00",
+      "addedOn": "2026-12-01",
+      "expiresOn": "2026-12-04",
+      "summary": "Topics in the article: members, payouts, sewa.",
+      "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": null,
+      "imageCredit": null
+    },
+    "372268e4db4e3f78daeb90fc": {
+      "id": "372268e4db4e3f78daeb90fc",
+      "title": "Uber Drivers Are Flocking to EVs",
+      "author": "Julian Spector",
+      "source": "Reasons to be Cheerful",
+      "category": "One Good Thing",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/",
+      "publishedAt": "2026-11-30T14:58:47+00:00",
+      "addedOn": "2026-12-01",
+      "expiresOn": "2026-12-04",
+      "summary": "Topics in the article: percent, electric, canada.",
+      "why": "Read the original account and assess its evidence and perspective for yourself.",
       "image": null,
       "imageCredit": null
     }
