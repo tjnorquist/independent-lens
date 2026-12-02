@@ -451,45 +451,31 @@
       "bucket": "journalism",
       "source": "reasons-to-be-cheerful",
       "manual": false
+    },
+    "373f5b9827f6562c9db43e63": {
+      "addedOn": "2026-12-02",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/01/traversal-blue"
+      ],
+      "guid": "maria-popova:https://www.themarginalian.org/?p=86783",
+      "key": "35d1ead126161fb94b701c7c",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
+    },
+    "176b479225eafe0f86169d8b": {
+      "addedOn": "2026-12-02",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/01/the-art-of-solitude-stephen-batchelor"
+      ],
+      "guid": "maria-popova:https://www.brainpickings.org/?p=74583",
+      "key": "f42a0df36a6a852e5db8a315",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
     }
   },
   "active": {
-    "b98648388bb176317e3ad6ae": {
-      "id": "b98648388bb176317e3ad6ae",
-      "title": "Nobel-Winning Biochemist Gerty Cori on the Single Most Important Element of a Meaningful Life",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/11/27/gerty-cori-this-i-believe/",
-      "publishedAt": "2026-11-27T18:26:56+00:00",
-      "addedOn": "2026-11-29",
-      "expiresOn": "2026-12-02",
-      "summary": "Topics in the article: running, human, science.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    "a0bfb887b6dbeb76eacdf7d9": {
-      "id": "a0bfb887b6dbeb76eacdf7d9",
-      "title": "The Paradox of “Finding Yourself”",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/11/25/robert-penn-warren-democracy-poetry-finding-yourself/",
-      "publishedAt": "2026-11-25T23:15:57+00:00",
-      "addedOn": "2026-11-29",
-      "expiresOn": "2026-12-02",
-      "summary": "Topics in the article: self, poetry, life.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
     "f73988146fba697cf515eb47": {
       "id": "f73988146fba697cf515eb47",
       "title": "emotional minimalism and 8 simple habits for better mornings",
@@ -667,6 +653,42 @@
       "expiresOn": "2026-12-04",
       "summary": "Topics in the article: percent, electric, canada.",
       "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": null,
+      "imageCredit": null
+    },
+    "373f5b9827f6562c9db43e63": {
+      "id": "373f5b9827f6562c9db43e63",
+      "title": "How Blue Is Blue: The Color of Wonder and the Chemical Code of Creation",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/01/traversal-blue/",
+      "publishedAt": "2026-12-01T21:31:57+00:00",
+      "addedOn": "2026-12-02",
+      "expiresOn": "2026-12-05",
+      "summary": "Topics in the article: light, portion, pigment.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "176b479225eafe0f86169d8b": {
+      "id": "176b479225eafe0f86169d8b",
+      "title": "The Art of Solitude: Buddhist Scholar and Teacher Stephen Batchelor on Contemplative Practice and Creativity",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/01/the-art-of-solitude-stephen-batchelor/",
+      "publishedAt": "2026-12-02T04:11:30+00:00",
+      "addedOn": "2026-12-02",
+      "expiresOn": "2026-12-05",
+      "summary": "Topics in the article: life, yourself, alone.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
       "image": null,
       "imageCredit": null
     }
