@@ -1,10 +1,82 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-03T13:58:01.373655+00:00",
-  "editionDate": "2026-12-03",
+  "updatedAt": "2026-12-04T13:10:22.765963+00:00",
+  "editionDate": "2026-12-04",
   "reflection": null,
   "articles": [
+    {
+      "id": "c4eb3551287d650008c081f9",
+      "title": "Compared to…",
+      "author": "Seth Godin",
+      "source": "Seth Godin",
+      "category": "Business and Opportunity",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://seths.blog/2026/12/compared-to-2/",
+      "publishedAt": "2026-12-04T10:03:00+00:00",
+      "addedOn": "2026-12-04",
+      "expiresOn": "2026-12-07",
+      "summary": "Topics in the article: minutes, lyft, five.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "id": "722b66b4d515439550e8dcf2",
+      "title": "The Spark: Dreaming Up Communal New Year’s Resolutions",
+      "author": "Kaja Šeruga",
+      "source": "Reasons to be Cheerful",
+      "category": "One Good Thing",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
+      "publishedAt": "2026-12-04T08:00:11+00:00",
+      "addedOn": "2026-12-04",
+      "expiresOn": "2026-12-07",
+      "summary": "Topics in the article: trees, loftis, local.",
+      "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "id": "522d2c9da3ab10f0171afa8c",
+      "title": "What It’s Like to Be an Owl",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/03/owls-auditory-map/",
+      "publishedAt": "2026-12-03T14:51:42+00:00",
+      "addedOn": "2026-12-04",
+      "expiresOn": "2026-12-07",
+      "summary": "Topics in the article: brain, sound, owls.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "id": "a2f1e61a5a2eaab5f43f464d",
+      "title": "Gravity and Other Substances: A Breathtaking Visual Poem about How to Hold Your Happiness and How to Bear Your Dreams",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/11/30/gravity-and-other-substances/",
+      "publishedAt": "2026-11-30T21:28:55+00:00",
+      "addedOn": "2026-12-04",
+      "expiresOn": "2026-12-07",
+      "summary": "Topics in the article: notion, lives, reality.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
     {
       "id": "8d64a5fcfe7cda6804367082",
       "title": "What does it want?",
@@ -237,99 +309,27 @@
       "expiresOn": "2026-12-05",
       "image": null,
       "imageCredit": null
-    },
-    {
-      "id": "7f6a7c8cf8f2fc0dc82dfdcf",
-      "title": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
-      "author": "Geetanjali Krishna",
-      "source": "Reasons to be Cheerful",
-      "category": "One Good Thing",
-      "kind": "journalism",
-      "format": "Reporting",
-      "archive": false,
-      "url": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
-      "publishedAt": "2026-12-01T08:00:51+00:00",
-      "addedOn": "2026-12-01",
-      "expiresOn": "2026-12-04",
-      "summary": "Topics in the article: members, payouts, sewa.",
-      "why": "Read the original account and assess its evidence and perspective for yourself.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "id": "d0ce648e4adf6d19c691f954",
-      "title": "How to Enjoy the Holidays: 10 Tips for Reducing Stress and Increasing Joy",
-      "author": "Tammy Strobel",
-      "source": "Courtney Carver",
-      "category": "The Art of Living",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://bemorewithless.com/simple-holidays/",
-      "publishedAt": "2026-11-30T23:30:00+00:00",
-      "addedOn": "2026-12-01",
-      "expiresOn": "2026-12-04",
-      "summary": "Topics in the article: holiday, loved, ones.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "id": "372268e4db4e3f78daeb90fc",
-      "title": "Uber Drivers Are Flocking to EVs",
-      "author": "Julian Spector",
-      "source": "Reasons to be Cheerful",
-      "category": "One Good Thing",
-      "kind": "journalism",
-      "format": "Reporting",
-      "archive": false,
-      "url": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/",
-      "publishedAt": "2026-11-30T14:58:47+00:00",
-      "addedOn": "2026-12-01",
-      "expiresOn": "2026-12-04",
-      "summary": "Topics in the article: percent, electric, canada.",
-      "why": "Read the original account and assess its evidence and perspective for yourself.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "id": "eda2766a9254fc3b9a1caa73",
-      "title": "How to See the Light: A Blind Hero of the French Resistance on Contacting the Heart of Life",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/11/30/and-there-was-light-jacques-lusseyran/",
-      "publishedAt": "2026-11-30T14:39:02+00:00",
-      "addedOn": "2026-12-01",
-      "expiresOn": "2026-12-04",
-      "summary": "Topics in the article: world, lusseyran, came.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
     }
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-03T13:58:01.373655+00:00",
+    "lastAttemptAt": "2026-12-04T13:10:22.765963+00:00",
     "sourceCount": 52,
     "enabledSources": 9,
     "failedSources": 2,
     "activeArticles": 17,
-    "newToday": 7,
+    "newToday": 4,
     "sources": [
       {
         "id": "maria-popova",
         "name": "Maria Popova",
         "feed": "https://www.themarginalian.org/feed/",
         "status": "ok",
-        "eligible": 5,
-        "attempted": 4,
-        "verified": 4,
+        "eligible": 3,
+        "attempted": 3,
+        "verified": 3,
         "excluded": {
-          "outside publication window": 4
+          "outside publication window": 5
         }
       },
       {
@@ -337,9 +337,9 @@
         "name": "Ryan Holiday",
         "feed": "https://ryanholiday.net/feed/",
         "status": "ok",
-        "eligible": 1,
-        "attempted": 1,
-        "verified": 1,
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
           "outside publication window": 8
         }
@@ -373,7 +373,7 @@
         "name": "Seth Godin",
         "feed": "https://seths.blog/feed/",
         "status": "ok",
-        "eligible": 9,
+        "eligible": 8,
         "attempted": 4,
         "verified": 1,
         "excluded": {
@@ -397,11 +397,11 @@
         "name": "Courtney Carver",
         "feed": "https://bemorewithless.com/feed/",
         "status": "ok",
-        "eligible": 1,
-        "attempted": 1,
-        "verified": 1,
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
-          "outside publication window": 6
+          "outside publication window": 7
         }
       },
       {
@@ -421,17 +421,15 @@
         "name": "Reasons to be Cheerful",
         "feed": "https://reasonstobecheerful.world/feed/",
         "status": "ok",
-        "eligible": 2,
-        "attempted": 2,
-        "verified": 2,
+        "eligible": 1,
+        "attempted": 1,
+        "verified": 1,
         "excluded": {
           "outside publication window": 4
         }
       }
     ],
-    "withdrawn": {
-      "article link moved": 1
-    },
+    "withdrawn": {},
     "unconfirmedActive": {},
     "status": "ok"
   }
