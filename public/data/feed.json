@@ -1,10 +1,28 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-04T13:10:22.765963+00:00",
-  "editionDate": "2026-12-04",
+  "updatedAt": "2026-12-05T12:52:34.011795+00:00",
+  "editionDate": "2026-12-05",
   "reflection": null,
   "articles": [
+    {
+      "id": "99b5662ff2de841c997de53c",
+      "title": "low or no spend holiday gifts + a slow December playlist",
+      "author": "Courtney Carver",
+      "source": "Courtney Carver",
+      "category": "The Art of Living",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://bemorewithless.com/weekend-favorites-december-5-2026/",
+      "publishedAt": "2026-12-04T23:46:58+00:00",
+      "addedOn": "2026-12-05",
+      "expiresOn": "2026-12-08",
+      "summary": "Topics in the article: best, weekend, declutter.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
     {
       "id": "c4eb3551287d650008c081f9",
       "title": "Compared to…",
@@ -202,134 +220,27 @@
       "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
       "image": null,
       "imageCredit": null
-    },
-    {
-      "id": "176b479225eafe0f86169d8b",
-      "title": "The Art of Solitude: Buddhist Scholar and Teacher Stephen Batchelor on Contemplative Practice and Creativity",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/01/the-art-of-solitude-stephen-batchelor/",
-      "publishedAt": "2026-12-02T04:11:30+00:00",
-      "addedOn": "2026-12-02",
-      "expiresOn": "2026-12-05",
-      "summary": "Topics in the article: life, yourself, alone.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "id": "373f5b9827f6562c9db43e63",
-      "title": "How Blue Is Blue: The Color of Wonder and the Chemical Code of Creation",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/01/traversal-blue/",
-      "publishedAt": "2026-12-01T21:31:57+00:00",
-      "addedOn": "2026-12-02",
-      "expiresOn": "2026-12-05",
-      "summary": "Topics in the article: light, portion, pigment.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "title": "The people organizing along the Gulf Coast in Gaslit",
-      "author": "Amy Goodman and Juan González",
-      "category": "The World Today",
-      "url": "https://www.democracynow.org/2026/12/1/gaslit_documentary_jane_fonda_katie_camosy",
-      "publishedAt": "2026-12-01",
-      "summary": "The Democracy Now! hosts interview director Katie Camosy about Gaslit and the Gulf Coast residents whose organizing the documentary follows.",
-      "why": "Camosy explains why she centered the communities living near the projects. The publisher provides a full transcript.",
-      "kind": "reporting",
-      "archive": false,
-      "format": "Watch · Interview · 10 min",
-      "mediaType": "video",
-      "addedOn": "2026-12-02",
-      "id": "a0216423ab8e4cc69a523340",
-      "expiresOn": "2026-12-05",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "title": "A Thankful Heart and a Willing Hand",
-      "author": "Matthew Penman",
-      "category": "Faith and the Human Condition",
-      "url": "https://www.mercercreek.org/posts/collections/celebrate-recovery/november-newsletter-vol-15",
-      "publishedAt": "2026-11-23",
-      "summary": "Mercer Creek’s Celebrate Recovery coordinator reflects on finding gratitude in a hard season and passing along the care someone once offered us.",
-      "why": "Penman ends with something you can do today: thank one person and find one simple way to help someone else.",
-      "kind": "original",
-      "archive": false,
-      "format": "Read · Christian reflection",
-      "addedOn": "2026-12-02",
-      "id": "c6a0d2f9a2f7cc01b8bc98ec",
-      "expiresOn": "2026-12-05",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "title": "Ragini Bhow Contemplates the Cosmos",
-      "author": "Andrea Yu-Chieh Chung",
-      "category": "Through the Artist's Eyes",
-      "url": "https://art21.org/watch/new-york-close-up/ragini-bhow-contemplates-the-cosmos/",
-      "publishedAt": "2026-11-18",
-      "summary": "In this Art21 film, artist Ragini Bhow shows how she works with physical materials to explore questions about the cosmos.",
-      "why": "See what changes when a big, abstract question has to take shape in an artist’s hands.",
-      "kind": "original",
-      "archive": false,
-      "format": "Watch · Artist documentary · 11 min",
-      "mediaType": "video",
-      "addedOn": "2026-12-02",
-      "id": "41001daa6711f512aaaccf8f",
-      "expiresOn": "2026-12-05",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "title": "Yakhal / Hope",
-      "author": "BibleProject",
-      "category": "Faith and the Human Condition",
-      "url": "https://bibleproject.com/videos/yakhal-hope/",
-      "publishedAt": "2017-12-07",
-      "summary": "BibleProject compares two Hebrew words for hope and explores what it means to wait for God when there’s no obvious sign that things are improving.",
-      "why": "A four-minute Advent reflection that makes a useful distinction between hope and optimism.",
-      "kind": "timeless",
-      "archive": true,
-      "format": "Watch · Bible study · 4 min",
-      "mediaType": "video",
-      "addedOn": "2026-12-02",
-      "id": "12bd7d40331646194256043a",
-      "expiresOn": "2026-12-05",
-      "image": null,
-      "imageCredit": null
     }
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-04T13:10:22.765963+00:00",
+    "lastAttemptAt": "2026-12-05T12:52:34.011795+00:00",
     "sourceCount": 52,
     "enabledSources": 9,
     "failedSources": 2,
-    "activeArticles": 17,
-    "newToday": 4,
+    "activeArticles": 12,
+    "newToday": 1,
     "sources": [
       {
         "id": "maria-popova",
         "name": "Maria Popova",
         "feed": "https://www.themarginalian.org/feed/",
         "status": "ok",
-        "eligible": 3,
-        "attempted": 3,
-        "verified": 3,
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
-          "outside publication window": 5
+          "outside publication window": 7
         }
       },
       {
@@ -373,11 +284,11 @@
         "name": "Seth Godin",
         "feed": "https://seths.blog/feed/",
         "status": "ok",
-        "eligible": 8,
+        "eligible": 7,
         "attempted": 4,
-        "verified": 1,
+        "verified": 0,
         "excluded": {
-          "substantive public article not established": 3
+          "substantive public article not established": 4
         }
       },
       {
@@ -397,11 +308,11 @@
         "name": "Courtney Carver",
         "feed": "https://bemorewithless.com/feed/",
         "status": "ok",
-        "eligible": 0,
-        "attempted": 0,
-        "verified": 0,
+        "eligible": 1,
+        "attempted": 1,
+        "verified": 1,
         "excluded": {
-          "outside publication window": 7
+          "outside publication window": 6
         }
       },
       {
@@ -421,11 +332,11 @@
         "name": "Reasons to be Cheerful",
         "feed": "https://reasonstobecheerful.world/feed/",
         "status": "ok",
-        "eligible": 1,
-        "attempted": 1,
-        "verified": 1,
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
-          "outside publication window": 4
+          "outside publication window": 5
         }
       }
     ],
