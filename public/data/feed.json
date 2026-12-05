@@ -1,10 +1,28 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-05T12:52:34.011795+00:00",
+  "updatedAt": "2026-12-05T15:15:41.395956+00:00",
   "editionDate": "2026-12-05",
   "reflection": null,
   "articles": [
+    {
+      "id": "0e5b4026dcb358e365c2e6fd",
+      "title": "How to Be Kinder: Two Thousand Years of Wisdom, from Marcus Aurelius to Einstein",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/04/kindness/",
+      "publishedAt": "2026-12-05T03:16:32+00:00",
+      "addedOn": "2026-12-05",
+      "expiresOn": "2026-12-08",
+      "summary": "Topics in the article: kindness, life, kind.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
     {
       "id": "99b5662ff2de841c997de53c",
       "title": "low or no spend holiday gifts + a slow December playlist",
@@ -20,6 +38,44 @@
       "expiresOn": "2026-12-08",
       "summary": "Topics in the article: best, weekend, declutter.",
       "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "Joseph Takami on the Statue of Mary Preserved in Nagasaki",
+      "author": "Amy Goodman",
+      "source": "Democracy Now!",
+      "category": "Faith and the Human Condition",
+      "url": "https://www.democracynow.org/2026/12/3/nagasaki_atomic_bombing_legacy",
+      "publishedAt": "2026-12-03",
+      "addedOn": "2026-12-05",
+      "summary": "Catholic Archbishop Emeritus Joseph Takami tells Amy Goodman what his family endured in Nagasaki and why a fragment of a wooden statue of Mary is still preserved.",
+      "why": "Takami explains how the fragment helps keep his community’s memory alive. Full transcript available; the interview describes severe injuries.",
+      "kind": "reporting",
+      "archive": false,
+      "format": "Watch · Interview · 7:15",
+      "mediaType": "video",
+      "id": "3c19477a045854406938008b",
+      "expiresOn": "2026-12-08",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "An-My Lê: Photographing the Night Sky",
+      "author": "Sue Ding",
+      "source": "Art21",
+      "category": "Through the Artist's Eyes",
+      "url": "https://art21.org/watch/extended-play/an-my-le-photographing-the-night-sky/",
+      "publishedAt": "2026-10-14",
+      "addedOn": "2026-12-05",
+      "summary": "Photographer An-My Lê returns to Joshua Tree to photograph the night sky, then places the pictures beside mirrors that reflect the same landscape.",
+      "why": "Watch how the mirrors bring the viewer and the desert into the work. Directed by Sue Ding.",
+      "kind": "timeless",
+      "archive": true,
+      "format": "Watch · Artist film · 8:12",
+      "mediaType": "video",
+      "id": "f5503d84e795a513f5424e2c",
+      "expiresOn": "2026-12-08",
       "image": null,
       "imageCredit": null
     },
@@ -224,23 +280,23 @@
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-05T12:52:34.011795+00:00",
+    "lastAttemptAt": "2026-12-05T15:15:41.395956+00:00",
     "sourceCount": 52,
     "enabledSources": 9,
     "failedSources": 2,
-    "activeArticles": 12,
-    "newToday": 1,
+    "activeArticles": 15,
+    "newToday": 4,
     "sources": [
       {
         "id": "maria-popova",
         "name": "Maria Popova",
         "feed": "https://www.themarginalian.org/feed/",
         "status": "ok",
-        "eligible": 0,
-        "attempted": 0,
-        "verified": 0,
+        "eligible": 1,
+        "attempted": 1,
+        "verified": 1,
         "excluded": {
-          "outside publication window": 7
+          "outside publication window": 6
         }
       },
       {
@@ -308,9 +364,9 @@
         "name": "Courtney Carver",
         "feed": "https://bemorewithless.com/feed/",
         "status": "ok",
-        "eligible": 1,
-        "attempted": 1,
-        "verified": 1,
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
           "outside publication window": 6
         }
