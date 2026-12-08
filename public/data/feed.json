@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-08T13:08:00.988913+00:00",
+  "updatedAt": "2026-12-08T15:37:28.438306+00:00",
   "editionDate": "2026-12-08",
   "reflection": null,
   "articles": [
@@ -24,6 +24,24 @@
       "imageCredit": null
     },
     {
+      "title": "Writer Sarah Haas on being honest about jealousy",
+      "author": "Sarah Haas",
+      "source": "The Creative Independent",
+      "category": "Through the Artist's Eyes",
+      "url": "https://thecreativeindependent.com/people/writer-sarah-haas-on-being-honest-about-jealousy/",
+      "publishedAt": "2026-12-07",
+      "addedOn": "2026-12-08",
+      "summary": "In conversation with Shy Watson, memoirist Sarah Haas talks about writing honestly about jealousy and how social media, photography and expectations of success shape what we compare.",
+      "why": "Haas doesn’t pretend the feeling goes away. She shows what happens when a writer stops trying to make herself look good.",
+      "kind": "original",
+      "archive": false,
+      "format": "Read · Interview",
+      "id": "3c9e66127662b96bd1c7356e",
+      "expiresOn": "2026-12-11",
+      "image": null,
+      "imageCredit": null
+    },
+    {
       "id": "14a16f9f7812d3a11a7ca923",
       "title": "Consciousness Calling: How the Telephone Changed the Modern Mind and Rewired the Nervous System of the Social Organism",
       "author": "Maria Popova",
@@ -38,6 +56,43 @@
       "expiresOn": "2026-12-11",
       "summary": "Topics in the article: world, history, book.",
       "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "Writer and podcaster Daniel Ford on balancing the home office and dad mode",
+      "author": "Daniel Ford",
+      "source": "The Creative Independent",
+      "category": "The Art of Living",
+      "url": "https://thecreativeindependent.com/people/writer-and-podcaster-daniel-ford-on-balancing-the-home-office-and-dad-mode/",
+      "publishedAt": "2026-11-13",
+      "addedOn": "2026-12-08",
+      "summary": "Daniel Ford tells Scarlett Harris how two friends started the Writer’s Bone podcast with inexpensive microphones, and how he makes time to write and record around work and raising two young children.",
+      "why": "The early episodes began with cheap gear and an echoey apartment. It’s a useful reminder that a project can start before the conditions are ideal.",
+      "kind": "original",
+      "archive": false,
+      "format": "Read · Interview",
+      "id": "ff15fcdae3e863de0ecbafd2",
+      "expiresOn": "2026-12-11",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "Shalom / Peace",
+      "author": "BibleProject",
+      "source": "BibleProject",
+      "category": "Faith and the Human Condition",
+      "url": "https://bibleproject.com/videos/shalom-peace/",
+      "publishedAt": "2017-11-30",
+      "addedOn": "2026-12-08",
+      "summary": "BibleProject explores shalom as wholeness and traces how the biblical story connects peace to Jesus.",
+      "why": "A three-minute Advent reflection on what it can mean to make peace, not just avoid conflict.",
+      "kind": "timeless",
+      "archive": true,
+      "format": "Watch · Bible study · 3:30",
+      "mediaType": "video",
+      "id": "89c998c8d314345258791763",
+      "expiresOn": "2026-12-11",
       "image": null,
       "imageCredit": null
     },
@@ -62,21 +117,21 @@
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-08T13:08:00.988913+00:00",
+    "lastAttemptAt": "2026-12-08T15:37:28.438306+00:00",
     "sourceCount": 52,
     "enabledSources": 9,
     "failedSources": 2,
-    "activeArticles": 3,
-    "newToday": 2,
+    "activeArticles": 6,
+    "newToday": 5,
     "sources": [
       {
         "id": "maria-popova",
         "name": "Maria Popova",
         "feed": "https://www.themarginalian.org/feed/",
         "status": "ok",
-        "eligible": 1,
-        "attempted": 1,
-        "verified": 1,
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
           "outside publication window": 11
         }
@@ -146,9 +201,9 @@
         "name": "Courtney Carver",
         "feed": "https://bemorewithless.com/feed/",
         "status": "ok",
-        "eligible": 1,
-        "attempted": 1,
-        "verified": 1,
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
           "outside publication window": 6
         }
