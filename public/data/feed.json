@@ -1,10 +1,64 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-08T15:37:28.438306+00:00",
-  "editionDate": "2026-12-08",
+  "updatedAt": "2026-12-09T13:23:08.554322+00:00",
+  "editionDate": "2026-12-09",
   "reflection": null,
   "articles": [
+    {
+      "id": "cf1defb90de88f752d024acb",
+      "title": "Sharing the trough",
+      "author": "Seth Godin",
+      "source": "Seth Godin",
+      "category": "Business and Opportunity",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://seths.blog/2026/12/sharing-the-trough/",
+      "publishedAt": "2026-12-09T10:03:00+00:00",
+      "addedOn": "2026-12-09",
+      "expiresOn": "2026-12-12",
+      "summary": "Topics in the article: hype, technology, widespread.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "id": "db856b5e6030396a69ed849f",
+      "title": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/",
+      "publishedAt": "2026-12-08T06:37:23+00:00",
+      "addedOn": "2026-12-09",
+      "expiresOn": "2026-12-12",
+      "summary": "Topics in the article: love, poem, whether.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "id": "7e34cd7017ac81b51038dea5",
+      "title": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/07/thoreau-friendship/",
+      "publishedAt": "2026-12-08T03:43:11+00:00",
+      "addedOn": "2026-12-09",
+      "expiresOn": "2026-12-12",
+      "summary": "Topics in the article: friend, friends, life.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
     {
       "id": "c25a615e6933350239899866",
       "title": "7 Hacks to Simplify Healthy Meal Planning",
@@ -117,23 +171,23 @@
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-08T15:37:28.438306+00:00",
+    "lastAttemptAt": "2026-12-09T13:23:08.554322+00:00",
     "sourceCount": 52,
     "enabledSources": 9,
     "failedSources": 2,
-    "activeArticles": 6,
-    "newToday": 5,
+    "activeArticles": 9,
+    "newToday": 3,
     "sources": [
       {
         "id": "maria-popova",
         "name": "Maria Popova",
         "feed": "https://www.themarginalian.org/feed/",
         "status": "ok",
-        "eligible": 0,
-        "attempted": 0,
-        "verified": 0,
+        "eligible": 3,
+        "attempted": 3,
+        "verified": 3,
         "excluded": {
-          "outside publication window": 11
+          "outside publication window": 8
         }
       },
       {
@@ -179,9 +233,9 @@
         "status": "ok",
         "eligible": 8,
         "attempted": 4,
-        "verified": 0,
+        "verified": 1,
         "excluded": {
-          "substantive public article not established": 4
+          "substantive public article not established": 3
         }
       },
       {
@@ -229,7 +283,7 @@
         "attempted": 0,
         "verified": 0,
         "excluded": {
-          "outside publication window": 5
+          "outside publication window": 6
         }
       }
     ],

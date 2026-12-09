@@ -748,6 +748,39 @@
       "bucket": "original",
       "source": "The Creative Independent",
       "manual": true
+    },
+    "cf1defb90de88f752d024acb": {
+      "addedOn": "2026-12-09",
+      "aliases": [
+        "https://seths.blog/2026/12/sharing-the-trough"
+      ],
+      "guid": "seth-godin:https://seths.blog/?p=57933",
+      "key": "bf82214098bdddb6ea721738",
+      "bucket": "original",
+      "source": "seth-godin",
+      "manual": false
+    },
+    "db856b5e6030396a69ed849f": {
+      "addedOn": "2026-12-09",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/08/emily-ogden-bird"
+      ],
+      "guid": "maria-popova:https://www.themarginalian.org/?p=87178",
+      "key": "499dede714b1ca84d0f7d011",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
+    },
+    "7e34cd7017ac81b51038dea5": {
+      "addedOn": "2026-12-09",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/07/thoreau-friendship"
+      ],
+      "guid": "maria-popova:https://www.themarginalian.org/?p=80095",
+      "key": "01c0e62ad26ff549be406ee0",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
     }
   },
   "active": {
@@ -857,6 +890,60 @@
       "format": "Read · Interview",
       "id": "ff15fcdae3e863de0ecbafd2",
       "expiresOn": "2026-12-11",
+      "image": null,
+      "imageCredit": null
+    },
+    "cf1defb90de88f752d024acb": {
+      "id": "cf1defb90de88f752d024acb",
+      "title": "Sharing the trough",
+      "author": "Seth Godin",
+      "source": "Seth Godin",
+      "category": "Business and Opportunity",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://seths.blog/2026/12/sharing-the-trough/",
+      "publishedAt": "2026-12-09T10:03:00+00:00",
+      "addedOn": "2026-12-09",
+      "expiresOn": "2026-12-12",
+      "summary": "Topics in the article: hype, technology, widespread.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "db856b5e6030396a69ed849f": {
+      "id": "db856b5e6030396a69ed849f",
+      "title": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/",
+      "publishedAt": "2026-12-08T06:37:23+00:00",
+      "addedOn": "2026-12-09",
+      "expiresOn": "2026-12-12",
+      "summary": "Topics in the article: love, poem, whether.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "7e34cd7017ac81b51038dea5": {
+      "id": "7e34cd7017ac81b51038dea5",
+      "title": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/07/thoreau-friendship/",
+      "publishedAt": "2026-12-08T03:43:11+00:00",
+      "addedOn": "2026-12-09",
+      "expiresOn": "2026-12-12",
+      "summary": "Topics in the article: friend, friends, life.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
       "image": null,
       "imageCredit": null
     }
