@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-11T13:21:51.669852+00:00",
+  "updatedAt": "2026-12-11T14:28:11.682860+00:00",
   "editionDate": "2026-12-11",
   "reflection": null,
   "articles": [
@@ -74,6 +74,43 @@
       "expiresOn": "2026-12-14",
       "summary": "Topics in the article: hawthorne, world, behind.",
       "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "What Good Is the News?",
+      "author": "Marvin Olasky",
+      "source": "Desiring God",
+      "category": "Faith and the Human Condition",
+      "url": "https://www.desiringgod.org/articles/what-good-is-the-news",
+      "publishedAt": "2026-12-09",
+      "addedOn": "2026-12-11",
+      "summary": "Olasky uses Isaiah 2 to reflect on what Christian reporters and readers can do when outrage earns attention. He argues for checking claims, reporting firsthand and letting the news lead to prayer.",
+      "why": "A practical Christian perspective on staying informed without letting anger choose what you read.",
+      "kind": "original",
+      "archive": false,
+      "format": "Read · Christian commentary",
+      "id": "6f6fce65231a04249f5f5da1",
+      "expiresOn": "2026-12-14",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "How Russian journalists keep reporting from exile",
+      "author": "Amy Goodman",
+      "source": "Democracy Now!",
+      "category": "The World Today",
+      "url": "https://www.democracynow.org/2026/12/9/new_film_focuses_on_russian_journalists",
+      "publishedAt": "2026-12-09",
+      "addedOn": "2026-12-11",
+      "summary": "In the second part of Amy Goodman’s interview, filmmaker Julia Loktev and TV Rain host Valeria Ratnikova discuss how an independent Russian newsroom keeps reporting from exile.",
+      "why": "Ratnikova describes what it’s like to live in Amsterdam while spending her workday reporting on Russia. A transcript is available.",
+      "kind": "reporting",
+      "archive": false,
+      "format": "Watch · Interview · 27 min",
+      "mediaType": "video",
+      "id": "1e4aacacc486808786f045ad",
+      "expiresOn": "2026-12-14",
       "image": null,
       "imageCredit": null
     },
@@ -188,21 +225,21 @@
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-11T13:21:51.669852+00:00",
+    "lastAttemptAt": "2026-12-11T14:28:11.682860+00:00",
     "sourceCount": 52,
     "enabledSources": 9,
     "failedSources": 2,
-    "activeArticles": 10,
-    "newToday": 4,
+    "activeArticles": 12,
+    "newToday": 6,
     "sources": [
       {
         "id": "maria-popova",
         "name": "Maria Popova",
         "feed": "https://www.themarginalian.org/feed/",
         "status": "ok",
-        "eligible": 3,
-        "attempted": 3,
-        "verified": 3,
+        "eligible": 1,
+        "attempted": 1,
+        "verified": 1,
         "excluded": {
           "outside publication window": 8
         }
@@ -296,9 +333,9 @@
         "name": "Reasons to be Cheerful",
         "feed": "https://reasonstobecheerful.world/feed/",
         "status": "ok",
-        "eligible": 2,
-        "attempted": 2,
-        "verified": 2,
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
           "outside publication window": 5
         }

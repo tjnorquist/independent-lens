@@ -858,6 +858,28 @@
       "bucket": "journalism",
       "source": "reasons-to-be-cheerful",
       "manual": false
+    },
+    "1e4aacacc486808786f045ad": {
+      "addedOn": "2026-12-11",
+      "aliases": [
+        "https://www.democracynow.org/2026/12/9/new_film_focuses_on_russian_journalists"
+      ],
+      "guid": "",
+      "key": "f9d083eb255ac7dea6730861",
+      "bucket": "journalism",
+      "source": "Democracy Now!",
+      "manual": true
+    },
+    "6f6fce65231a04249f5f5da1": {
+      "addedOn": "2026-12-11",
+      "aliases": [
+        "https://www.desiringgod.org/articles/what-good-is-the-news"
+      ],
+      "guid": "",
+      "key": "fd1ce8d5f92adb96b6b67b08",
+      "bucket": "original",
+      "source": "Desiring God",
+      "manual": true
     }
   },
   "active": {
@@ -1038,6 +1060,43 @@
       "expiresOn": "2026-12-14",
       "summary": "Topics in the article: program, students, college.",
       "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": null,
+      "imageCredit": null
+    },
+    "1e4aacacc486808786f045ad": {
+      "title": "How Russian journalists keep reporting from exile",
+      "author": "Amy Goodman",
+      "source": "Democracy Now!",
+      "category": "The World Today",
+      "url": "https://www.democracynow.org/2026/12/9/new_film_focuses_on_russian_journalists",
+      "publishedAt": "2026-12-09",
+      "addedOn": "2026-12-11",
+      "summary": "In the second part of Amy Goodman’s interview, filmmaker Julia Loktev and TV Rain host Valeria Ratnikova discuss how an independent Russian newsroom keeps reporting from exile.",
+      "why": "Ratnikova describes what it’s like to live in Amsterdam while spending her workday reporting on Russia. A transcript is available.",
+      "kind": "reporting",
+      "archive": false,
+      "format": "Watch · Interview · 27 min",
+      "mediaType": "video",
+      "id": "1e4aacacc486808786f045ad",
+      "expiresOn": "2026-12-14",
+      "image": null,
+      "imageCredit": null
+    },
+    "6f6fce65231a04249f5f5da1": {
+      "title": "What Good Is the News?",
+      "author": "Marvin Olasky",
+      "source": "Desiring God",
+      "category": "Faith and the Human Condition",
+      "url": "https://www.desiringgod.org/articles/what-good-is-the-news",
+      "publishedAt": "2026-12-09",
+      "addedOn": "2026-12-11",
+      "summary": "Olasky uses Isaiah 2 to reflect on what Christian reporters and readers can do when outrage earns attention. He argues for checking claims, reporting firsthand and letting the news lead to prayer.",
+      "why": "A practical Christian perspective on staying informed without letting anger choose what you read.",
+      "kind": "original",
+      "archive": false,
+      "format": "Read · Christian commentary",
+      "id": "6f6fce65231a04249f5f5da1",
+      "expiresOn": "2026-12-14",
       "image": null,
       "imageCredit": null
     }
