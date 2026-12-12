@@ -1,10 +1,64 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-11T14:28:11.682860+00:00",
-  "editionDate": "2026-12-11",
+  "updatedAt": "2026-12-12T13:02:04.125777+00:00",
+  "editionDate": "2026-12-12",
   "reflection": null,
   "articles": [
+    {
+      "id": "a1cdf185d3655a72d51c1511",
+      "title": "holiday burnout + practice minimalism without decluttering",
+      "author": "Courtney Carver",
+      "source": "Courtney Carver",
+      "category": "The Art of Living",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://bemorewithless.com/weekend-favorites-december-12-2026/",
+      "publishedAt": "2026-12-12T00:42:58+00:00",
+      "addedOn": "2026-12-12",
+      "expiresOn": "2026-12-15",
+      "summary": "Topics in the article: dinner, friends, three.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "id": "cebe5380599fb8b73bc0664e",
+      "title": "The Myth of Closure",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea/",
+      "publishedAt": "2026-12-11T02:02:06+00:00",
+      "addedOn": "2026-12-12",
+      "expiresOn": "2026-12-15",
+      "summary": "Topics in the article: life, drama, ourselves.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "id": "b820b05db627ee072a9f6554",
+      "title": "Thanks: W.S. Merwin’s Ode to the Defiant Courage of Gratitude in a Broken World",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/09/merwin-thanks/",
+      "publishedAt": "2026-12-09T18:00:15+00:00",
+      "addedOn": "2026-12-12",
+      "expiresOn": "2026-12-15",
+      "summary": "Topics in the article: thank, saying, book.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
     {
       "id": "cab1c9602fd43fef44c027ee",
       "title": "How Himalayan Homes Stay Toasty Without Heaters",
@@ -167,81 +221,27 @@
       "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
       "image": null,
       "imageCredit": null
-    },
-    {
-      "id": "cf1defb90de88f752d024acb",
-      "title": "Sharing the trough",
-      "author": "Seth Godin",
-      "source": "Seth Godin",
-      "category": "Business and Opportunity",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://seths.blog/2026/12/sharing-the-trough/",
-      "publishedAt": "2026-12-09T10:03:00+00:00",
-      "addedOn": "2026-12-09",
-      "expiresOn": "2026-12-12",
-      "summary": "Topics in the article: hype, technology, widespread.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "id": "db856b5e6030396a69ed849f",
-      "title": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/",
-      "publishedAt": "2026-12-08T06:37:23+00:00",
-      "addedOn": "2026-12-09",
-      "expiresOn": "2026-12-12",
-      "summary": "Topics in the article: love, poem, whether.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "id": "7e34cd7017ac81b51038dea5",
-      "title": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/07/thoreau-friendship/",
-      "publishedAt": "2026-12-08T03:43:11+00:00",
-      "addedOn": "2026-12-09",
-      "expiresOn": "2026-12-12",
-      "summary": "Topics in the article: friend, friends, life.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
     }
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-11T14:28:11.682860+00:00",
+    "lastAttemptAt": "2026-12-12T13:02:04.125777+00:00",
     "sourceCount": 52,
     "enabledSources": 9,
     "failedSources": 2,
     "activeArticles": 12,
-    "newToday": 6,
+    "newToday": 3,
     "sources": [
       {
         "id": "maria-popova",
         "name": "Maria Popova",
         "feed": "https://www.themarginalian.org/feed/",
         "status": "ok",
-        "eligible": 1,
-        "attempted": 1,
-        "verified": 1,
+        "eligible": 2,
+        "attempted": 2,
+        "verified": 2,
         "excluded": {
-          "outside publication window": 8
+          "outside publication window": 9
         }
       },
       {
@@ -285,7 +285,7 @@
         "name": "Seth Godin",
         "feed": "https://seths.blog/feed/",
         "status": "ok",
-        "eligible": 6,
+        "eligible": 7,
         "attempted": 4,
         "verified": 0,
         "excluded": {
@@ -309,11 +309,11 @@
         "name": "Courtney Carver",
         "feed": "https://bemorewithless.com/feed/",
         "status": "ok",
-        "eligible": 0,
-        "attempted": 0,
-        "verified": 0,
+        "eligible": 1,
+        "attempted": 1,
+        "verified": 1,
         "excluded": {
-          "outside publication window": 6
+          "outside publication window": 5
         }
       },
       {
@@ -337,7 +337,7 @@
         "attempted": 0,
         "verified": 0,
         "excluded": {
-          "outside publication window": 5
+          "outside publication window": 6
         }
       }
     ],

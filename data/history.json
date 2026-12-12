@@ -880,63 +880,42 @@
       "bucket": "original",
       "source": "Desiring God",
       "manual": true
+    },
+    "a1cdf185d3655a72d51c1511": {
+      "addedOn": "2026-12-12",
+      "aliases": [
+        "https://bemorewithless.com/weekend-favorites-december-12-2026"
+      ],
+      "guid": "courtney-carver:https://bemorewithless.com/?p=132174",
+      "key": "0af21bd0b029af98547f3021",
+      "bucket": "original",
+      "source": "courtney-carver",
+      "manual": false
+    },
+    "cebe5380599fb8b73bc0664e": {
+      "addedOn": "2026-12-12",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea"
+      ],
+      "guid": "maria-popova:https://www.themarginalian.org/?p=76688",
+      "key": "3c31791583baac6e119c821d",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
+    },
+    "b820b05db627ee072a9f6554": {
+      "addedOn": "2026-12-12",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/09/merwin-thanks"
+      ],
+      "guid": "maria-popova:https://www.themarginalian.org/?p=86229",
+      "key": "956e8bb59803c0721f53076e",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
     }
   },
   "active": {
-    "cf1defb90de88f752d024acb": {
-      "id": "cf1defb90de88f752d024acb",
-      "title": "Sharing the trough",
-      "author": "Seth Godin",
-      "source": "Seth Godin",
-      "category": "Business and Opportunity",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://seths.blog/2026/12/sharing-the-trough/",
-      "publishedAt": "2026-12-09T10:03:00+00:00",
-      "addedOn": "2026-12-09",
-      "expiresOn": "2026-12-12",
-      "summary": "Topics in the article: hype, technology, widespread.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    "db856b5e6030396a69ed849f": {
-      "id": "db856b5e6030396a69ed849f",
-      "title": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/",
-      "publishedAt": "2026-12-08T06:37:23+00:00",
-      "addedOn": "2026-12-09",
-      "expiresOn": "2026-12-12",
-      "summary": "Topics in the article: love, poem, whether.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    "7e34cd7017ac81b51038dea5": {
-      "id": "7e34cd7017ac81b51038dea5",
-      "title": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/07/thoreau-friendship/",
-      "publishedAt": "2026-12-08T03:43:11+00:00",
-      "addedOn": "2026-12-09",
-      "expiresOn": "2026-12-12",
-      "summary": "Topics in the article: friend, friends, life.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
     "bcc2fcce5db3424a471bdfb0": {
       "id": "bcc2fcce5db3424a471bdfb0",
       "title": "What to Do When You’re Sad: 7 Comforting Activities to Boost Your Mood",
@@ -1097,6 +1076,60 @@
       "format": "Read · Christian commentary",
       "id": "6f6fce65231a04249f5f5da1",
       "expiresOn": "2026-12-14",
+      "image": null,
+      "imageCredit": null
+    },
+    "a1cdf185d3655a72d51c1511": {
+      "id": "a1cdf185d3655a72d51c1511",
+      "title": "holiday burnout + practice minimalism without decluttering",
+      "author": "Courtney Carver",
+      "source": "Courtney Carver",
+      "category": "The Art of Living",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://bemorewithless.com/weekend-favorites-december-12-2026/",
+      "publishedAt": "2026-12-12T00:42:58+00:00",
+      "addedOn": "2026-12-12",
+      "expiresOn": "2026-12-15",
+      "summary": "Topics in the article: dinner, friends, three.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "cebe5380599fb8b73bc0664e": {
+      "id": "cebe5380599fb8b73bc0664e",
+      "title": "The Myth of Closure",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea/",
+      "publishedAt": "2026-12-11T02:02:06+00:00",
+      "addedOn": "2026-12-12",
+      "expiresOn": "2026-12-15",
+      "summary": "Topics in the article: life, drama, ourselves.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "b820b05db627ee072a9f6554": {
+      "id": "b820b05db627ee072a9f6554",
+      "title": "Thanks: W.S. Merwin’s Ode to the Defiant Courage of Gratitude in a Broken World",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/09/merwin-thanks/",
+      "publishedAt": "2026-12-09T18:00:15+00:00",
+      "addedOn": "2026-12-12",
+      "expiresOn": "2026-12-15",
+      "summary": "Topics in the article: thank, saying, book.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
       "image": null,
       "imageCredit": null
     }
