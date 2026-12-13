@@ -913,63 +913,31 @@
       "bucket": "original",
       "source": "maria-popova",
       "manual": false
+    },
+    "dd388c009486fa2383bd639b": {
+      "addedOn": "2026-12-13",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/12/cosmic-consciousness-maurice-bucke"
+      ],
+      "guid": "maria-popova:https://www.brainpickings.org/?p=67586",
+      "key": "d3c7a55b17954e410b00aa5a",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
+    },
+    "98d955406aec03873b44f935": {
+      "addedOn": "2026-12-13",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/12/uncommon-gifts"
+      ],
+      "guid": "maria-popova:https://www.themarginalian.org/?p=88571",
+      "key": "667f3125b060b132adf55c27",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
     }
   },
   "active": {
-    "bcc2fcce5db3424a471bdfb0": {
-      "id": "bcc2fcce5db3424a471bdfb0",
-      "title": "What to Do When You’re Sad: 7 Comforting Activities to Boost Your Mood",
-      "author": "Courtney Carver",
-      "source": "Courtney Carver",
-      "category": "The Art of Living",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://bemorewithless.com/sad/",
-      "publishedAt": "2026-12-09T23:05:03+00:00",
-      "addedOn": "2026-12-10",
-      "expiresOn": "2026-12-13",
-      "summary": "Topics in the article: help, sadness, feeling.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    "60fcb1c394e8bc940b5d2aa4": {
-      "id": "60fcb1c394e8bc940b5d2aa4",
-      "title": "How to Stop Doing to Start Making: Ursula K. Le Guin on Busyness and the Creative Life",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/07/ursula-k-le-guin-spare-time/",
-      "publishedAt": "2026-12-07T22:27:29+00:00",
-      "addedOn": "2026-12-10",
-      "expiresOn": "2026-12-13",
-      "summary": "Topics in the article: spare, living, thinking.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    "3e28fc60226c53152ab48871": {
-      "id": "3e28fc60226c53152ab48871",
-      "title": "What We’re Reading: Can We End Factory Farming?",
-      "author": "RTBC Staff",
-      "source": "Reasons to be Cheerful",
-      "category": "One Good Thing",
-      "kind": "journalism",
-      "format": "Reporting",
-      "archive": false,
-      "url": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/",
-      "publishedAt": "2026-12-09T14:50:35+00:00",
-      "addedOn": "2026-12-10",
-      "expiresOn": "2026-12-13",
-      "summary": "Topics in the article: shared, bollard, cages.",
-      "why": "Read the original account and assess its evidence and perspective for yourself.",
-      "image": null,
-      "imageCredit": null
-    },
     "fb780814f120876fc60b44cf": {
       "id": "fb780814f120876fc60b44cf",
       "title": "How to Know Yourself: A Forgotten Poet’s Extraordinary Century-old Letters to a Little Girl",
@@ -1129,6 +1097,42 @@
       "addedOn": "2026-12-12",
       "expiresOn": "2026-12-15",
       "summary": "Topics in the article: thank, saying, book.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "dd388c009486fa2383bd639b": {
+      "id": "dd388c009486fa2383bd639b",
+      "title": "The Six Steps to Cosmic Consciousness: A Pioneering Theory of Transcendence by the 19th-Century Psychiatrist and Adventurer Maurice Bucke",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/12/cosmic-consciousness-maurice-bucke/",
+      "publishedAt": "2026-12-12T17:55:13+00:00",
+      "addedOn": "2026-12-13",
+      "expiresOn": "2026-12-16",
+      "summary": "Topics in the article: life, illumination, universe.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "98d955406aec03873b44f935": {
+      "id": "98d955406aec03873b44f935",
+      "title": "5 Uncommon Gifts to Bring Unabashed Delight",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
+      "publishedAt": "2026-12-12T18:59:31+00:00",
+      "addedOn": "2026-12-13",
+      "expiresOn": "2026-12-16",
+      "summary": "Topics in the article: cloud, disk, spinning.",
       "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
       "image": null,
       "imageCredit": null
