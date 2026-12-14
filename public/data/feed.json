@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-14T13:44:22.334394+00:00",
+  "updatedAt": "2026-12-14T14:19:09.875639+00:00",
   "editionDate": "2026-12-14",
   "reflection": null,
   "articles": [
@@ -74,6 +74,25 @@
       "expiresOn": "2026-12-17",
       "summary": "Topics in the article: life, bored, idleness.",
       "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "Chara / Joy",
+      "author": "BibleProject",
+      "source": "BibleProject",
+      "category": "Faith and the Human Condition",
+      "url": "https://bibleproject.com/videos/chara-joy/",
+      "publishedAt": "2017-12-14",
+      "addedOn": "2026-12-14",
+      "summary": "BibleProject traces joy through Israel’s story and the life of Jesus, showing why biblical joy isn’t limited to when things are going well.",
+      "why": "A four-minute Advent reflection about joy without forced cheer.",
+      "kind": "timeless",
+      "archive": true,
+      "format": "Watch · Bible study · 4:13",
+      "mediaType": "video",
+      "id": "51c0b3f1f9f632048c8e060d",
+      "expiresOn": "2026-12-17",
       "image": null,
       "imageCredit": null
     },
@@ -170,21 +189,21 @@
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-14T13:44:22.334394+00:00",
+    "lastAttemptAt": "2026-12-14T14:19:09.875639+00:00",
     "sourceCount": 52,
     "enabledSources": 9,
     "failedSources": 2,
-    "activeArticles": 9,
-    "newToday": 4,
+    "activeArticles": 10,
+    "newToday": 5,
     "sources": [
       {
         "id": "maria-popova",
         "name": "Maria Popova",
         "feed": "https://www.themarginalian.org/feed/",
         "status": "ok",
-        "eligible": 3,
-        "attempted": 3,
-        "verified": 3,
+        "eligible": 1,
+        "attempted": 1,
+        "verified": 1,
         "excluded": {
           "outside publication window": 6
         }
@@ -230,11 +249,11 @@
         "name": "Seth Godin",
         "feed": "https://seths.blog/feed/",
         "status": "ok",
-        "eligible": 8,
+        "eligible": 7,
         "attempted": 4,
-        "verified": 1,
+        "verified": 0,
         "excluded": {
-          "substantive public article not established": 3
+          "substantive public article not established": 4
         }
       },
       {
@@ -278,9 +297,9 @@
         "name": "Reasons to be Cheerful",
         "feed": "https://reasonstobecheerful.world/feed/",
         "status": "ok",
-        "eligible": 1,
-        "attempted": 1,
-        "verified": 1,
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
           "outside publication window": 5
         }

@@ -979,6 +979,17 @@
       "bucket": "journalism",
       "source": "reasons-to-be-cheerful",
       "manual": false
+    },
+    "51c0b3f1f9f632048c8e060d": {
+      "addedOn": "2026-12-14",
+      "aliases": [
+        "https://bibleproject.com/videos/chara-joy"
+      ],
+      "guid": "",
+      "key": "",
+      "bucket": "timeless",
+      "source": "BibleProject",
+      "manual": true
     }
   },
   "active": {
@@ -1141,6 +1152,25 @@
       "expiresOn": "2026-12-17",
       "summary": "Topics in the article: education, school, lessons.",
       "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": null,
+      "imageCredit": null
+    },
+    "51c0b3f1f9f632048c8e060d": {
+      "title": "Chara / Joy",
+      "author": "BibleProject",
+      "source": "BibleProject",
+      "category": "Faith and the Human Condition",
+      "url": "https://bibleproject.com/videos/chara-joy/",
+      "publishedAt": "2017-12-14",
+      "addedOn": "2026-12-14",
+      "summary": "BibleProject traces joy through Israel’s story and the life of Jesus, showing why biblical joy isn’t limited to when things are going well.",
+      "why": "A four-minute Advent reflection about joy without forced cheer.",
+      "kind": "timeless",
+      "archive": true,
+      "format": "Watch · Bible study · 4:13",
+      "mediaType": "video",
+      "id": "51c0b3f1f9f632048c8e060d",
+      "expiresOn": "2026-12-17",
       "image": null,
       "imageCredit": null
     }
