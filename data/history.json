@@ -1034,45 +1034,31 @@
       "bucket": "journalism",
       "source": "reasons-to-be-cheerful",
       "manual": false
+    },
+    "5034d83e456593c6f1ebeb9f": {
+      "addedOn": "2026-12-16",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose"
+      ],
+      "guid": "maria-popova:http://www.brainpickings.org/?p=18378",
+      "key": "6fa6051a42e7dfa35085309b",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
+    },
+    "45d4fc6ff4bd055256c5edc3": {
+      "addedOn": "2026-12-16",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/11/darwin-chaos-of-delight"
+      ],
+      "guid": "maria-popova:https://www.themarginalian.org/?p=78149",
+      "key": "d92e7747fa4f102cff32b7cb",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
     }
   },
   "active": {
-    "dd388c009486fa2383bd639b": {
-      "id": "dd388c009486fa2383bd639b",
-      "title": "The Six Steps to Cosmic Consciousness: A Pioneering Theory of Transcendence by the 19th-Century Psychiatrist and Adventurer Maurice Bucke",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/12/cosmic-consciousness-maurice-bucke/",
-      "publishedAt": "2026-12-12T17:55:13+00:00",
-      "addedOn": "2026-12-13",
-      "expiresOn": "2026-12-16",
-      "summary": "Topics in the article: life, illumination, universe.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    "98d955406aec03873b44f935": {
-      "id": "98d955406aec03873b44f935",
-      "title": "5 Uncommon Gifts to Bring Unabashed Delight",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
-      "publishedAt": "2026-12-12T18:59:31+00:00",
-      "addedOn": "2026-12-13",
-      "expiresOn": "2026-12-16",
-      "summary": "Topics in the article: cloud, disk, spinning.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
     "abb8e1607cbc38deb90879d0": {
       "id": "abb8e1607cbc38deb90879d0",
       "title": "The selector myth",
@@ -1233,6 +1219,42 @@
       "expiresOn": "2026-12-18",
       "summary": "Topics in the article: balendra, products, waste.",
       "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": null,
+      "imageCredit": null
+    },
+    "5034d83e456593c6f1ebeb9f": {
+      "id": "5034d83e456593c6f1ebeb9f",
+      "title": "Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose/",
+      "publishedAt": "2026-12-15T03:53:08+00:00",
+      "addedOn": "2026-12-16",
+      "expiresOn": "2026-12-19",
+      "summary": "Topics in the article: kerouac, poems, howl.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "45d4fc6ff4bd055256c5edc3": {
+      "id": "45d4fc6ff4bd055256c5edc3",
+      "title": "Darwin on the Power of Delight",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/11/darwin-chaos-of-delight/",
+      "publishedAt": "2026-12-12T02:57:13+00:00",
+      "addedOn": "2026-12-16",
+      "expiresOn": "2026-12-19",
+      "summary": "Topics in the article: nature, life, ourselves.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
       "image": null,
       "imageCredit": null
     }

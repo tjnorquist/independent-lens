@@ -1,10 +1,46 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-15T13:25:52.722831+00:00",
-  "editionDate": "2026-12-15",
+  "updatedAt": "2026-12-16T12:43:25.005374+00:00",
+  "editionDate": "2026-12-16",
   "reflection": null,
   "articles": [
+    {
+      "id": "5034d83e456593c6f1ebeb9f",
+      "title": "Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose/",
+      "publishedAt": "2026-12-15T03:53:08+00:00",
+      "addedOn": "2026-12-16",
+      "expiresOn": "2026-12-19",
+      "summary": "Topics in the article: kerouac, poems, howl.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "id": "45d4fc6ff4bd055256c5edc3",
+      "title": "Darwin on the Power of Delight",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/11/darwin-chaos-of-delight/",
+      "publishedAt": "2026-12-12T02:57:13+00:00",
+      "addedOn": "2026-12-16",
+      "expiresOn": "2026-12-19",
+      "summary": "Topics in the article: nature, life, ourselves.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
     {
       "id": "66f937cb3ee0f43dad8fb8ea",
       "title": "Today’s Cooking Oil Could Become Tomorrow’s Soap",
@@ -167,61 +203,25 @@
       "expiresOn": "2026-12-17",
       "image": null,
       "imageCredit": null
-    },
-    {
-      "id": "98d955406aec03873b44f935",
-      "title": "5 Uncommon Gifts to Bring Unabashed Delight",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
-      "publishedAt": "2026-12-12T18:59:31+00:00",
-      "addedOn": "2026-12-13",
-      "expiresOn": "2026-12-16",
-      "summary": "Topics in the article: cloud, disk, spinning.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "id": "dd388c009486fa2383bd639b",
-      "title": "The Six Steps to Cosmic Consciousness: A Pioneering Theory of Transcendence by the 19th-Century Psychiatrist and Adventurer Maurice Bucke",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/12/cosmic-consciousness-maurice-bucke/",
-      "publishedAt": "2026-12-12T17:55:13+00:00",
-      "addedOn": "2026-12-13",
-      "expiresOn": "2026-12-16",
-      "summary": "Topics in the article: life, illumination, universe.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
     }
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-15T13:25:52.722831+00:00",
+    "lastAttemptAt": "2026-12-16T12:43:25.005374+00:00",
     "sourceCount": 52,
     "enabledSources": 9,
     "failedSources": 2,
     "activeArticles": 11,
-    "newToday": 4,
+    "newToday": 2,
     "sources": [
       {
         "id": "maria-popova",
         "name": "Maria Popova",
         "feed": "https://www.themarginalian.org/feed/",
         "status": "ok",
-        "eligible": 4,
-        "attempted": 4,
-        "verified": 4,
+        "eligible": 2,
+        "attempted": 2,
+        "verified": 2,
         "excluded": {
           "outside publication window": 4
         }
@@ -291,9 +291,9 @@
         "name": "Courtney Carver",
         "feed": "https://bemorewithless.com/feed/",
         "status": "ok",
-        "eligible": 1,
-        "attempted": 1,
-        "verified": 1,
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
           "outside publication window": 6
         }
@@ -315,9 +315,9 @@
         "name": "Reasons to be Cheerful",
         "feed": "https://reasonstobecheerful.world/feed/",
         "status": "ok",
-        "eligible": 1,
-        "attempted": 1,
-        "verified": 1,
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
           "outside publication window": 5
         }
