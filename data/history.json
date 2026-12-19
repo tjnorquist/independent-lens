@@ -1166,45 +1166,42 @@
       "bucket": "journalism",
       "source": "reasons-to-be-cheerful",
       "manual": false
+    },
+    "db7d0cd882ef546c2240822e": {
+      "addedOn": "2026-12-19",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups"
+      ],
+      "guid": "maria-popova:https://www.themarginalian.org/?p=86814",
+      "key": "d2036c7d6efc51d43b8903ee",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
+    },
+    "783b618d98ef046eaa7e1ff2": {
+      "addedOn": "2026-12-19",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity"
+      ],
+      "guid": "maria-popova:https://www.themarginalian.org/?p=87351",
+      "key": "0ff5a8ed9a0d819e59061887",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
+    },
+    "8682a0d9f1105f9cae78bdd0": {
+      "addedOn": "2026-12-19",
+      "aliases": [
+        "https://bemorewithless.com/weekend-favorites-december-19-2026"
+      ],
+      "guid": "courtney-carver:https://bemorewithless.com/?p=132251",
+      "key": "cec425c01db02394946bbf95",
+      "bucket": "original",
+      "source": "courtney-carver",
+      "manual": false
     }
   },
   "active": {
-    "5034d83e456593c6f1ebeb9f": {
-      "id": "5034d83e456593c6f1ebeb9f",
-      "title": "Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose/",
-      "publishedAt": "2026-12-15T03:53:08+00:00",
-      "addedOn": "2026-12-16",
-      "expiresOn": "2026-12-19",
-      "summary": "Topics in the article: kerouac, poems, howl.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    "45d4fc6ff4bd055256c5edc3": {
-      "id": "45d4fc6ff4bd055256c5edc3",
-      "title": "Darwin on the Power of Delight",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/11/darwin-chaos-of-delight/",
-      "publishedAt": "2026-12-12T02:57:13+00:00",
-      "addedOn": "2026-12-16",
-      "expiresOn": "2026-12-19",
-      "summary": "Topics in the article: nature, life, ourselves.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
     "7a408aa89f52ac99c1e414fd": {
       "id": "7a408aa89f52ac99c1e414fd",
       "title": "Ugly fonts",
@@ -1382,6 +1379,60 @@
       "expiresOn": "2026-12-21",
       "summary": "Topics in the article: west, qumsiyeh, bank.",
       "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": null,
+      "imageCredit": null
+    },
+    "db7d0cd882ef546c2240822e": {
+      "id": "db7d0cd882ef546c2240822e",
+      "title": "How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/",
+      "publishedAt": "2026-12-18T21:01:12+00:00",
+      "addedOn": "2026-12-19",
+      "expiresOn": "2026-12-22",
+      "summary": "Topics in the article: breathing, hiccup, patient.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "783b618d98ef046eaa7e1ff2": {
+      "id": "783b618d98ef046eaa7e1ff2",
+      "title": "Bertrand Russell on the Two Ingredients of Sanity in a Crazy World",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/",
+      "publishedAt": "2026-12-18T17:27:28+00:00",
+      "addedOn": "2026-12-19",
+      "expiresOn": "2026-12-22",
+      "summary": "Topics in the article: ending, life, always.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "8682a0d9f1105f9cae78bdd0": {
+      "id": "8682a0d9f1105f9cae78bdd0",
+      "title": "it’s slow season + a cozy guide for New Year’s Eve at home",
+      "author": "Courtney Carver",
+      "source": "Courtney Carver",
+      "category": "The Art of Living",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://bemorewithless.com/weekend-favorites-december-19-2026/",
+      "publishedAt": "2026-12-18T23:34:18+00:00",
+      "addedOn": "2026-12-19",
+      "expiresOn": "2026-12-22",
+      "summary": "Topics in the article: less, keep, weekend.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
       "image": null,
       "imageCredit": null
     }

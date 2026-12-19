@@ -1,10 +1,64 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-18T12:41:07.314765+00:00",
-  "editionDate": "2026-12-18",
+  "updatedAt": "2026-12-19T12:35:08.855352+00:00",
+  "editionDate": "2026-12-19",
   "reflection": null,
   "articles": [
+    {
+      "id": "8682a0d9f1105f9cae78bdd0",
+      "title": "it’s slow season + a cozy guide for New Year’s Eve at home",
+      "author": "Courtney Carver",
+      "source": "Courtney Carver",
+      "category": "The Art of Living",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://bemorewithless.com/weekend-favorites-december-19-2026/",
+      "publishedAt": "2026-12-18T23:34:18+00:00",
+      "addedOn": "2026-12-19",
+      "expiresOn": "2026-12-22",
+      "summary": "Topics in the article: less, keep, weekend.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "id": "db7d0cd882ef546c2240822e",
+      "title": "How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/",
+      "publishedAt": "2026-12-18T21:01:12+00:00",
+      "addedOn": "2026-12-19",
+      "expiresOn": "2026-12-22",
+      "summary": "Topics in the article: breathing, hiccup, patient.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "id": "783b618d98ef046eaa7e1ff2",
+      "title": "Bertrand Russell on the Two Ingredients of Sanity in a Crazy World",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/",
+      "publishedAt": "2026-12-18T17:27:28+00:00",
+      "addedOn": "2026-12-19",
+      "expiresOn": "2026-12-22",
+      "summary": "Topics in the article: ending, life, always.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
     {
       "id": "736894c132d89d43db3a305a",
       "title": "Information density",
@@ -184,52 +238,16 @@
       "why": "Read the original account and assess its evidence and perspective for yourself.",
       "image": null,
       "imageCredit": null
-    },
-    {
-      "id": "5034d83e456593c6f1ebeb9f",
-      "title": "Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose/",
-      "publishedAt": "2026-12-15T03:53:08+00:00",
-      "addedOn": "2026-12-16",
-      "expiresOn": "2026-12-19",
-      "summary": "Topics in the article: kerouac, poems, howl.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "id": "45d4fc6ff4bd055256c5edc3",
-      "title": "Darwin on the Power of Delight",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/11/darwin-chaos-of-delight/",
-      "publishedAt": "2026-12-12T02:57:13+00:00",
-      "addedOn": "2026-12-16",
-      "expiresOn": "2026-12-19",
-      "summary": "Topics in the article: nature, life, ourselves.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
     }
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-18T12:41:07.314765+00:00",
+    "lastAttemptAt": "2026-12-19T12:35:08.855352+00:00",
     "sourceCount": 52,
     "enabledSources": 9,
     "failedSources": 2,
-    "activeArticles": 12,
-    "newToday": 5,
+    "activeArticles": 13,
+    "newToday": 3,
     "sources": [
       {
         "id": "maria-popova",
@@ -240,7 +258,7 @@
         "attempted": 4,
         "verified": 4,
         "excluded": {
-          "outside publication window": 2
+          "outside publication window": 1
         }
       },
       {
@@ -248,9 +266,9 @@
         "name": "Ryan Holiday",
         "feed": "https://ryanholiday.net/feed/",
         "status": "ok",
-        "eligible": 1,
-        "attempted": 1,
-        "verified": 1,
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
           "outside publication window": 9
         }
@@ -284,11 +302,11 @@
         "name": "Seth Godin",
         "feed": "https://seths.blog/feed/",
         "status": "ok",
-        "eligible": 7,
+        "eligible": 6,
         "attempted": 4,
-        "verified": 1,
+        "verified": 0,
         "excluded": {
-          "substantive public article not established": 3
+          "substantive public article not established": 4
         }
       },
       {
@@ -308,11 +326,11 @@
         "name": "Courtney Carver",
         "feed": "https://bemorewithless.com/feed/",
         "status": "ok",
-        "eligible": 0,
-        "attempted": 0,
-        "verified": 0,
+        "eligible": 1,
+        "attempted": 1,
+        "verified": 1,
         "excluded": {
-          "outside publication window": 7
+          "outside publication window": 6
         }
       },
       {
@@ -332,11 +350,11 @@
         "name": "Reasons to be Cheerful",
         "feed": "https://reasonstobecheerful.world/feed/",
         "status": "ok",
-        "eligible": 1,
-        "attempted": 1,
-        "verified": 1,
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
-          "outside publication window": 4
+          "outside publication window": 5
         }
       }
     ],
