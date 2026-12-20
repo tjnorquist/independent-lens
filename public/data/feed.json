@@ -1,10 +1,46 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-19T12:35:08.855352+00:00",
-  "editionDate": "2026-12-19",
+  "updatedAt": "2026-12-20T12:36:28.119591+00:00",
+  "editionDate": "2026-12-20",
   "reflection": null,
   "articles": [
+    {
+      "id": "110ef5bd6586c23a391ace89",
+      "title": "Roots and the Meaning of Life",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/19/roots/",
+      "publishedAt": "2026-12-19T12:43:27+00:00",
+      "addedOn": "2026-12-20",
+      "expiresOn": "2026-12-23",
+      "summary": "Topics in the article: root, systems, world.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "id": "444b1652513bdf06fc615272",
+      "title": "Finding Sanity in Sprezzatura: The Lost 16th-century Italian Art of Living with Fluency, Serenity, and Openness to Wonder",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/19/sprezzatura/",
+      "publishedAt": "2026-12-19T09:00:25+00:00",
+      "addedOn": "2026-12-20",
+      "expiresOn": "2026-12-23",
+      "summary": "Topics in the article: light, word, spirit.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
     {
       "id": "8682a0d9f1105f9cae78bdd0",
       "title": "it’s slow season + a cozy guide for New Year’s Eve at home",
@@ -96,42 +132,6 @@
       "imageCredit": null
     },
     {
-      "id": "b32b37f755b0cddbaa7237df",
-      "title": "The Secret To Better Habits In 2027",
-      "author": "mattragland",
-      "source": "Ryan Holiday",
-      "category": "The Art of Living",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://ryanholiday.net/the-secret-to-better-habits-in-2027/",
-      "publishedAt": "2026-12-18T00:53:48+00:00",
-      "addedOn": "2026-12-18",
-      "expiresOn": "2026-12-21",
-      "summary": "Topics in the article: yourself, challenge, life.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "id": "6b8640243b10b1ea03ba1a4e",
-      "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/17/best-books-2026/",
-      "publishedAt": "2026-12-17T23:28:05+00:00",
-      "addedOn": "2026-12-18",
-      "expiresOn": "2026-12-21",
-      "summary": "Topics in the article: marginalian, spent, book.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
       "id": "1e9277627012e4313f7ebf23",
       "title": "How Love (Finally) Comes to You",
       "author": "Maria Popova",
@@ -148,113 +148,23 @@
       "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
       "image": null,
       "imageCredit": null
-    },
-    {
-      "id": "7a408aa89f52ac99c1e414fd",
-      "title": "Ugly fonts",
-      "author": "Seth Godin",
-      "source": "Seth Godin",
-      "category": "Business and Opportunity",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://seths.blog/2026/12/ugly-fonts/",
-      "publishedAt": "2026-12-17T10:13:00+00:00",
-      "addedOn": "2026-12-17",
-      "expiresOn": "2026-12-20",
-      "summary": "Topics in the article: typefaces, functional, cultural.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "id": "cfded0bc81701c73dceba8b7",
-      "title": "Nature Has Been Talking All Along. We’re Finally Learning to Listen.",
-      "author": "Michaela Haas",
-      "source": "Reasons to be Cheerful",
-      "category": "One Good Thing",
-      "kind": "journalism",
-      "format": "Reporting",
-      "archive": false,
-      "url": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/",
-      "publishedAt": "2026-12-17T08:00:32+00:00",
-      "addedOn": "2026-12-17",
-      "expiresOn": "2026-12-20",
-      "summary": "Topics in the article: trees, change, signals.",
-      "why": "Read the original account and assess its evidence and perspective for yourself.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "id": "73fd47191c49009295fed686",
-      "title": "How to Hold Yourself",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/16/wood/",
-      "publishedAt": "2026-12-17T00:00:47+00:00",
-      "addedOn": "2026-12-17",
-      "expiresOn": "2026-12-20",
-      "summary": "Topics in the article: tales, wandering, fairy.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "id": "750f524c34d3f772a34da6bf",
-      "title": "The Madman Who Saved Mothers: The Invention of Handwashing and the Bittersweet True Love Story Behind ‘Frankenstein’",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/",
-      "publishedAt": "2026-12-16T20:26:01+00:00",
-      "addedOn": "2026-12-17",
-      "expiresOn": "2026-12-20",
-      "summary": "Topics in the article: wollstonecraft, godwin, death.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "id": "37178becc83e4a18e4c25774",
-      "title": "What We’re Reading: Fog to the Rescue",
-      "author": "RTBC Staff",
-      "source": "Reasons to be Cheerful",
-      "category": "One Good Thing",
-      "kind": "journalism",
-      "format": "Reporting",
-      "archive": false,
-      "url": "https://reasonstobecheerful.world/what-were-reading-fog-catchers-serbia/",
-      "publishedAt": "2026-12-16T14:47:20+00:00",
-      "addedOn": "2026-12-17",
-      "expiresOn": "2026-12-20",
-      "summary": "Topics in the article: shared, peatland, contributing.",
-      "why": "Read the original account and assess its evidence and perspective for yourself.",
-      "image": null,
-      "imageCredit": null
     }
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-19T12:35:08.855352+00:00",
+    "lastAttemptAt": "2026-12-20T12:36:28.119591+00:00",
     "sourceCount": 52,
     "enabledSources": 9,
-    "failedSources": 2,
-    "activeArticles": 13,
-    "newToday": 3,
+    "failedSources": 4,
+    "activeArticles": 8,
+    "newToday": 2,
     "sources": [
       {
         "id": "maria-popova",
         "name": "Maria Popova",
         "feed": "https://www.themarginalian.org/feed/",
         "status": "ok",
-        "eligible": 4,
+        "eligible": 5,
         "attempted": 4,
         "verified": 4,
         "excluded": {
@@ -265,12 +175,12 @@
         "id": "ryan-holiday",
         "name": "Ryan Holiday",
         "feed": "https://ryanholiday.net/feed/",
-        "status": "ok",
+        "status": "source unavailable",
         "eligible": 0,
         "attempted": 0,
         "verified": 0,
         "excluded": {
-          "outside publication window": 9
+          "HTTP 415": 1
         }
       },
       {
@@ -302,7 +212,7 @@
         "name": "Seth Godin",
         "feed": "https://seths.blog/feed/",
         "status": "ok",
-        "eligible": 6,
+        "eligible": 7,
         "attempted": 4,
         "verified": 0,
         "excluded": {
@@ -325,12 +235,12 @@
         "id": "courtney-carver",
         "name": "Courtney Carver",
         "feed": "https://bemorewithless.com/feed/",
-        "status": "ok",
-        "eligible": 1,
-        "attempted": 1,
-        "verified": 1,
+        "status": "source unavailable",
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
-          "outside publication window": 6
+          "HTTP 415": 1
         }
       },
       {
@@ -342,7 +252,7 @@
         "attempted": 0,
         "verified": 0,
         "excluded": {
-          "robots.txt rate exceeds job window": 1
+          "HTTP 415": 1
         }
       },
       {
@@ -358,7 +268,10 @@
         }
       }
     ],
-    "withdrawn": {},
+    "withdrawn": {
+      "HTTP 415": 1,
+      "article link moved": 1
+    },
     "unconfirmedActive": {},
     "status": "ok"
   }
