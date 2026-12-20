@@ -1,10 +1,28 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-20T12:36:28.119591+00:00",
+  "updatedAt": "2026-12-20T15:11:54.784678+00:00",
   "editionDate": "2026-12-20",
   "reflection": null,
   "articles": [
+    {
+      "id": "85d09a2f68349bcec8927e79",
+      "title": "4 Stressful Daily Habits That May Be Wearing You Down",
+      "author": "Courtney Carver",
+      "source": "Courtney Carver",
+      "category": "The Art of Living",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://bemorewithless.com/stressful-daily-habits/",
+      "publishedAt": "2026-12-20T13:15:21+00:00",
+      "addedOn": "2026-12-20",
+      "expiresOn": "2026-12-23",
+      "summary": "Topics in the article: yourself, feel, energy.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
     {
       "id": "110ef5bd6586c23a391ace89",
       "title": "Roots and the Meaning of Life",
@@ -38,6 +56,43 @@
       "expiresOn": "2026-12-23",
       "summary": "Topics in the article: light, word, spirit.",
       "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "Dear Stranger: A New Year’s Letter",
+      "author": "Polina Pompliano",
+      "source": "The Profile",
+      "category": "One Good Thing",
+      "url": "https://www.readtheprofile.com/p/dear-stranger-a-new-years-letter",
+      "publishedAt": "2026-12-14",
+      "addedOn": "2026-12-20",
+      "summary": "Polina Pompliano invites readers to share a true story and a lesson learned with an unknown reader. Letters are due December 28, and she plans to send each participant a stranger’s letter on January 1.",
+      "why": "A free way to end the year by giving someone else a useful story.",
+      "kind": "original",
+      "archive": false,
+      "format": "Read · Community invitation",
+      "id": "3846fb5cd4f79cf72bea082d",
+      "expiresOn": "2026-12-23",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "Agape / Love",
+      "author": "BibleProject",
+      "source": "BibleProject",
+      "category": "Faith and the Human Condition",
+      "url": "https://bibleproject.com/videos/agape-love/",
+      "publishedAt": "2017-12-21",
+      "addedOn": "2026-12-20",
+      "summary": "BibleProject traces agape from a word for love to a way of treating people, including those who cannot repay it.",
+      "why": "A brief Advent reflection on love as something practiced, not just felt.",
+      "kind": "timeless",
+      "archive": true,
+      "format": "Watch · Bible study · 4:30",
+      "mediaType": "video",
+      "id": "05cc7b5290f3184e944a01c5",
+      "expiresOn": "2026-12-23",
       "image": null,
       "imageCredit": null
     },
@@ -152,21 +207,21 @@
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-20T12:36:28.119591+00:00",
+    "lastAttemptAt": "2026-12-20T15:11:54.784678+00:00",
     "sourceCount": 52,
     "enabledSources": 9,
-    "failedSources": 4,
-    "activeArticles": 8,
-    "newToday": 2,
+    "failedSources": 3,
+    "activeArticles": 11,
+    "newToday": 5,
     "sources": [
       {
         "id": "maria-popova",
         "name": "Maria Popova",
         "feed": "https://www.themarginalian.org/feed/",
         "status": "ok",
-        "eligible": 5,
-        "attempted": 4,
-        "verified": 4,
+        "eligible": 3,
+        "attempted": 3,
+        "verified": 3,
         "excluded": {
           "outside publication window": 1
         }
@@ -180,7 +235,7 @@
         "attempted": 0,
         "verified": 0,
         "excluded": {
-          "HTTP 415": 1
+          "request failed (TimeoutError)": 1
         }
       },
       {
@@ -235,12 +290,12 @@
         "id": "courtney-carver",
         "name": "Courtney Carver",
         "feed": "https://bemorewithless.com/feed/",
-        "status": "source unavailable",
-        "eligible": 0,
-        "attempted": 0,
-        "verified": 0,
+        "status": "ok",
+        "eligible": 1,
+        "attempted": 1,
+        "verified": 1,
         "excluded": {
-          "HTTP 415": 1
+          "outside publication window": 6
         }
       },
       {
@@ -252,7 +307,7 @@
         "attempted": 0,
         "verified": 0,
         "excluded": {
-          "HTTP 415": 1
+          "robots.txt rate exceeds job window": 1
         }
       },
       {
@@ -268,10 +323,7 @@
         }
       }
     ],
-    "withdrawn": {
-      "HTTP 415": 1,
-      "article link moved": 1
-    },
+    "withdrawn": {},
     "unconfirmedActive": {},
     "status": "ok"
   }

@@ -1221,6 +1221,39 @@
       "bucket": "original",
       "source": "maria-popova",
       "manual": false
+    },
+    "05cc7b5290f3184e944a01c5": {
+      "addedOn": "2026-12-20",
+      "aliases": [
+        "https://bibleproject.com/videos/agape-love"
+      ],
+      "guid": "",
+      "key": "",
+      "bucket": "timeless",
+      "source": "BibleProject",
+      "manual": true
+    },
+    "3846fb5cd4f79cf72bea082d": {
+      "addedOn": "2026-12-20",
+      "aliases": [
+        "https://www.readtheprofile.com/p/dear-stranger-a-new-years-letter"
+      ],
+      "guid": "",
+      "key": "d1a46a3cdc632d97fd7d1fb1",
+      "bucket": "original",
+      "source": "The Profile",
+      "manual": true
+    },
+    "85d09a2f68349bcec8927e79": {
+      "addedOn": "2026-12-20",
+      "aliases": [
+        "https://bemorewithless.com/stressful-daily-habits"
+      ],
+      "guid": "courtney-carver:https://bemorewithless.com/?p=125065",
+      "key": "69f5f461320d6ecaa3c5251f",
+      "bucket": "original",
+      "source": "courtney-carver",
+      "manual": false
     }
   },
   "active": {
@@ -1364,6 +1397,61 @@
       "addedOn": "2026-12-20",
       "expiresOn": "2026-12-23",
       "summary": "Topics in the article: root, systems, world.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "05cc7b5290f3184e944a01c5": {
+      "title": "Agape / Love",
+      "author": "BibleProject",
+      "source": "BibleProject",
+      "category": "Faith and the Human Condition",
+      "url": "https://bibleproject.com/videos/agape-love/",
+      "publishedAt": "2017-12-21",
+      "addedOn": "2026-12-20",
+      "summary": "BibleProject traces agape from a word for love to a way of treating people, including those who cannot repay it.",
+      "why": "A brief Advent reflection on love as something practiced, not just felt.",
+      "kind": "timeless",
+      "archive": true,
+      "format": "Watch · Bible study · 4:30",
+      "mediaType": "video",
+      "id": "05cc7b5290f3184e944a01c5",
+      "expiresOn": "2026-12-23",
+      "image": null,
+      "imageCredit": null
+    },
+    "3846fb5cd4f79cf72bea082d": {
+      "title": "Dear Stranger: A New Year’s Letter",
+      "author": "Polina Pompliano",
+      "source": "The Profile",
+      "category": "One Good Thing",
+      "url": "https://www.readtheprofile.com/p/dear-stranger-a-new-years-letter",
+      "publishedAt": "2026-12-14",
+      "addedOn": "2026-12-20",
+      "summary": "Polina Pompliano invites readers to share a true story and a lesson learned with an unknown reader. Letters are due December 28, and she plans to send each participant a stranger’s letter on January 1.",
+      "why": "A free way to end the year by giving someone else a useful story.",
+      "kind": "original",
+      "archive": false,
+      "format": "Read · Community invitation",
+      "id": "3846fb5cd4f79cf72bea082d",
+      "expiresOn": "2026-12-23",
+      "image": null,
+      "imageCredit": null
+    },
+    "85d09a2f68349bcec8927e79": {
+      "id": "85d09a2f68349bcec8927e79",
+      "title": "4 Stressful Daily Habits That May Be Wearing You Down",
+      "author": "Courtney Carver",
+      "source": "Courtney Carver",
+      "category": "The Art of Living",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://bemorewithless.com/stressful-daily-habits/",
+      "publishedAt": "2026-12-20T13:15:21+00:00",
+      "addedOn": "2026-12-20",
+      "expiresOn": "2026-12-23",
+      "summary": "Topics in the article: yourself, feel, energy.",
       "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
       "image": null,
       "imageCredit": null
