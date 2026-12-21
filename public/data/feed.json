@@ -1,10 +1,64 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-20T15:11:54.784678+00:00",
-  "editionDate": "2026-12-20",
+  "updatedAt": "2026-12-21T12:48:22.766321+00:00",
+  "editionDate": "2026-12-21",
   "reflection": null,
   "articles": [
+    {
+      "id": "13389480a7f2ab0263f77d2c",
+      "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+      "author": "Oliver Gordon",
+      "source": "Reasons to be Cheerful",
+      "category": "One Good Thing",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+      "publishedAt": "2026-12-21T08:00:20+00:00",
+      "addedOn": "2026-12-21",
+      "expiresOn": "2026-12-24",
+      "summary": "Topics in the article: city, traffic, project.",
+      "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "id": "16d7bc63ca5c0ad08c004394",
+      "title": "The Woman Who Mapped the Moon",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "publishedAt": "2026-12-21T01:43:24+00:00",
+      "addedOn": "2026-12-21",
+      "expiresOn": "2026-12-24",
+      "summary": "Topics in the article: lunar, surface, olson.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "id": "3221ef9dac737d15c9a84904",
+      "title": "I Work Like a Gardener: Artist Joan Miró on the Proper Pace for Creative Work",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/20/i-work-like-a-gardener-joan-miro/",
+      "publishedAt": "2026-12-20T23:08:47+00:00",
+      "addedOn": "2026-12-21",
+      "expiresOn": "2026-12-24",
+      "summary": "Topics in the article: stillness, picture, life.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
     {
       "id": "85d09a2f68349bcec8927e79",
       "title": "4 Stressful Daily Habits That May Be Wearing You Down",
@@ -149,93 +203,37 @@
       "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
       "image": null,
       "imageCredit": null
-    },
-    {
-      "id": "736894c132d89d43db3a305a",
-      "title": "Information density",
-      "author": "Seth Godin",
-      "source": "Seth Godin",
-      "category": "Business and Opportunity",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://seths.blog/2026/12/information-density-2/",
-      "publishedAt": "2026-12-18T10:03:00+00:00",
-      "addedOn": "2026-12-18",
-      "expiresOn": "2026-12-21",
-      "summary": "Topics in the article: context, effort, student.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "id": "c800a6f1732736b0b5f09a52",
-      "title": "The Traveling Museum of Palestinian Nature",
-      "author": "Jamie Jiang",
-      "source": "Reasons to be Cheerful",
-      "category": "One Good Thing",
-      "kind": "journalism",
-      "format": "Reporting",
-      "archive": false,
-      "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
-      "publishedAt": "2026-12-18T08:00:27+00:00",
-      "addedOn": "2026-12-18",
-      "expiresOn": "2026-12-21",
-      "summary": "Topics in the article: west, qumsiyeh, bank.",
-      "why": "Read the original account and assess its evidence and perspective for yourself.",
-      "image": null,
-      "imageCredit": null
-    },
-    {
-      "id": "1e9277627012e4313f7ebf23",
-      "title": "How Love (Finally) Comes to You",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/16/how-love-comes-to-you/",
-      "publishedAt": "2026-12-16T16:43:45+00:00",
-      "addedOn": "2026-12-18",
-      "expiresOn": "2026-12-21",
-      "summary": "Topics in the article: making, possible, life.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
     }
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-20T15:11:54.784678+00:00",
+    "lastAttemptAt": "2026-12-21T12:48:22.766321+00:00",
     "sourceCount": 52,
     "enabledSources": 9,
-    "failedSources": 3,
+    "failedSources": 2,
     "activeArticles": 11,
-    "newToday": 5,
+    "newToday": 3,
     "sources": [
       {
         "id": "maria-popova",
         "name": "Maria Popova",
         "feed": "https://www.themarginalian.org/feed/",
         "status": "ok",
-        "eligible": 3,
-        "attempted": 3,
-        "verified": 3,
-        "excluded": {
-          "outside publication window": 1
-        }
+        "eligible": 5,
+        "attempted": 4,
+        "verified": 4,
+        "excluded": {}
       },
       {
         "id": "ryan-holiday",
         "name": "Ryan Holiday",
         "feed": "https://ryanholiday.net/feed/",
-        "status": "source unavailable",
+        "status": "ok",
         "eligible": 0,
         "attempted": 0,
         "verified": 0,
         "excluded": {
-          "request failed (TimeoutError)": 1
+          "outside publication window": 9
         }
       },
       {
@@ -291,9 +289,9 @@
         "name": "Courtney Carver",
         "feed": "https://bemorewithless.com/feed/",
         "status": "ok",
-        "eligible": 1,
-        "attempted": 1,
-        "verified": 1,
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
           "outside publication window": 6
         }
@@ -315,11 +313,11 @@
         "name": "Reasons to be Cheerful",
         "feed": "https://reasonstobecheerful.world/feed/",
         "status": "ok",
-        "eligible": 0,
-        "attempted": 0,
-        "verified": 0,
+        "eligible": 1,
+        "attempted": 1,
+        "verified": 1,
         "excluded": {
-          "outside publication window": 5
+          "outside publication window": 4
         }
       }
     ],

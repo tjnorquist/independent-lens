@@ -1254,63 +1254,42 @@
       "bucket": "original",
       "source": "courtney-carver",
       "manual": false
+    },
+    "3221ef9dac737d15c9a84904": {
+      "addedOn": "2026-12-21",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/20/i-work-like-a-gardener-joan-miro"
+      ],
+      "guid": "maria-popova:http://www.brainpickings.org/?p=44373",
+      "key": "57c2c33f4079eeab6ebc2d90",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
+    },
+    "16d7bc63ca5c0ad08c004394": {
+      "addedOn": "2026-12-21",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs"
+      ],
+      "guid": "maria-popova:https://www.themarginalian.org/?p=88625",
+      "key": "ce8bc038e3bf592b42ffb5f8",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
+    },
+    "13389480a7f2ab0263f77d2c": {
+      "addedOn": "2026-12-21",
+      "aliases": [
+        "https://reasonstobecheerful.world/bogota-barrios-vitales"
+      ],
+      "guid": "reasons-to-be-cheerful:https://reasonstobecheerful.world/?p=29751",
+      "key": "b096b449cd49dfa178d00530",
+      "bucket": "journalism",
+      "source": "reasons-to-be-cheerful",
+      "manual": false
     }
   },
   "active": {
-    "736894c132d89d43db3a305a": {
-      "id": "736894c132d89d43db3a305a",
-      "title": "Information density",
-      "author": "Seth Godin",
-      "source": "Seth Godin",
-      "category": "Business and Opportunity",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://seths.blog/2026/12/information-density-2/",
-      "publishedAt": "2026-12-18T10:03:00+00:00",
-      "addedOn": "2026-12-18",
-      "expiresOn": "2026-12-21",
-      "summary": "Topics in the article: context, effort, student.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    "1e9277627012e4313f7ebf23": {
-      "id": "1e9277627012e4313f7ebf23",
-      "title": "How Love (Finally) Comes to You",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/16/how-love-comes-to-you/",
-      "publishedAt": "2026-12-16T16:43:45+00:00",
-      "addedOn": "2026-12-18",
-      "expiresOn": "2026-12-21",
-      "summary": "Topics in the article: making, possible, life.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    "c800a6f1732736b0b5f09a52": {
-      "id": "c800a6f1732736b0b5f09a52",
-      "title": "The Traveling Museum of Palestinian Nature",
-      "author": "Jamie Jiang",
-      "source": "Reasons to be Cheerful",
-      "category": "One Good Thing",
-      "kind": "journalism",
-      "format": "Reporting",
-      "archive": false,
-      "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
-      "publishedAt": "2026-12-18T08:00:27+00:00",
-      "addedOn": "2026-12-18",
-      "expiresOn": "2026-12-21",
-      "summary": "Topics in the article: west, qumsiyeh, bank.",
-      "why": "Read the original account and assess its evidence and perspective for yourself.",
-      "image": null,
-      "imageCredit": null
-    },
     "db7d0cd882ef546c2240822e": {
       "id": "db7d0cd882ef546c2240822e",
       "title": "How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups",
@@ -1453,6 +1432,60 @@
       "expiresOn": "2026-12-23",
       "summary": "Topics in the article: yourself, feel, energy.",
       "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "3221ef9dac737d15c9a84904": {
+      "id": "3221ef9dac737d15c9a84904",
+      "title": "I Work Like a Gardener: Artist Joan Miró on the Proper Pace for Creative Work",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/20/i-work-like-a-gardener-joan-miro/",
+      "publishedAt": "2026-12-20T23:08:47+00:00",
+      "addedOn": "2026-12-21",
+      "expiresOn": "2026-12-24",
+      "summary": "Topics in the article: stillness, picture, life.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "16d7bc63ca5c0ad08c004394": {
+      "id": "16d7bc63ca5c0ad08c004394",
+      "title": "The Woman Who Mapped the Moon",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "publishedAt": "2026-12-21T01:43:24+00:00",
+      "addedOn": "2026-12-21",
+      "expiresOn": "2026-12-24",
+      "summary": "Topics in the article: lunar, surface, olson.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "13389480a7f2ab0263f77d2c": {
+      "id": "13389480a7f2ab0263f77d2c",
+      "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+      "author": "Oliver Gordon",
+      "source": "Reasons to be Cheerful",
+      "category": "One Good Thing",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+      "publishedAt": "2026-12-21T08:00:20+00:00",
+      "addedOn": "2026-12-21",
+      "expiresOn": "2026-12-24",
+      "summary": "Topics in the article: city, traffic, project.",
+      "why": "Read the original account and assess its evidence and perspective for yourself.",
       "image": null,
       "imageCredit": null
     }
