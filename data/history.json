@@ -1287,63 +1287,53 @@
       "bucket": "journalism",
       "source": "reasons-to-be-cheerful",
       "manual": false
+    },
+    "40fee6fcd44d04687b15072b": {
+      "addedOn": "2026-12-22",
+      "aliases": [
+        "https://seths.blog/2026/12/when-it-breaks"
+      ],
+      "guid": "seth-godin:https://seths.blog/?p=57915",
+      "key": "",
+      "bucket": "original",
+      "source": "seth-godin",
+      "manual": false
+    },
+    "f845d31f6349e5a1ffce2066": {
+      "addedOn": "2026-12-22",
+      "aliases": [
+        "https://ryanholiday.net/what-is-new-year-new-you"
+      ],
+      "guid": "ryan-holiday:https://ryanholiday.net/?p=7990",
+      "key": "7febafbe5a7c3ec41ebb463e",
+      "bucket": "original",
+      "source": "ryan-holiday",
+      "manual": false
+    },
+    "64f0a08cb7b5d99e12f8a941": {
+      "addedOn": "2026-12-22",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/21/brian-doyle-humility-love"
+      ],
+      "guid": "maria-popova:https://www.themarginalian.org/?p=83796",
+      "key": "d148cd81e0604c08ffcf8e0f",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
+    },
+    "230ef676453ee7f080b9efb5": {
+      "addedOn": "2026-12-22",
+      "aliases": [
+        "https://www.themarginalian.org/2026/12/21/rebecca-west-music"
+      ],
+      "guid": "maria-popova:https://www.themarginalian.org/?p=86597",
+      "key": "a7a2781dbca2e663491348b6",
+      "bucket": "original",
+      "source": "maria-popova",
+      "manual": false
     }
   },
   "active": {
-    "db7d0cd882ef546c2240822e": {
-      "id": "db7d0cd882ef546c2240822e",
-      "title": "How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/",
-      "publishedAt": "2026-12-18T21:01:12+00:00",
-      "addedOn": "2026-12-19",
-      "expiresOn": "2026-12-22",
-      "summary": "Topics in the article: breathing, hiccup, patient.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    "783b618d98ef046eaa7e1ff2": {
-      "id": "783b618d98ef046eaa7e1ff2",
-      "title": "Bertrand Russell on the Two Ingredients of Sanity in a Crazy World",
-      "author": "Maria Popova",
-      "source": "Maria Popova",
-      "category": "Through the Artist’s Eyes",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/",
-      "publishedAt": "2026-12-18T17:27:28+00:00",
-      "addedOn": "2026-12-19",
-      "expiresOn": "2026-12-22",
-      "summary": "Topics in the article: ending, life, always.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
-    "8682a0d9f1105f9cae78bdd0": {
-      "id": "8682a0d9f1105f9cae78bdd0",
-      "title": "it’s slow season + a cozy guide for New Year’s Eve at home",
-      "author": "Courtney Carver",
-      "source": "Courtney Carver",
-      "category": "The Art of Living",
-      "kind": "original",
-      "format": "Essay",
-      "archive": false,
-      "url": "https://bemorewithless.com/weekend-favorites-december-19-2026/",
-      "publishedAt": "2026-12-18T23:34:18+00:00",
-      "addedOn": "2026-12-19",
-      "expiresOn": "2026-12-22",
-      "summary": "Topics in the article: less, keep, weekend.",
-      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-      "image": null,
-      "imageCredit": null
-    },
     "444b1652513bdf06fc615272": {
       "id": "444b1652513bdf06fc615272",
       "title": "Finding Sanity in Sprezzatura: The Lost 16th-century Italian Art of Living with Fluency, Serenity, and Openness to Wonder",
@@ -1486,6 +1476,78 @@
       "expiresOn": "2026-12-24",
       "summary": "Topics in the article: city, traffic, project.",
       "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": null,
+      "imageCredit": null
+    },
+    "40fee6fcd44d04687b15072b": {
+      "id": "40fee6fcd44d04687b15072b",
+      "title": "When it breaks…",
+      "author": "Seth Godin",
+      "source": "Seth Godin",
+      "category": "Business and Opportunity",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://seths.blog/2026/12/when-it-breaks/",
+      "publishedAt": "2026-12-22T10:03:00+00:00",
+      "addedOn": "2026-12-22",
+      "expiresOn": "2026-12-25",
+      "summary": "Topics in the article: package, cost, view.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "f845d31f6349e5a1ffce2066": {
+      "id": "f845d31f6349e5a1ffce2066",
+      "title": "What Is New Year, New You?",
+      "author": "Ryan Holiday",
+      "source": "Ryan Holiday",
+      "category": "The Art of Living",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://ryanholiday.net/what-is-new-year-new-you/",
+      "publishedAt": "2026-12-21T23:42:22+00:00",
+      "addedOn": "2026-12-22",
+      "expiresOn": "2026-12-25",
+      "summary": "Topics in the article: challenge, stoic, daily.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "64f0a08cb7b5d99e12f8a941": {
+      "id": "64f0a08cb7b5d99e12f8a941",
+      "title": "How to Live a Miraculous Life",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/21/brian-doyle-humility-love/",
+      "publishedAt": "2026-12-21T21:08:02+00:00",
+      "addedOn": "2026-12-22",
+      "expiresOn": "2026-12-25",
+      "summary": "Topics in the article: love, everything, humility.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
+      "image": null,
+      "imageCredit": null
+    },
+    "230ef676453ee7f080b9efb5": {
+      "id": "230ef676453ee7f080b9efb5",
+      "title": "How Not to Be a Victim of Time: Rebecca West on Music and Life",
+      "author": "Maria Popova",
+      "source": "Maria Popova",
+      "category": "Through the Artist’s Eyes",
+      "kind": "original",
+      "format": "Essay",
+      "archive": false,
+      "url": "https://www.themarginalian.org/2026/12/21/rebecca-west-music/",
+      "publishedAt": "2026-12-21T12:29:07+00:00",
+      "addedOn": "2026-12-22",
+      "expiresOn": "2026-12-25",
+      "summary": "Topics in the article: means, lives, enough.",
+      "why": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
       "image": null,
       "imageCredit": null
     }
