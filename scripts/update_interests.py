@@ -53,7 +53,9 @@ def run(root=ROOT, *, offline=False, now=None):
         output = public / f"{slug}.json"
         seed = root / "data/interest-editions" / f"{slug}.json"
         update(root, offline=offline, now=now, sources=scoped, seed_file=seed,
-               ledger_file=ledger / f"{slug}.json", output_file=output, qualifies=matcher(entry))
+               ledger_file=ledger / f"{slug}.json", output_file=output, qualifies=matcher(entry),
+               target=entry.get("target"), max_per_author=entry.get("maxPerAuthor", 2),
+               max_per_source=entry.get("maxPerSource", 2), max_per_category=entry.get("maxPerCategory", 6), edition_id=slug)
         index.append({"id": slug, "name": name, "description": entry.get("description", "")})
     atomic_json(public / "index.json", {"feeds": index})
     # Retired feeds no longer publish their old data, but keep their private-to-the-build dedup ledgers.
