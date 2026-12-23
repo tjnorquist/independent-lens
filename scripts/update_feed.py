@@ -24,8 +24,11 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 CENTRAL = ZoneInfo("America/Chicago")
 UA = "IndependentLensBot/1.0 (+public link curation; reads robots.txt)"
-AGE_LIMITS = {"original": 10, "journalism": 7, "timeless": 36500}
-TARGET = {"original": 7, "journalism": 2, "timeless": 1}
+AGE_LIMITS = {"original": 14, "journalism": 10, "timeless": 36500}
+TARGET = {"original": 5, "journalism": 10, "timeless": 1}
+MAX_PER_AUTHOR = 2
+MAX_PER_SOURCE = 2
+MAX_PER_CATEGORY = 6
 EXTENSIONS = re.compile(r"\.(?:mp[34]|m4[av]|pdf|zip|png|jpe?g|wav|mov|webp)(?:$|\?)", re.I)
 PAYWALL = re.compile(
     r"\b(?:subscribe|sign in|log in|register|create an account|become a (?:paid )?member)"
@@ -561,7 +564,7 @@ def fetch_candidates(source, today, known, first_run=False):
                     post["guid"] and source["id"] + ":" + post["guid"] in known["guids"]):
                 continue
             result["eligible"] += 1
-            if result["attempted"] >= (5 if first_run else 4):
+            if result["attempted"] >= (7 if first_run else 6):
                 continue
             if not host_allowed(post["url"], hosts):
                 excludes["unapproved article host"] += 1
@@ -665,7 +668,9 @@ def import_seeds(seed, today, history):
             raise ValueError(f"seed missing a valid URL or date: {card.get('title')}")
         if not all(clean(card.get(k)) for k in ("author", "title", "category", "why", "summary", "kind")):
             raise ValueError(f"seed missing card fields: {card.get('title')}")
-        card.update(id=preferred_id(url), url=original_url, addedOn=add_date.isoformat(), expiresOn=(add_date + timedelta(days=3)).isoformat())
+        requested_expiry = local_date(card.get("expiresOn"))
+        expiry = requested_expiry if requested_expiry and add_date < requested_expiry <= add_date + timedelta(days=45) else add_date + timedelta(days=3)
+        card.update(id=preferred_id(url), url=original_url, addedOn=add_date.isoformat(), expiresOn=expiry.isoformat())
         if not (normalize_url(card.get("image")) and clean(card.get("imageCredit"))):
             card["image"] = card["imageCredit"] = None
         if card["id"] in history["seen"]:
@@ -690,11 +695,76 @@ def get_known(history):
             "keys": {meta["key"] for meta in history["seen"].values() if meta.get("key")}}
 
 
-def select_candidates(candidates, history, today):
+
+def normalized_title_key(title):
+    return " ".join(sorted(set(tokens(title))))
+
+def title_similarity(left, right):
+    a, b = set(tokens(left)), set(tokens(right))
+    if not a or not b:
+        return 0.0
+    return len(a & b) / len(a | b)
+
+def load_edition_registry(root, today):
+    path = root / "data/edition-registry.json"
+    registry = load_json(path, {"version": 1, "articles": {}})
+    if registry.get("version") != 1 or not isinstance(registry.get("articles"), dict):
+        registry = {"version": 1, "articles": {}}
+    # Prune expired cross-edition assignments; each article has one primary home.
+    for key, entry in list(registry["articles"].items()):
+        expiry = local_date(entry.get("expiresOn"))
+        if not expiry or expiry <= today:
+            registry["articles"].pop(key)
+    return registry
+
+def save_edition_registry(root, registry, edition_id, active, today):
+    # Replace this edition's assignments with its current active cards.
+    registry["articles"] = {k: v for k, v in registry["articles"].items() if v.get("edition") != edition_id}
+    for card in active:
+        registry["articles"][card["id"]] = {
+            "edition": edition_id,
+            "url": normalize_url(card.get("url")),
+            "title": card.get("title", ""),
+            "titleKey": normalized_title_key(card.get("title", "")),
+            "source": clean(card.get("source") or card.get("author")).casefold(),
+            "addedOn": card.get("addedOn"),
+            "expiresOn": card.get("expiresOn"),
+        }
+    atomic_json(root / "data/edition-registry.json", registry)
+
+def assigned_elsewhere(card, source_name, registry, edition_id, today):
+    """Cross-edition de-duplication: one primary home per article/story.
+
+    Priority is set by build order and source assignment: Prospecting & Local
+    Life, Faith & Recovery, Starting Over, and Practical Life claim their
+    stories before Main. A later edition skips canonical-URL, normalized-title,
+    and near-duplicate-title matches already active elsewhere, and skips a
+    source already used by another edition today.
+    """
+    url = normalize_url(card.get("url"))
+    title_key = normalized_title_key(card.get("title", ""))
+    source_key = clean(source_name or card.get("source") or card.get("author")).casefold()
+    for entry in registry.get("articles", {}).values():
+        if entry.get("edition") == edition_id:
+            continue
+        if url and entry.get("url") == url:
+            return True
+        if title_key and entry.get("titleKey") == title_key:
+            return True
+        if title_similarity(card.get("title", ""), entry.get("title", "")) >= 0.82:
+            return True
+        if source_key and entry.get("source") == source_key and entry.get("addedOn") == today.isoformat():
+            return True
+    return False
+
+def select_candidates(candidates, history, today, target=None, max_per_author=MAX_PER_AUTHOR, max_per_source=MAX_PER_SOURCE, max_per_category=MAX_PER_CATEGORY, registry=None, edition_id="main"):
     known = get_known(history)
+    target = target or TARGET
     totals = Counter(meta.get("bucket") for meta in history["seen"].values() if meta["addedOn"] == today.isoformat())
-    per_author = Counter(clean(card["author"]).casefold() for card in history["active"].values()
-                         if card["addedOn"] == today.isoformat())
+    active_cards = list(history["active"].values())
+    per_author = Counter(clean(card["author"]).casefold() for card in active_cards)
+    per_source = Counter(clean(card.get("source") or card["author"]).casefold() for card in active_cards)
+    per_category = Counter(clean(card.get("category")).casefold() for card in active_cards)
     def rank(item):
         published = local_date(item["card"]["publishedAt"])
         return (published.toordinal(), item["rank"], item["card"]["id"])
@@ -706,9 +776,13 @@ def select_candidates(candidates, history, today):
         key = bibliographic_key(item["card"])
         aliases = set(item["aliases"])
         author = clean(item["card"]["author"]).casefold()
-        if (item["card"]["id"] in chosen_ids or aliases & known["aliases"] or
+        source_name = clean(item["card"].get("source") or item["card"]["author"]).casefold()
+        category = clean(item["card"].get("category")).casefold()
+        if (registry is not None and assigned_elsewhere(item["card"], item["card"].get("source"), registry, edition_id, today) or
+                item["card"]["id"] in chosen_ids or aliases & known["aliases"] or
                 item["guid"] and item["guid"] in known["guids"] or key and key in known["keys"] or
-                per_author[author] >= 2 or sum(totals.values()) >= sum(TARGET.values())):
+                per_author[author] >= max_per_author or per_source[source_name] >= max_per_source or
+                (category and per_category[category] >= max_per_category) or sum(totals.values()) >= sum(target.values())):
             return
         chosen.append(item)
         chosen_ids.add(item["card"]["id"])
@@ -719,8 +793,11 @@ def select_candidates(candidates, history, today):
             known["keys"].add(key)
         totals[item["bucket"]] += 1
         per_author[author] += 1
+        per_source[source_name] += 1
+        if category:
+            per_category[category] += 1
 
-    for bucket, cap in TARGET.items():
+    for bucket, cap in target.items():
         for item in ordered:
             if totals[bucket] >= cap:
                 break
@@ -733,14 +810,20 @@ def select_candidates(candidates, history, today):
     return chosen
 
 
-def update(root, offline=False, now=None, *, sources=None, seed_file=None, ledger_file=None, output_file=None, qualifies=None):
+def update(root, offline=False, now=None, *, sources=None, seed_file=None, ledger_file=None, output_file=None, qualifies=None, target=None, max_per_author=MAX_PER_AUTHOR, max_per_source=MAX_PER_SOURCE, max_per_category=MAX_PER_CATEGORY, edition_id="main"):
     now = now or datetime.now(timezone.utc)
     today = now.astimezone(CENTRAL).date()
     history_path = ledger_file or root / "data/history.json"
     output = output_file or root / "public/data/feed.json"
     seed = load_json(seed_file or root / "data/seed.json", {})
     config = load_json(root / "sources.json", {"sources": []})
-    all_sources = sources if sources is not None else (config if isinstance(config, list) else config["sources"])
+    configured_sources = config if isinstance(config, list) else config["sources"]
+    if sources is not None:
+        all_sources = sources
+    else:
+        # Main edition is Political & Religious. Sources assigned only to other
+        # editions must not leak into Main; unassigned legacy sources remain eligible.
+        all_sources = [s for s in configured_sources if not s.get("editions") or "main" in s.get("editions", [])]
     existed = output.exists()
     previous = load_json(output, {})
     history = load_json(history_path, {"version": 1, "seen": {}, "active": {}})
@@ -748,13 +831,17 @@ def update(root, offline=False, now=None, *, sources=None, seed_file=None, ledge
         raise ValueError("history.json is missing; restore it before regenerating the existing edition")
     if history.get("version") != 1 or not isinstance(history.get("seen"), dict) or not isinstance(history.get("active"), dict):
         raise ValueError("history.json does not match schema 1; restore it before generating")
+    registry = load_edition_registry(root, today)
     for entry in import_seeds(seed, today, history):
-        record(entry, history)
+        if not assigned_elsewhere(entry["card"], entry.get("source"), registry, edition_id, today):
+            record(entry, history)
     for id_, card in list(history["active"].items()):
         expiry = local_date(card["expiresOn"])
         if not expiry or expiry <= today:
             history["active"].pop(id_)
-    enabled = [s for s in all_sources if s.get("enabled") is True and s.get("accessReviewed") is True and s.get("feed")]
+    def is_substack(source):
+        return any("substack.com" in str(source.get(k) or "").casefold() for k in ("feed", "website", "blog", "newsletter"))
+    enabled = [s for s in all_sources if s.get("enabled") is True and s.get("accessReviewed") is True and s.get("feed") and not is_substack(s)]
     candidates = []
     health = []
     withdrawn = Counter()
@@ -776,11 +863,12 @@ def update(root, offline=False, now=None, *, sources=None, seed_file=None, ledge
             for list_, info in pool.map(lambda a: fetch_candidates(*a), args):
                 candidates += list_
                 health.append(info)
-        for item in select_candidates([i for i in candidates if qualifies is None or qualifies(i["card"])], history, today):
+        for item in select_candidates([i for i in candidates if qualifies is None or qualifies(i["card"])], history, today, target=target, max_per_author=max_per_author, max_per_source=max_per_source, max_per_category=max_per_category, registry=registry, edition_id=edition_id):
             record(item, history)
     else:
         health = previous.get("health", {}).get("sources", [])
     active = sorted(history["active"].values(), key=lambda a: (a["addedOn"], a["publishedAt"], a["id"]), reverse=True)
+    save_edition_registry(root, registry, edition_id, active, today)
     reflection = seed.get("reflection")
     reflection_date = (reflection.get("date") or reflection.get("editionDate")) if isinstance(reflection, dict) else None
     if reflection_date != today.isoformat():
