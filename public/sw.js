@@ -1,8 +1,8 @@
-const SHELL='independent-lens-shell-v5';
+const SHELL='independent-lens-shell-v6';
 const DATA='independent-lens-edition-v1';
 const local=path=>new URL(path,self.registration.scope).href;
 const scopePath=new URL(self.registration.scope).pathname;
-const files=['./','./index.html','./style.css?v=20261223b','./app.mjs?v=20261223b','./core.mjs','./manifest.webmanifest','./icons/lens.svg','./icons/cover.svg','./icons/lens-192.png','./icons/lens-512.png','./icons/lens-maskable.png','./art/shared-table.svg','./art/daily-newsman.svg?v=20261223b'].map(local);
+const files=['./','./index.html','./style.css?v=20261223c','./app.mjs?v=20261223c','./core.mjs','./manifest.webmanifest','./icons/lens.svg','./icons/cover.svg','./icons/lens-192.png','./icons/lens-512.png','./icons/lens-maskable.png','./art/shared-table.svg','./art/daily-newsman.svg?v=20261223c'].map(local);
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const cache=await caches.open(SHELL);await cache.addAll(files);await self.skipWaiting();
 })()));
