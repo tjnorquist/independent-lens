@@ -75,3 +75,18 @@ Each curated edition has a separate permanent duplicate ledger, standalone three
 - **Practical Life:** money, work, home systems, skills and broader practical how-tos. Food mainly about budget/home logistics lives here; food mainly about rebuilding/self-care lives in Starting Over.
 
 Selection rules: larger intake pool, fuller daily targets, at most 2 active cards per author and per source in an edition, category caps, and cross-edition de-duplication. Each article has one primary home edition. Build order gives Prospecting & Local Life, Faith & Recovery, Starting Over and Practical Life first claim on their stories; Main runs last and skips canonical-URL, normalized-title and near-duplicate-title matches already active elsewhere, plus sources already used by another edition that day. Curated seed cards may carry an `expiresOn` up to 45 days for lead signals and manual links; automated sources keep editions populated after seeds expire.
+
+## Article cards
+
+Cards stay simple: a small thumbnail or quiet category motif, a fuller
+2–3 sentence description, and a few information chips (edition, type,
+stage/place or event date where known, read time, published date), with
+"More about this" for why it is here, topics and source details.
+Descriptions come from publisher meta/feed descriptions written for
+sharing, or a brief extractive lead; robots `nosnippet`/`max-snippet`
+directives are honoured and full text is never copied. Thumbnails are
+small and hotlinked only from publisher-provided feed media or
+`og:image` sharing previews, credited to the publisher, never
+downloaded or used as hero art; a source can opt out with
+`imagePolicy: "none"`, and `noimageindex` is honoured. Cards without a
+suitable image get a quiet category motif instead of stock imagery.
