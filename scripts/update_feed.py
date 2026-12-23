@@ -422,8 +422,20 @@ def parse_feed(xml, feed_url):
         if not (title and stamp and link and url) or EXTENSIONS.search(url):
             continue
         guid = clean(child_text(item, "guid", "id"))
+        image = ""
+        for node in item.iter():
+            tag = local_tag(node)
+            if tag in {"thumbnail", "content", "enclosure"}:
+                candidate = node.get("url") or node.get("href") or ""
+                kind = (node.get("type") or node.get("medium") or "").casefold()
+                if candidate and (kind.startswith("image") or tag == "thumbnail" or re.search(r"\.(?:jpe?g|png|webp)(?:\?|$)", candidate, re.I)):
+                    image = normalize_url(urljoin(feed_url, candidate), keep_path=True)
+                    if image:
+                        break
+        categories = [clean(c.text) for c in item if local_tag(c) in {"category", "subject"} and clean(c.text)][:6]
         yield {"title": title[:240], "url": url, "publishedAt": stamp,
-               "description": child_text(item, "description", "summary"), "guid": guid, "requestURL": original_url, "author": feed_author(item)}
+               "description": child_text(item, "description", "summary", "encoded"), "guid": guid, "requestURL": original_url,
+               "author": feed_author(item), "image": image, "categories": categories}
 
 
 def json_dicts(node):
@@ -482,59 +494,174 @@ def check_html(html, expected_title):
     return parser, textual
 
 
-def safe_excerpt(raw):
+def strip_html(raw):
     class Stripper(HTMLParser):
         def __init__(self):
-            super().__init__()
+            super().__init__(convert_charrefs=True)
             self.parts = []
+        def handle_data(self, value):
+            self.parts.append(value)
+    parser = Stripper()
+    try:
+        parser.feed(raw or "")
+        parser.close()
+    except (ValueError, AssertionError):
+        return ""
+    return clean(" ".join(parser.parts))
 
-        def handle_data(self, s):
-            self.parts.append(s)
 
-    p = Stripper()
-    p.feed(raw or "")
-    result = clean(" ".join(p.parts))
-    return " ".join(result.split()[:15]) + ("…" if len(result.split()) > 15 else "")
+def safe_excerpt(raw, words=55):
+    result = strip_html(raw)
+    pieces = result.split()
+    return " ".join(pieces[:words]) + ("…" if len(pieces) > words else "")
+
+
+def sentences(text):
+    text = clean(text)
+    return [clean(x) for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9“\"'])", text) if len(tokens(x)) >= 5]
+
+
+BOILERPLATE = re.compile(r"(subscribe|sign in|log in|read more|continue reading|advertisement|cookie|newsletter|share this|follow us|all rights reserved|click here)", re.I)
+
+
+def significant_topics(entry, body, limit=5):
+    title_words = set(tokens(entry.get("title", "")))
+    counts = Counter(w for w in tokens(body) if 4 <= len(w) <= 26 and w.isalpha() and w not in STOP and w not in title_words)
+    topics = [w for w, n in counts.most_common(16) if n >= 2][:limit]
+    for category in entry.get("categories", []):
+        label = clean(category).casefold()
+        if label and label not in topics and len(label) <= 32:
+            topics.append(label)
+    return topics[:limit]
 
 
 def derive_summary(entry, body, source, page):
-    robot_directives = page.meta.get("robots", "").casefold()
-    if "nosnippet" in robot_directives or "max-snippet:0" in robot_directives:
-        return "A written piece from " + clean(source["name"]) + ", selected for " + clean(source["category"]) + "."
-    if source.get("allowExcerpt") is True and source.get("excerptLicense") and entry["description"]:
-        try:
-            excerpt = safe_excerpt(entry["description"])
-        except (ValueError, AssertionError):
-            excerpt = ""
-        if excerpt:
-            return "Publisher excerpt: " + excerpt
-    title_words = set(tokens(entry["title"]))
-    body_counts = Counter(w for w in tokens(body) if 4 <= len(w) <= 26 and w.isalpha() and w not in STOP and w not in title_words)
-    significant = [w for w, n in body_counts.most_common(12) if n >= 2][:3]
-    if significant:
-        return "Topics in the article: " + ", ".join(significant) + "."
-    return "A written piece from " + clean(source["name"]) + ", selected for " + clean(source["category"]) + "."
+    """A fuller 2-3 sentence card description, never the article itself.
+
+    Preference order: publisher meta/feed description written for sharing,
+    then a brief extractive lead from the opening paragraphs. Robots
+    nosnippet / max-snippet directives are honoured with a shorter,
+    original description. Total extractive text stays brief.
+    """
+    robots = page.meta.get("robots", "").casefold()
+    max_snippet = re.search(r"max-snippet:(\d+)", robots)
+    topics = significant_topics(entry, body, 4)
+    topic_line = ("It touches on " + ", ".join(topics[:3]) + ".") if topics else ""
+    if "nosnippet" in robots or (max_snippet and int(max_snippet.group(1)) == 0):
+        base = f"A {clean(source.get('kind') or 'written piece').casefold()} from {clean(source['name'])}, filed under {clean(source['category'])}."
+        return clean(base + " " + topic_line)
+    limit = int(max_snippet.group(1)) if max_snippet else 340
+    candidates = [page.meta.get("description"), page.meta.get("og:description"),
+                  page.meta.get("twitter:description"), strip_html(entry.get("description", ""))]
+    chosen = ""
+    for candidate in candidates:
+        text = clean(candidate)
+        if len(text) < 60 or BOILERPLATE.search(text[:160]):
+            continue
+        if clean(entry.get("title", "")).casefold() == text.casefold():
+            continue
+        chosen = text
+        break
+    if not chosen:
+        paragraphs = page.article_paragraphs or page.main_paragraphs or page.paragraphs
+        lead = []
+        for paragraph in paragraphs[:4]:
+            for sentence in sentences(paragraph):
+                if BOILERPLATE.search(sentence) or len(tokens(sentence)) > 42:
+                    continue
+                lead.append(sentence)
+                if len(lead) >= 2 or sum(len(tokens(x)) for x in lead) >= 42:
+                    break
+            if len(lead) >= 2:
+                break
+        chosen = " ".join(lead)
+    if chosen:
+        picked = []
+        for sentence in sentences(chosen)[:3]:
+            if sum(len(x) for x in picked) + len(sentence) > max(120, limit):
+                break
+            picked.append(sentence)
+        summary = " ".join(picked) if picked else chosen[:max(120, limit)].rstrip(" ,;:") + "…"
+        if len(sentences(summary)) < 2 and topic_line and len(summary) + len(topic_line) <= max(160, limit + 60):
+            summary = clean(summary + " " + topic_line)
+        return summary
+    base = f"From {clean(source['name'])}: a {clean(source.get('kind') or 'piece').casefold()} in {clean(source['category'])}."
+    return clean(base + " " + topic_line)
 
 
-def why_read(bucket, archived):
+def article_type(source, entry=None):
+    text = " ".join(clean(x) for x in ((entry or {}).get("title"), source.get("category"), source.get("kind"), " ".join((entry or {}).get("categories", [])))).casefold()
+    for label, pattern in (("Recipe", r"recipe|cooking|meal|kitchen"), ("Event", r"event|exhibition|gallery|concert|festival|workshop"),
+                           ("Lead signal", r"lead signal|groundbreaking|expansion|permit|opening|construction|development"),
+                           ("Teaching", r"discipleship|theology|sermon|devotional|bible|scripture"),
+                           ("Opinion", r"opinion|commentary|editorial|column"), ("How-to", r"how.to|guide|tips|handyman|skills"),
+                           ("News", r"news|reporting|politics|policy")):
+        if re.search(pattern, text):
+            return label
+    return clean(source.get("kind") or "Article")[:40]
+
+
+LOCAL_PLACES = ("Grayslake", "Waukegan", "Libertyville", "Vernon Hills", "Lincolnshire", "Crystal Lake", "Woodstock",
+                "Johnsburg", "Lindenhurst", "Zion", "Highland Park", "Lake Forest", "McHenry", "Fox Lake",
+                "Lake County", "McHenry County", "Chicago")
+STAGES = (("Groundbreaking", r"broke ground|groundbreaking"), ("Approved", r"approved|approval|zoning"),
+          ("Proposed", r"proposed|proposal|plans? for"), ("Opening soon", r"opening|opens|grand opening"),
+          ("Expansion", r"expansion|expanding|relocat"), ("Permit stage", r"permit"))
+
+
+def local_metadata(entry, summary=""):
+    text = " ".join((entry.get("title", ""), summary))
+    location = next((place for place in LOCAL_PLACES if re.search(rf"\b{re.escape(place)}\b", text)), "")
+    stage = next((label for label, pattern in STAGES if re.search(pattern, text, re.I)), "")
+    return location, stage
+
+
+def why_read(bucket, archived, source=None, entry=None):
+    source = source or {}
+    edition = source.get("primaryEdition") or ""
+    category = clean(source.get("category") or "")
     if archived:
         return "Revisit the author’s original thinking with the publication date in view."
-    return {
-        "original": "Read the ideas in the author’s own words, rather than through someone else’s coverage.",
-        "journalism": "Read the original account and assess its evidence and perspective for yourself.",
-        "timeless": "An older piece selected for the way its ideas hold up beyond the news cycle."
-    }[bucket]
+    if edition == "prospecting-local-life" or category in {"Local Life", "Lead Signals", "Business & Development"}:
+        return "Local life and public lead signals together: note the place, stage and date, then decide if it is worth a visit, a calendar entry or a prospecting follow-up."
+    if edition == "faith-recovery" or category in {"Celebrate Recovery", "12 Steps", "Christian Discipleship", "Recovery"}:
+        return "For faith and recovery today: take one honest next step — pray, reach out, attend, or practice the teaching in an ordinary moment."
+    if edition == "starting-over" or category in {"Starting Over", "Self-Help", "Food & Nourishment", "Cooking at Home"}:
+        return "A rebuilding takeaway you can use today: one small habit, meal or mindset shift that supports the life you are building."
+    if edition == "practical-life" or category in {"Money", "Work", "Home", "Skills", "Practical Life"}:
+        return "Practical help: look for the one action, number or system you can apply this week."
+    if bucket == "journalism":
+        return "Read the original account and assess its evidence and perspective for yourself."
+    if bucket == "timeless":
+        return "An older piece selected for the way its ideas hold up beyond the news cycle."
+    return "Read the ideas in the author’s own words, rather than through someone else’s coverage."
 
 
-def verified_image(page, canonical, source):
+def verified_image(page, canonical, source, entry=None):
+    """Small hotlinked thumbnail only from publisher-provided sharing media.
+
+    Uses a feed thumbnail/media image (syndication) or og:image (sharing
+    preview). Images are never downloaded, copied or enlarged into hero
+    art. A source can opt out with imagePolicy: "none"; robots
+    noimageindex is honoured. Licensed images keep their credit.
+    """
+    if clean(source.get("imagePolicy")).casefold() == "none":
+        return None, None
+    robots = page.meta.get("robots", "").casefold()
+    if "noimageindex" in robots:
+        return None, None
     policy = source.get("imageLicense")
-    if not isinstance(policy, dict) or not all(clean(policy.get(k)) for k in ("label", "url", "credit")):
+    feed_image = normalize_url((entry or {}).get("image"), keep_path=True)
+    og_image = normalize_url(urljoin(canonical, page.meta.get("og:image") or ""), keep_path=True)
+    img_url = feed_image or og_image
+    if not img_url or normalize_url(img_url) == normalize_url(canonical):
         return None, None
-    img_url = normalize_url(urljoin(canonical, page.meta.get("og:image") or ""))
-    image_hosts = {h for h in source.get("allowedImageHosts", []) if safe_host(h)}
-    if img_url == canonical or not img_url or not host_allowed(img_url, image_hosts):
-        return None, None
-    return img_url, clean(policy["credit"]) + " (" + clean(policy["label"]) + ")"
+    if isinstance(policy, dict) and all(clean(policy.get(k)) for k in ("label", "url", "credit")):
+        image_hosts = {h for h in source.get("allowedImageHosts", []) if safe_host(h)}
+        if image_hosts and not host_allowed(img_url, image_hosts):
+            return None, None
+        return img_url, clean(policy["credit"]) + " (" + clean(policy["label"]) + ")"
+    return img_url, "Image via " + clean(source.get("name") or "publisher")
 
 
 def source_bucket(source):
@@ -594,7 +721,9 @@ def fetch_candidates(source, today, known, first_run=False):
                 if any(set(c["aliases"]) & set(alias_set) for c in candidates):
                     continue
                 archived = bool(source.get("archive") or source.get("archiveOnly") or bucket == "timeless")
-                image, image_credit = verified_image(page, canonical, source)
+                summary = derive_summary(post, body, source, page)
+                location, stage = local_metadata(post, summary)
+                image, image_credit = verified_image(page, canonical, source, post)
                 author = clean(source.get("author") or post["author"] or page.meta.get("author") or source["name"])[:120]
                 if "@" in author:
                     author = source["name"]
@@ -605,8 +734,14 @@ def fetch_candidates(source, today, known, first_run=False):
                     "category": source["category"], "kind": bucket, "format": format_, "archive": archived, "url": canonical_url,
                     "publishedAt": post["publishedAt"], "addedOn": today.isoformat(),
                     "expiresOn": (today + timedelta(days=3)).isoformat(),
-                    "summary": derive_summary(post, body, source, page), "why": why_read(bucket, archived),
-                    "image": image, "imageCredit": image_credit}
+                    "summary": summary, "why": why_read(bucket, archived, source, post),
+                    "image": image, "imageCredit": image_credit,
+                    "imageAlt": clean(page.meta.get("og:image:alt") or post["title"])[:180],
+                    "edition": source.get("primaryEdition") or "main",
+                    "articleType": article_type(source, post),
+                    "readMinutes": max(1, min(60, round(len(tokens(body)) / 200) or 1)),
+                    "topics": significant_topics(post, body),
+                    "location": location, "stage": stage}
                 candidates.append({"card": card, "bucket": bucket, "source": source["id"],
                                    "aliases": alias_set, "guid": source["id"] + ":" + post["guid"] if post["guid"] else "",
                                    "rank": min(len(tokens(body)), 650)})
@@ -673,6 +808,13 @@ def import_seeds(seed, today, history):
         card.update(id=preferred_id(url), url=original_url, addedOn=add_date.isoformat(), expiresOn=expiry.isoformat())
         if not (normalize_url(card.get("image")) and clean(card.get("imageCredit"))):
             card["image"] = card["imageCredit"] = None
+        seed_source = {"category": card.get("category"), "kind": card.get("kind"), "primaryEdition": card.get("edition")}
+        card.setdefault("articleType", article_type(seed_source, card))
+        card.setdefault("topics", significant_topics(card, card.get("summary", "") + " " + card.get("why", "")))
+        location, stage = local_metadata(card, card.get("summary", ""))
+        card.setdefault("location", location)
+        card.setdefault("stage", stage)
+        card.setdefault("readMinutes", max(1, round(len(tokens(card.get("summary", ""))) / 200) or 1))
         if card["id"] in history["seen"]:
             continue
         result.append({"card": card, "bucket": source_bucket({"bucket": card.get("bucket") or card.get("kind")}) if (card.get("bucket") or card.get("kind")) in {"reporting", *TARGET} else ("timeless" if card.get("archive") else "original"),
@@ -697,10 +839,11 @@ def get_known(history):
 
 
 def normalized_title_key(title):
-    return " ".join(sorted(set(tokens(title))))
+    return " ".join(sorted({t for t in tokens(title) if len(t) > 2 and t not in STOP}))
 
 def title_similarity(left, right):
-    a, b = set(tokens(left)), set(tokens(right))
+    a = {t for t in tokens(left) if len(t) > 2 and t not in STOP}
+    b = {t for t in tokens(right) if len(t) > 2 and t not in STOP}
     if not a or not b:
         return 0.0
     return len(a & b) / len(a | b)
