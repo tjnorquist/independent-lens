@@ -96,13 +96,31 @@ Crawl-delay: 2""")
         _, body = f.check_html(page(), "Practical lessons about kindness")
         self.assertIn("patience", body)
 
-    def test_no_images_or_excerpt_without_separate_permission(self):
-        parser, body = f.check_html(page(metadata='<meta property="og:image" content="/example.jpg">'), "Practical lessons about kindness")
-        self.assertEqual(f.verified_image(parser, PUB + "/article", SOURCE), (None, None))
-        description = "Excerpt text must not be reproduced by default."
-        result = f.derive_summary({"title": "Practical lessons about kindness", "description": description}, body, SOURCE, parser)
-        self.assertNotIn("Excerpt text", result)
-        self.assertTrue(result.startswith("Topics in the article:"))
+    def test_card_description_and_sharing_thumbnail(self):
+        parser, body = f.check_html(page(metadata='<meta property="og:image" content="/example.jpg">'
+            '<meta name="description" content="A practical look at patience in ordinary routines. '
+            'It shows how endurance and kindness change household life over time.">'),
+            "Practical lessons about kindness")
+        image, credit = f.verified_image(parser, PUB + "/article", SOURCE)
+        self.assertEqual(image, PUB + "/example.jpg")
+        self.assertIn("Publisher", credit)
+        self.assertEqual(f.verified_image(parser, PUB + "/article", {**SOURCE, "imagePolicy": "none"}), (None, None))
+        result = f.derive_summary({"title": "Practical lessons about kindness", "description": ""}, body, SOURCE, parser)
+        self.assertIn("patience in ordinary routines", result)
+        self.assertGreaterEqual(len(f.sentences(result)), 2)
+        self.assertNotIn("Topics in the article:", result)
+
+    def test_nosnippet_and_feed_media(self):
+        parser, body = f.check_html(page(metadata='<meta name="robots" content="nosnippet">'),
+                                    "Practical lessons about kindness")
+        result = f.derive_summary({"title": "Practical lessons about kindness",
+                                   "description": "Publisher text that must stay out."}, body, SOURCE, parser)
+        self.assertNotIn("must stay out", result)
+        item = list(f.parse_feed(feed().replace("</item>",
+            '<media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="/thumb.jpg"/>'
+            '<category>Habits</category></item>'), SOURCE["feed"]))[0]
+        self.assertEqual(item["image"], PUB + "/thumb.jpg")
+        self.assertEqual(item["categories"], ["Habits"])
 
     def test_full_pipeline_one_story_expiration_dedup_and_withdrawal(self):
         with TemporaryDirectory() as folder:
