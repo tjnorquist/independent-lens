@@ -8,3 +8,20 @@
 @media(max-width:700px){.interest-bar{align-items:stretch;flex-direction:column}.interest-controls{justify-content:flex-start}.interest-controls select{flex:1;min-width:0;max-width:none}}
 
 .cover-note{max-width:34rem;color:var(--muted);font-size:.98rem;margin:18px 0 0}.cover-illustration img{aspect-ratio:1;object-fit:cover;border:1px solid var(--border);box-shadow:0 18px 45px #0002}@media(max-width:700px){.cover-illustration img{height:auto;max-height:340px}.cover-note{margin-top:12px}}
+
+/* Simple cards: small thumbnail or quiet motif, description does the informing. */
+.card-head{display:grid;grid-template-columns:84px 1fr;gap:15px;align-items:start}
+.thumb{margin:0;width:84px;height:84px;border-radius:6px;overflow:hidden;background:var(--wash);border:1px solid var(--border)}
+.thumb .article-image{width:100%;height:100%;aspect-ratio:1;object-fit:cover;display:block}
+.motif{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--accent)}
+.motif svg{width:38px;height:38px;opacity:.75}
+.motif-label{font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center;padding:0 4px}
+.card-heading{min-width:0}.card-heading h3{margin:.25rem 0 .4rem}
+.article .summary{font-size:1rem;line-height:1.55;margin:.85rem 0 .7rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 .55rem}
+.chip{font-size:.72rem;font-weight:650;color:var(--muted);border:1px solid var(--border);border-radius:100px;padding:.16rem .55rem;background:var(--paper)}
+.more{margin:0 0 .9rem}.more summary{cursor:pointer;font-size:.86rem;font-weight:650;color:var(--accent);padding:.25rem 0}
+.more-body{border-left:2px solid var(--border);padding:.35rem 0 .1rem .8rem;margin-top:.3rem}
+.more .why{margin:0 0 .45rem}.more-line{color:var(--muted);font-size:.86rem;margin:0 0 .35rem}
+@media(max-width:700px){.card-head{grid-template-columns:72px 1fr;gap:12px}.thumb{width:72px;height:72px}.article{padding:18px}}
+@media(min-width:701px){.article:first-child .thumb{width:104px;height:104px}.article:first-child .card-head{grid-template-columns:104px 1fr}.article:first-child img{width:100%}}
