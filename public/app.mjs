@@ -43,38 +43,70 @@ function populate(select,values,all){
 function external(text,url,className){
   const link=make('a',text,className);link.href=httpsUrl(url);link.target='_blank';link.rel='noopener noreferrer';return link;
 }
+const editionNames={main:'Main', 'prospecting-local-life':'Prospecting & Local Life','faith-recovery':'Faith & Recovery','starting-over':'Starting Over','practical-life':'Practical Life'};
+const motifLabels=[[/art|gallery|theatre|theater|music|culture/i,'Arts'],[/lead|business|development|local/i,'Local'],[/recovery|discipleship|theology|faith|religious/i,'Faith'],[/food|cooking|nourish/i,'Food'],[/money|work|home|skills|practical/i,'Practical'],[/politic|policy/i,'Public life'],[/starting|self-help|habit|mindset|health/i,'Starting over']];
+function motif(article){
+  const text=[article.category,article.articleType,article.format].join(' ');
+  const found=motifLabels.find(([pattern])=>pattern.test(text));
+  const box=make('div',null,'thumb motif');box.setAttribute('aria-hidden','true');
+  box.innerHTML='<svg viewBox="0 0 64 64" focusable="false"><circle cx="32" cy="27" r="15" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="32" cy="27" r="5" fill="currentColor"/><path d="M14 52h36M20 58h24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>';
+  box.append(make('span',found?found[1]:'Reading','motif-label'));return box;
+}
+function chip(text){return typeof text==='string'&&text.trim()?make('span',text.trim(),'chip'):null}
 function card(article){
   const root=make('article',null,'article');
   const savedAt=saved.some(a=>a.id===article.id);
   const ownedIllustration=originalArt[article.id];
   const img=ownedIllustration??article.image;
   const imageUrl=ownedIllustration?.url??httpsUrl(typeof img==='string'?img:img?.url);
+  const head=make('div',null,'card-head');
   if(imageUrl){
-    const picture=make('img',null,'article-image');picture.src=imageUrl;picture.alt=typeof img?.alt==='string'?img.alt:'';picture.loading='lazy';picture.referrerPolicy='no-referrer';
-    const figure=make('figure',null,'article-art');figure.append(picture);
-    const credit=ownedIllustration?'Original editorial illustration':article.imageCredit;
-    if(typeof credit==='string' && credit)figure.append(make('figcaption',credit,'image-credit'));
-    picture.addEventListener('error',()=>figure.remove());root.append(figure);
-  }
-  const category=make('p',label(article.category)||'Reading', 'eyebrow');
-  const title=make('h3'); title.append(external(article.title,article.url));
-  const format=typeof article.format==='string' && article.format ? article.format : kindLabels[article.kind];
-  const archive=article.archive===true ? (format && format!=='Timeless reading'?'Archived · '+format:'Archived writing') : format;
-  const by=make('p',article.author+' · Published '+displayDate(article.publishedAt)+' · Added '+displayDate(article.addedOn),'byline');
-  root.append(category,title,by);
-  if(archive)root.append(make('span',archive,'badge'));
-  if(article.summary)root.append(make('p',article.summary,'summary'));
-  if(article.why){const why=make('p',null,'why');why.append(make('strong','Why read it: '),document.createTextNode(article.why));root.append(why);}
-  const actions=make('div',null,'actions'), button=make('button',savedAt?'Bookmarked':'Bookmark','pill');
+    const figure=make('figure',null,'thumb');
+    const picture=make('img',null,'article-image');picture.src=imageUrl;
+    picture.alt=typeof article.imageAlt==='string'&&article.imageAlt?article.imageAlt:(typeof img?.alt==='string'?img.alt:'');
+    picture.loading='lazy';picture.decoding='async';picture.width=160;picture.height=160;
+    picture.addEventListener('error',()=>figure.replaceWith(motif(article)));
+    figure.append(picture);head.append(figure);
+  }else head.append(motif(article));
+  const heading=make('div',null,'card-heading');
+  heading.append(make('p',label(article.category)||'Reading','eyebrow'));
+  const title=make('h3');title.append(external(article.title,article.url));heading.append(title);
+  const source=typeof article.source==='string'&&article.source?article.source:article.author;
+  heading.append(make('p',[article.author,source!==article.author?source:''].filter(Boolean).join(' · '),'byline'));
+  head.append(heading);root.append(head);
+  // Older cards carried a mechanical "Topics in the article: x, y." summary.
+  // Turn that into topic chips and a plain description instead of showing it raw.
+  let summary=typeof article.summary==='string'?article.summary.trim():'';
+  let topics=Array.isArray(article.topics)?article.topics.filter(t=>typeof t==='string'&&t.trim()).slice(0,5):[];
+  const mechanical=summary.match(/^Topics in the article:\s*(.+?)\.?$/i);
+  if(mechanical){if(!topics.length)topics=mechanical[1].split(',').map(t=>t.trim()).filter(Boolean).slice(0,5);summary='';}
+  if(!summary)summary='A '+(article.articleType||kindLabels[article.kind]||'piece').toLowerCase()+' from '+(source||article.author)+' in '+(label(article.category)||'this edition')+(topics.length?', touching on '+topics.slice(0,3).join(', '):'')+'.';
+  root.append(make('p',summary,'summary'));
+  const format=typeof article.format==='string'&&article.format?article.format:kindLabels[article.kind];
+  const chips=make('div',null,'chips');
+  [editionNames[article.edition],article.articleType||format,article.stage,article.location,
+   article.eventDate?'Event '+displayDate(article.eventDate):'',
+   Number.isFinite(article.readMinutes)&&article.readMinutes>0?article.readMinutes+' min read':'',
+   'Published '+displayDate(article.publishedAt),article.archive?'Archived':'']
+   .map(chip).filter(Boolean).forEach(c=>chips.append(c));
+  if(chips.children.length)root.append(chips);
+  const details=make('details',null,'more');
+  details.append(make('summary','More about this'));
+  const more=make('div',null,'more-body');
+  if(article.why){const why=make('p',null,'why');why.append(make('strong','Why it’s here: '),document.createTextNode(article.why));more.append(why);}
+  if(topics.length)more.append(make('p','Topics: '+topics.join(', '),'more-line'));
+  more.append(make('p','Source: '+(source||article.author)+' · Added '+displayDate(article.addedOn)+(article.venue?' · '+article.venue:'')+(article.eventDate?' · Event '+displayDate(article.eventDate):''),'more-line'));
+  const credit=ownedIllustration?'Original editorial illustration':article.imageCredit;
+  if(imageUrl&&typeof credit==='string'&&credit)more.append(make('p',credit,'image-credit'));
+  details.append(more);root.append(details);
+  const actions=make('div',null,'actions'),button=make('button',savedAt?'Bookmarked':'Bookmark','pill');
   button.type='button';button.dataset.id=article.id;button.setAttribute('aria-pressed',String(savedAt));
   button.setAttribute('aria-label',(savedAt?'Remove bookmark: ':'Bookmark: ')+article.title);
   button.addEventListener('click',()=>{
     const old=saved;const next=toggleBookmark(saved,article);
-    if(!write(keys.saved,next)){
-      alert('This browser did not allow bookmark storage. Nothing was changed.');return;
-    }
+    if(!write(keys.saved,next)){alert('This browser did not allow bookmark storage. Nothing was changed.');return;}
     saved=next;render();
-    if(savedOnly && old.length!==next.length) $('saved-tab').focus();
+    if(savedOnly&&old.length!==next.length)$('saved-tab').focus();
     else Array.from(els.cards.querySelectorAll('button[data-id]')).find(b=>b.dataset.id===article.id)?.focus();
   });
   actions.append(external('Read original',article.url,'original'),button);root.append(actions);return root;
