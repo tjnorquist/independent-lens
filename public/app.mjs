@@ -1,7 +1,7 @@
 import {activeOn,centralDay,httpsUrl,listTerms,matches,matchesInterest,toggleBookmark,zone} from './core.mjs';
 const $=id=>document.getElementById(id);
 const keys={theme:'lens-theme-v1',saved:'lens-saved-v1',interests:'lens-interests-v1',current:'lens-current-interest-v1'};
-const categoryNames=['The World Today',"Through the Artist’s Eyes",'Outside the Mainstream','The Emerging World','Faith and the Human Condition','The Art of Living','Business and Opportunity','One Good Thing'];
+const categoryNames=['Politics','Policy','Culture','Religious News','Theology','Faith in Public Life','Local Life','Lead Signals','Business & Development','Community','Celebrate Recovery','12 Steps','Christian Discipleship','Recovery','Starting Over','Self-Help','Habits','Mindset','Food & Nourishment','Cooking at Home','Money','Work','Health','Home','Skills','Practical Life','One Good Thing'];
 const label=s=>String(s??'').replace("Artist's","Artist’s");
 const originalArt={'dd87847a4f1e49d1923890e1':{url:'./art/shared-table.svg',alt:'Editorial illustration of bowls and vegetables laid out on a shared table'}};
 const kindLabels={original:'Original writing',journalism:'Independent reporting',reporting:'Independent reporting',timeless:'Timeless reading',opinion:'Opinion',commentary:'Commentary'};
@@ -86,11 +86,11 @@ function render() {
   const displayFeed=published?publishedEditions.get(published.id):feed;
   const articles= savedOnly?saved:(displayFeed?.articles??[]).filter(a=>activeOn(a,today)&&matchesInterest(a,interest));
   const selector=$('interest');
-  selector.replaceChildren(new Option('Main edition',''),...publishedFeeds.map(i=>new Option(i.name,'published:'+i.id)),...interests.map(i=>new Option(i.name,i.id)));
+  selector.replaceChildren(new Option('Main edition — Political & Religious',''),...publishedFeeds.map(i=>new Option(i.name,'published:'+i.id)),...interests.map(i=>new Option(i.name,i.id)));
   selector.value=currentInterest;
   selector.disabled=savedOnly;
   $('edit-interest').hidden=savedOnly||!interest;
-  $('interest-hint').textContent=published?.description||'Choose an edition or create a personal feed from matching articles.';
+  $('interest-hint').textContent=published?.description||'Main is political and religious: independent reporting, policy and culture, religious news, theology, and faith in public life. Opinion and commentary are labeled.';
   const normalized=articles.map(a=>({...a,category:label(a.category)}));
   if(!savedOnly)normalized.sort((a,b)=>b.addedOn.localeCompare(a.addedOn));
   const categories=[...new Set([...categoryNames,...normalized.map(a=>a.category).filter(Boolean)])];
@@ -99,8 +99,8 @@ function render() {
   const results=normalized.filter(a=>matches(a,{query:els.query.value,category:els.category.value,author:els.author.value}));
   $('saved-count').textContent=saved.length;
   $('saved-tab').setAttribute('aria-pressed',String(savedOnly));
-  $('feed-title').textContent=savedOnly?'Saved articles':published?.name??interest?.name??'The latest edition';
-  $('feed-kicker').textContent=savedOnly?'Your reading list':published?'Curated edition':interest?'Interest feed':'The reading room';
+  $('feed-title').textContent=savedOnly?'Saved articles':published?.name??interest?.name??'Main edition';
+  $('feed-kicker').textContent=savedOnly?'Your reading list':published?'Curated edition':interest?'Interest feed':'Political & Religious';
   $('count').textContent=displayFeed||savedOnly?results.length+' '+(results.length===1?'article':'articles'):'';
   const format=new Intl.DateTimeFormat('en-US',{dateStyle:'medium',timeStyle:'short',timeZone:zone});
   const timestamp=new Date(displayFeed?.updatedAt??'');
