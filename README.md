@@ -2,7 +2,7 @@
 
 *Think freely. Live authentically. Walk faithfully.*
 
-An independent, static Progressive Web App with no advertising, accounts, analytics, paid APIs, hosting subscription, or purchased domain. The app shows a continuous three-calendar-day edition, with search, category and author filters, dark mode, and local bookmarks. It sends readers to original publishers; nothing here unlocks access to paywalled content.
+An independent, static Progressive Web App with no advertising, accounts, analytics, paid APIs, hosting subscription, or purchased domain. The dropdown editions are Main (Political & Religious), Prospecting & Local Life, Faith & Recovery, Starting Over, and Practical Life. Each shows a continuous three-calendar-day edition, with search, category and author filters, dark mode, and local bookmarks. It sends readers to original publishers; nothing here unlocks access to paywalled content.
 
 ## Status and how it works
 
@@ -64,3 +64,14 @@ Current product documentation: [GitHub Pages limits](https://docs.github.com/en/
 A separate curated edition can be commissioned in chat. Choose a name, focus, preferred writers or publications, and any exclusions. Add its entry to `data/interest-feeds.json` with a unique lowercase hyphenated `id`, `name`, optional `description`, and `sourceIds` from the reviewed registry. Optional arrays `topics`, `authors`, `include`, and `exclude` narrow the automated picks. Manually verified editorial selections live in `data/interest-editions/<id>.json` using the launch seed format. A manual pick may intentionally go beyond automatic keyword rules. The same access and copyright policy applies. Adding a source to a feed does not bypass its automated eligibility or access review.
 
 Each curated edition has a separate permanent duplicate ledger, standalone three-day article list, and publishing timestamp. The publishing workflow builds these without adding the picks to the main edition. Readers find them in the **Reading feed** menu. They can also make local-only personal filters with **Personal filter**; these watch the main edition and do not add sources or change what is publicly published.
+
+
+## Edition structure (Dec 23, 2026 rebuild)
+
+- **Main edition — Political & Religious:** balanced independent political reporting, policy/culture, religious news, theology and faith in public life. Opinion/commentary is labeled; no Substack sources are used anywhere in The Independent Lens.
+- **Prospecting & Local Life:** Lake and McHenry County local life with a big arts focus (galleries, theatre, music, art walks/festivals, classes/workshops, public art, local artists/makers) mixed with public prospecting signals (openings, construction, expansions, permits, relocations, venue changes). Public signals only — no private contacts, notes, pricing or follow-up details.
+- **Faith & Recovery:** Celebrate Recovery, 12 steps, Christian discipleship, encouragement and practical next steps. Testimonies are human-reviewed links only and are never automated, respecting anonymity and consent.
+- **Starting Over:** personal rebuilding — self-help, habits, mindset, recovery-adjacent encouragement, health/energy, and food that supports a rebuilt life (simple nourishing meals, cooking at home, budget-friendly eating).
+- **Practical Life:** money, work, home systems, skills and broader practical how-tos. Food mainly about budget/home logistics lives here; food mainly about rebuilding/self-care lives in Starting Over.
+
+Selection rules: larger intake pool, fuller daily targets, at most 2 active cards per author and per source in an edition, category caps, and cross-edition de-duplication. Each article has one primary home edition. Build order gives Prospecting & Local Life, Faith & Recovery, Starting Over and Practical Life first claim on their stories; Main runs last and skips canonical-URL, normalized-title and near-duplicate-title matches already active elsewhere, plus sources already used by another edition that day. Curated seed cards may carry an `expiresOn` up to 45 days for lead signals and manual links; automated sources keep editions populated after seeds expire.
