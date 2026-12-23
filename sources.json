@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedOn": "2026-11-26",
+  "reviewedOn": "2026-12-23",
   "sources": [
     {
       "id": "rick-rubin",
@@ -47,13 +47,13 @@
       "newsletter": "https://www.themarginalian.org/newsletter/",
       "feed": "https://www.themarginalian.org/feed/",
       "feedStatus": "verified-xml",
-      "enabled": true,
-      "accessReviewed": true,
+      "enabled": false,
+      "accessReviewed": false,
       "archiveOnly": false,
       "category": "Through the Artist’s Eyes",
       "bucket": "original",
       "kind": "Essay",
-      "notes": "First-party long-form essays. Public first-party WordPress RSS and linked FeedBurner alternative were both verified. Donation policy is separate; do not reuse illustrations or text.",
+      "notes": "First-party long-form essays. Public first-party WordPress RSS and linked FeedBurner alternative were both verified. Donation policy is separate; do not reuse illustrations or text. Disabled in Dec 23, 2026 rebuild: fewer blogs, edition-scoped reporting sources take priority.",
       "terms": "https://www.themarginalian.org/donate/privacy-terms/",
       "evidence": [
         "https://www.themarginalian.org/newsletter/",
@@ -178,7 +178,9 @@
       "category": "Outside the Mainstream",
       "bucket": "journalism",
       "kind": "Commentary",
-      "notes": "The author confirmed his return to this Substack in 2026. The RSS endpoint could not be verified from this environment; manual full-text checks only."
+      "notes": "The author confirmed his return to this Substack in 2026. The RSS endpoint could not be verified from this environment; manual full-text checks only.",
+      "editions": [],
+      "primaryEdition": null
     },
     {
       "id": "bari-weiss",
@@ -346,7 +348,9 @@
       "category": "The Art of Living",
       "bucket": "original",
       "kind": "Essay",
-      "notes": "The official essay archive and linked newsletter are useful for manual selection. Newsletter RSS could not be verified here."
+      "notes": "The official essay archive and linked newsletter are useful for manual selection. Newsletter RSS could not be verified here.",
+      "editions": [],
+      "primaryEdition": null
     },
     {
       "id": "daniel-schmachtenberger",
@@ -406,13 +410,13 @@
       "newsletter": "https://ryanholiday.net/reading-list/",
       "feed": "https://ryanholiday.net/feed/",
       "feedStatus": "verified-xml",
-      "enabled": true,
-      "accessReviewed": true,
+      "enabled": false,
+      "accessReviewed": false,
       "archiveOnly": false,
       "category": "The Art of Living",
       "bucket": "original",
       "kind": "Essay",
-      "notes": "Public written essays and reading-letter signup verified. Some posts offer optional signup; reject any compulsory gate or promotion-only material.",
+      "notes": "Public written essays and reading-letter signup verified. Some posts offer optional signup; reject any compulsory gate or promotion-only material. Disabled in Dec 23, 2026 rebuild: fewer blogs, edition-scoped reporting sources take priority.",
       "sampleFeedDate": "2026-11-25"
     },
     {
@@ -445,7 +449,9 @@
       "category": "The Art of Living",
       "bucket": "original",
       "kind": "Essay",
-      "notes": "Official public article archive and Substack verified. Archive feed endpoint returned an empty feed; no automated ingestion."
+      "notes": "Official public article archive and Substack verified. Archive feed endpoint returned an empty feed; no automated ingestion.",
+      "editions": [],
+      "primaryEdition": null
     },
     {
       "id": "lex-fridman",
@@ -471,13 +477,13 @@
       "newsletter": "https://pluralistic.net/plura-list",
       "feed": "https://pluralistic.net/feed/",
       "feedStatus": "verified-xml",
-      "enabled": true,
-      "accessReviewed": true,
+      "enabled": false,
+      "accessReviewed": false,
       "archiveOnly": false,
       "category": "The Emerging World",
       "bucket": "original",
       "kind": "Commentary",
-      "notes": "Public first-party blog. Author licenses his own nonfiction prose CC BY 4.0 with attribution; no automated excerpts/images because fiction, quotations and images are excluded from that license. Label commentary, not independent factual verification.",
+      "notes": "Public first-party blog. Author licenses his own nonfiction prose CC BY 4.0 with attribution; no automated excerpts/images because fiction, quotations and images are excluded from that license. Label commentary, not independent factual verification. Disabled in Dec 23, 2026 rebuild: fewer blogs, edition-scoped reporting sources take priority.",
       "evidence": [
         "https://pluralistic.net/2026/11/25/empire-state-strikes-back/#colophon",
         "https://pluralistic.net/robots.txt"
@@ -513,13 +519,13 @@
       "newsletter": "https://newsletter.waitbutwhy.com/",
       "feed": "https://waitbutwhy.com/feed",
       "feedStatus": "verified-xml",
-      "enabled": true,
-      "accessReviewed": true,
+      "enabled": false,
+      "accessReviewed": false,
       "archiveOnly": false,
       "category": "The Emerging World",
       "bucket": "original",
       "kind": "Essay",
-      "notes": "Public written archive and RSS verified. Cadence is intermittent; do not manufacture recency.",
+      "notes": "Public written archive and RSS verified. Cadence is intermittent; do not manufacture recency. Disabled in Dec 23, 2026 rebuild: fewer blogs, edition-scoped reporting sources take priority.",
       "sampleFeedDate": "2025-11-25"
     },
     {
@@ -552,13 +558,13 @@
       "newsletter": "https://seths.blog/subscribe/",
       "feed": "https://seths.blog/feed/",
       "feedStatus": "verified-xml",
-      "enabled": true,
-      "accessReviewed": true,
+      "enabled": false,
+      "accessReviewed": false,
       "archiveOnly": false,
       "category": "Business and Opportunity",
       "bucket": "original",
       "kind": "Essay",
-      "notes": "Public first-party essays and subscription page verified. Posts can be short; keep the full-text gate conservative.",
+      "notes": "Public first-party essays and subscription page verified. Posts can be short; keep the full-text gate conservative. Disabled in Dec 23, 2026 rebuild: fewer blogs, edition-scoped reporting sources take priority.",
       "sampleFeedDate": "2026-11-26"
     },
     {
@@ -604,13 +610,13 @@
       "newsletter": null,
       "feed": "https://beaumiles.com/feed/",
       "feedStatus": "verified-xml",
-      "enabled": true,
-      "accessReviewed": true,
+      "enabled": false,
+      "accessReviewed": false,
       "archiveOnly": false,
       "category": "The Art of Living",
       "bucket": "original",
       "kind": "Essay",
-      "notes": "Public feed and authored written samples verified; sampled writing is older. Do not substitute embedded film pages or present archive posts as fresh.",
+      "notes": "Public feed and authored written samples verified; sampled writing is older. Do not substitute embedded film pages or present archive posts as fresh. Disabled in Dec 23, 2026 rebuild: fewer blogs, edition-scoped reporting sources take priority.",
       "sampleFeedDate": "2021-12-22"
     },
     {
@@ -656,13 +662,13 @@
       "newsletter": "https://bemorewithless.com/join/",
       "feed": "https://bemorewithless.com/feed/",
       "feedStatus": "verified-xml",
-      "enabled": true,
-      "accessReviewed": true,
+      "enabled": false,
+      "accessReviewed": false,
       "archiveOnly": false,
       "category": "The Art of Living",
       "bucket": "original",
       "kind": "Essay",
-      "notes": "Public first-party minimalism writing. Feed links can carry an email-placeholder query; strip it and use the publisher’s clean canonical link. Reject promotional-only lists when not substantial.",
+      "notes": "Public first-party minimalism writing. Feed links can carry an email-placeholder query; strip it and use the publisher’s clean canonical link. Reject promotional-only lists when not substantial. Disabled in Dec 23, 2026 rebuild: fewer blogs, edition-scoped reporting sources take priority.",
       "sampleFeedDate": "2026-11-23"
     },
     {
@@ -854,13 +860,13 @@
       "newsletter": null,
       "feed": "https://philipyancey.com/feed/",
       "feedStatus": "verified-xml",
-      "enabled": true,
-      "accessReviewed": true,
+      "enabled": false,
+      "accessReviewed": false,
       "archiveOnly": false,
       "category": "Faith and the Human Condition",
       "bucket": "original",
       "kind": "Essay",
-      "notes": "Public first-party archive and RSS with dated essays verified. Last sampled post was from 2025; do not present older material as current.",
+      "notes": "Public first-party archive and RSS with dated essays verified. Last sampled post was from 2025; do not present older material as current. Disabled in Dec 23, 2026 rebuild: fewer blogs, edition-scoped reporting sources take priority.",
       "terms": "https://philipyancey.com/wpautoterms/terms-and-conditions/",
       "sampleFeedDate": "2025-12-21"
     },
@@ -908,21 +914,1800 @@
       "name": "Reasons to be Cheerful",
       "website": "https://reasonstobecheerful.world/",
       "blog": "https://reasonstobecheerful.world/",
-      "newsletter": "https://reasonstobecheerful.world/newsletters/",
+      "newsletter": null,
       "feed": "https://reasonstobecheerful.world/feed/",
-      "feedStatus": "verified-xml",
+      "feedStatus": "verified-public-feed-2026-12-23",
       "enabled": true,
       "accessReviewed": true,
       "archiveOnly": false,
-      "category": "One Good Thing",
+      "category": "Starting Over",
       "bucket": "journalism",
       "kind": "Reporting",
-      "notes": "Publisher RSS and public articles verified. Label as solutions reporting when byline and story justify it; also runs roundups. Most text is CC with credit and link, but exceptions exist and image rights vary; no default reuse.",
+      "notes": "Solutions journalism/hopeful rebuilding. Summary/link only.",
       "evidence": [
-        "https://reasonstobecheerful.world/about/",
-        "https://reasonstobecheerful.world/robots.txt"
+        "https://reasonstobecheerful.world/"
       ],
-      "sampleFeedDate": "2026-11-26"
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "propublica",
+      "name": "ProPublica",
+      "website": "https://www.propublica.org/",
+      "blog": "https://www.propublica.org/",
+      "newsletter": null,
+      "feed": "https://www.propublica.org/feeds/propublica/main",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Politics",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Independent nonprofit investigative reporting. Headline/summary/link only.",
+      "evidence": [
+        "https://www.propublica.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "the-intercept",
+      "name": "The Intercept",
+      "website": "https://theintercept.com/",
+      "blog": "https://theintercept.com/",
+      "newsletter": null,
+      "feed": "https://theintercept.com/feed/?rss",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Politics",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Progressive/civil-liberties investigative reporting; balances conservative commentary.",
+      "evidence": [
+        "https://theintercept.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "reason",
+      "name": "Reason",
+      "website": "https://reason.com/",
+      "blog": "https://reason.com/",
+      "newsletter": null,
+      "feed": "https://reason.com/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Policy",
+      "bucket": "journalism",
+      "kind": "Commentary",
+      "notes": "Libertarian reporting and commentary; label commentary/opinion clearly.",
+      "evidence": [
+        "https://reason.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "american-conservative",
+      "name": "The American Conservative",
+      "website": "https://www.theamericanconservative.com/",
+      "blog": "https://www.theamericanconservative.com/",
+      "newsletter": null,
+      "feed": "https://www.theamericanconservative.com/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Politics",
+      "bucket": "journalism",
+      "kind": "Commentary",
+      "notes": "Conservative commentary; verify article gating, headline/summary/link only.",
+      "evidence": [
+        "https://www.theamericanconservative.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "national-review",
+      "name": "National Review",
+      "website": "https://www.nationalreview.com/",
+      "blog": "https://www.nationalreview.com/",
+      "newsletter": null,
+      "feed": "https://www.nationalreview.com/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Politics",
+      "bucket": "journalism",
+      "kind": "Opinion",
+      "notes": "Manual/disabled: metered NRPLUS paywall caution.",
+      "evidence": [
+        "https://www.nationalreview.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "npr-politics",
+      "name": "NPR Politics",
+      "website": "https://www.npr.org/sections/politics/",
+      "blog": "https://www.npr.org/sections/politics/",
+      "newsletter": null,
+      "feed": "https://feeds.npr.org/1014/rss.xml",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Politics",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Public-media straight-news anchor. Summary/link only.",
+      "evidence": [
+        "https://www.npr.org/sections/politics/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "pbs-newshour-politics",
+      "name": "PBS NewsHour — Politics",
+      "website": "https://www.pbs.org/newshour/politics",
+      "blog": "https://www.pbs.org/newshour/politics",
+      "newsletter": null,
+      "feed": "https://www.pbs.org/newshour/feeds/rss/politics",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Politics",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Public-media reporting; fetcher checks robots/access and skips failures.",
+      "evidence": [
+        "https://www.pbs.org/newshour/politics"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "the-conversation-us",
+      "name": "The Conversation (US)",
+      "website": "https://theconversation.com/us",
+      "blog": "https://theconversation.com/us",
+      "newsletter": null,
+      "feed": "https://theconversation.com/us/articles.atom",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Policy",
+      "bucket": "journalism",
+      "kind": "Commentary",
+      "notes": "Academic expert analysis; filter by edition keywords. Headline/summary/link only.",
+      "evidence": [
+        "https://theconversation.com/us"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "capitol-news-illinois",
+      "name": "Capitol News Illinois",
+      "website": "https://capitolnewsillinois.com/",
+      "blog": "https://capitolnewsillinois.com/",
+      "newsletter": null,
+      "feed": "https://capitolnewsillinois.com/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Politics",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Nonprofit nonpartisan Illinois state-government reporting.",
+      "evidence": [
+        "https://capitolnewsillinois.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "wbez",
+      "name": "WBEZ Chicago",
+      "website": "https://www.wbez.org/",
+      "blog": "https://www.wbez.org/",
+      "newsletter": null,
+      "feed": "https://www.wbez.org/rss/index.xml",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Politics",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Disabled pending robots/terms review; AI-crawler caution reported.",
+      "evidence": [
+        "https://www.wbez.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "religion-news-service",
+      "name": "Religion News Service",
+      "website": "https://religionnews.com/",
+      "blog": "https://religionnews.com/",
+      "newsletter": null,
+      "feed": "https://religionnews.com/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Religious News",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Cross-tradition religion wire. Headline/summary/link only; cap source.",
+      "evidence": [
+        "https://religionnews.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "baptist-news-global",
+      "name": "Baptist News Global",
+      "website": "https://baptistnews.com/",
+      "blog": "https://baptistnews.com/",
+      "newsletter": null,
+      "feed": "https://baptistnews.com/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Faith in Public Life",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Independent Baptist-heritage news and analysis; label opinion items.",
+      "evidence": [
+        "https://baptistnews.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "catholic-news-agency",
+      "name": "Catholic News Agency",
+      "website": "https://www.catholicnewsagency.com/",
+      "blog": "https://www.catholicnewsagency.com/",
+      "newsletter": null,
+      "feed": "https://www.catholicnewsagency.com/rss/news.xml",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Religious News",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Catholic wire, traditional perspective; balances NCR.",
+      "evidence": [
+        "https://www.catholicnewsagency.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "national-catholic-reporter",
+      "name": "National Catholic Reporter",
+      "website": "https://www.ncronline.org/",
+      "blog": "https://www.ncronline.org/",
+      "newsletter": null,
+      "feed": "https://www.ncronline.org/rss.xml",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Religious News",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Independent Catholic news, reform-oriented; balances CNA.",
+      "evidence": [
+        "https://www.ncronline.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "jta",
+      "name": "Jewish Telegraphic Agency",
+      "website": "https://www.jta.org/",
+      "blog": "https://www.jta.org/",
+      "newsletter": null,
+      "feed": "https://www.jta.org/feed",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Religious News",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Global Jewish news wire. Headline/summary/link only.",
+      "evidence": [
+        "https://www.jta.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "christianity-today",
+      "name": "Christianity Today",
+      "website": "https://www.christianitytoday.com/",
+      "blog": "https://www.christianitytoday.com/",
+      "newsletter": null,
+      "feed": "https://www.christianitytoday.com/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Theology",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Manual/disabled: metered/Piano paywall caution. Site feed only, never Substack newsletters.",
+      "evidence": [
+        "https://www.christianitytoday.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "first-things",
+      "name": "First Things",
+      "website": "https://www.firstthings.com/",
+      "blog": "https://www.firstthings.com/",
+      "newsletter": null,
+      "feed": "https://www.firstthings.com/rss",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Theology",
+      "bucket": "journalism",
+      "kind": "Opinion",
+      "notes": "Manual/disabled until feed/paywall verified live.",
+      "evidence": [
+        "https://www.firstthings.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "main"
+      ],
+      "primaryEdition": "main",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "lake-county-news",
+      "name": "Lake County, IL — County News",
+      "website": "https://www.lakecountyil.gov/",
+      "blog": "https://www.lakecountyil.gov/",
+      "newsletter": null,
+      "feed": "https://www.lakecountyil.gov/RSSFeed.aspx?ModID=1&CID=County-News-1",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Local Life",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Official county public-information RSS.",
+      "evidence": [
+        "https://www.lakecountyil.gov/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "lake-county-job-center",
+      "name": "Lake County Job Center News",
+      "website": "https://www.lakecountyil.gov/",
+      "blog": "https://www.lakecountyil.gov/",
+      "newsletter": null,
+      "feed": "https://www.lakecountyil.gov/RSSFeed.aspx?ModID=1&CID=Job-Center-News-31",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Lead Signals",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Workforce/employer signals.",
+      "evidence": [
+        "https://www.lakecountyil.gov/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "lake-county-public-works",
+      "name": "Lake County Public Works Spotlight",
+      "website": "https://www.lakecountyil.gov/",
+      "blog": "https://www.lakecountyil.gov/",
+      "newsletter": null,
+      "feed": "https://www.lakecountyil.gov/RSSFeed.aspx?ModID=1&CID=Public-Works-Spotlight-51",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Lead Signals",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Infrastructure/construction-adjacent signals.",
+      "evidence": [
+        "https://www.lakecountyil.gov/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "fox-lake-news",
+      "name": "Village of Fox Lake News",
+      "website": "https://www.foxlake.org/",
+      "blog": "https://www.foxlake.org/",
+      "newsletter": null,
+      "feed": "https://il-foxlake2.civicplus.com/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Local Life",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Official village News Flash RSS.",
+      "evidence": [
+        "https://www.foxlake.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "mcc-events",
+      "name": "McHenry County College Events",
+      "website": "https://www.mchenry.edu/",
+      "blog": "https://www.mchenry.edu/",
+      "newsletter": null,
+      "feed": "https://www.mchenry.edu/events/_data/current.rss",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Arts & Events",
+      "bucket": "original",
+      "kind": "Events",
+      "notes": "Public college events RSS; arts/classes/community events.",
+      "evidence": [
+        "https://www.mchenry.edu/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "daily-herald",
+      "name": "Daily Herald",
+      "website": "https://www.dailyherald.com/",
+      "blog": "https://www.dailyherald.com/",
+      "newsletter": null,
+      "feed": "https://www.dailyherald.com/rssfeed/top-stories/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Local Life",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Commercial newspaper public feed; headline/summary/link only, keyword-filtered to Lake/McHenry, arts, development.",
+      "evidence": [
+        "https://www.dailyherald.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "chicago-reader",
+      "name": "Chicago Reader",
+      "website": "https://chicagoreader.com/",
+      "blog": "https://chicagoreader.com/",
+      "newsletter": null,
+      "feed": "https://chicagoreader.com/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Arts & Events",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Regional arts/theatre/music; filtered to Lake/McHenry places. Summary/link only.",
+      "evidence": [
+        "https://chicagoreader.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "lake-mchenry-scanner",
+      "name": "Lake and McHenry County Scanner",
+      "website": "https://www.lakemchenryscanner.com/",
+      "blog": "https://www.lakemchenryscanner.com/",
+      "newsletter": null,
+      "feed": null,
+      "feedStatus": "manual-only",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Lead Signals",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Manual-only until publisher feed/terms verified; do not use third-party mirror for republication.",
+      "evidence": [
+        "https://www.lakemchenryscanner.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "lake-county-tea",
+      "name": "The Lake County Tea",
+      "website": "https://lakecountytea.com/",
+      "blog": "https://lakecountytea.com/",
+      "newsletter": null,
+      "feed": null,
+      "feedStatus": "manual-only",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Local Life",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Manual curated seeds only; no verified RSS. Do not republish full text.",
+      "evidence": [
+        "https://lakecountytea.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "artslink-north",
+      "name": "ArtsLink North",
+      "website": "https://artslinknorth.com/",
+      "blog": "https://artslinknorth.com/",
+      "newsletter": null,
+      "feed": null,
+      "feedStatus": "manual-only",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Arts & Events",
+      "bucket": "original",
+      "kind": "Events",
+      "notes": "Manual-only: robot challenge on fetch; verify feed in live browser before automation.",
+      "evidence": [
+        "https://artslinknorth.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "visit-lake-county",
+      "name": "Visit Lake County",
+      "website": "https://www.visitlakecounty.org/",
+      "blog": "https://www.visitlakecounty.org/",
+      "newsletter": null,
+      "feed": null,
+      "feedStatus": "manual-only",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Arts & Events",
+      "bucket": "original",
+      "kind": "Events",
+      "notes": "Manual-only tourism/arts calendar; verify dates with organizer.",
+      "evidence": [
+        "https://www.visitlakecounty.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "naturally-mchenry-county",
+      "name": "Naturally McHenry County",
+      "website": "https://www.naturallymchenrycounty.com/",
+      "blog": "https://www.naturallymchenrycounty.com/",
+      "newsletter": null,
+      "feed": null,
+      "feedStatus": "manual-only",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Arts & Events",
+      "bucket": "original",
+      "kind": "Events",
+      "notes": "Manual-only tourism/events; verify dates with organizer.",
+      "evidence": [
+        "https://www.naturallymchenrycounty.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "grayslake-village-center",
+      "name": "Grayslake Village Center",
+      "website": "https://grayslakevillagecenter.com/",
+      "blog": "https://grayslakevillagecenter.com/",
+      "newsletter": null,
+      "feed": null,
+      "feedStatus": "manual-only",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Arts & Events",
+      "bucket": "original",
+      "kind": "Events",
+      "notes": "Manual-only downtown/arts calendar; watch stale listings.",
+      "evidence": [
+        "https://grayslakevillagecenter.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "adler-arts-center",
+      "name": "Adler Arts Center",
+      "website": "https://adlercenter.org/",
+      "blog": "https://adlercenter.org/",
+      "newsletter": null,
+      "feed": null,
+      "feedStatus": "manual-only",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Arts & Events",
+      "bucket": "original",
+      "kind": "Events",
+      "notes": "Manual-only exhibitions/classes; date-check every item.",
+      "evidence": [
+        "https://adlercenter.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "clc-arts",
+      "name": "College of Lake County Arts",
+      "website": "https://www.clcillinois.edu/",
+      "blog": "https://www.clcillinois.edu/",
+      "newsletter": null,
+      "feed": null,
+      "feedStatus": "manual-only",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Arts & Events",
+      "bucket": "original",
+      "kind": "Events",
+      "notes": "Manual-only gallery/James Lumber Center; CLC newsroom reuse with credit, no verified RSS.",
+      "evidence": [
+        "https://www.clcillinois.edu/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "raue-center",
+      "name": "Raue Center / McHenry County Arts",
+      "website": "https://mchenryarts.org/",
+      "blog": "https://mchenryarts.org/",
+      "newsletter": null,
+      "feed": null,
+      "feedStatus": "manual-only",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Arts & Events",
+      "bucket": "original",
+      "kind": "Events",
+      "notes": "Manual-only until main feed verified; narrow stale category feed not seeded.",
+      "evidence": [
+        "https://mchenryarts.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "prospecting-local-life"
+      ],
+      "primaryEdition": "prospecting-local-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "celebrate-recovery-testimonies",
+      "name": "Celebrate Recovery — Testimonies",
+      "website": "https://celebraterecovery.com/testimonies/",
+      "blog": "https://celebraterecovery.com/testimonies/",
+      "newsletter": null,
+      "feed": null,
+      "feedStatus": "manual-only",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Celebrate Recovery",
+      "bucket": "original",
+      "kind": "Testimonies",
+      "notes": "Manual human-reviewed links only. Signed consent/anonymity rules; never automate testimonies.",
+      "evidence": [
+        "https://celebraterecovery.com/testimonies/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "faith-recovery"
+      ],
+      "primaryEdition": "faith-recovery",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "desiring-god",
+      "name": "Desiring God",
+      "website": "https://www.desiringgod.org/",
+      "blog": "https://www.desiringgod.org/",
+      "newsletter": null,
+      "feed": "http://rss.desiringgod.org/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Christian Discipleship",
+      "bucket": "original",
+      "kind": "Teaching",
+      "notes": "Scripture-shaped teaching; directory-sourced feed, fetcher verifies access/robots.",
+      "evidence": [
+        "https://www.desiringgod.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "faith-recovery"
+      ],
+      "primaryEdition": "faith-recovery",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "gospel-coalition",
+      "name": "The Gospel Coalition",
+      "website": "https://www.thegospelcoalition.org/",
+      "blog": "https://www.thegospelcoalition.org/",
+      "newsletter": null,
+      "feed": "https://www.thegospelcoalition.org/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Christian Discipleship",
+      "bucket": "original",
+      "kind": "Teaching",
+      "notes": "High volume; filtered to discipleship/recovery/encouragement terms.",
+      "evidence": [
+        "https://www.thegospelcoalition.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "faith-recovery"
+      ],
+      "primaryEdition": "faith-recovery",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "ligonier-blog",
+      "name": "Ligonier Ministries Blog",
+      "website": "https://www.ligonier.org/",
+      "blog": "https://www.ligonier.org/",
+      "newsletter": null,
+      "feed": "https://feeds.feedblitz.com/ligonierministriesblog",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Christian Discipleship",
+      "bucket": "original",
+      "kind": "Teaching",
+      "notes": "Doctrine/Christian-life teaching; avoid store promos.",
+      "evidence": [
+        "https://www.ligonier.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "faith-recovery"
+      ],
+      "primaryEdition": "faith-recovery",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "youversion-blog",
+      "name": "YouVersion Blog",
+      "website": "https://blog.youversion.com/",
+      "blog": "https://blog.youversion.com/",
+      "newsletter": null,
+      "feed": "https://blog.youversion.com/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Christian Discipleship",
+      "bucket": "original",
+      "kind": "Encouragement",
+      "notes": "Bible plans/stories; human-review sensitive stories in curation.",
+      "evidence": [
+        "https://blog.youversion.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "faith-recovery"
+      ],
+      "primaryEdition": "faith-recovery",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "smart-recovery-blog",
+      "name": "SMART Recovery USA Blog",
+      "website": "https://smartrecovery.org/",
+      "blog": "https://smartrecovery.org/",
+      "newsletter": null,
+      "feed": "https://smartrecovery.org/blog/rss.xml",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "12 Steps",
+      "bucket": "original",
+      "kind": "Recovery Tools",
+      "notes": "Secular recovery tools; label clearly, not Christian discipleship. Human-review lived-experience posts.",
+      "evidence": [
+        "https://smartrecovery.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "faith-recovery"
+      ],
+      "primaryEdition": "faith-recovery",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "samhsa-blog",
+      "name": "SAMHSA Blog",
+      "website": "https://www.samhsa.gov/",
+      "blog": "https://www.samhsa.gov/",
+      "newsletter": null,
+      "feed": "https://www.samhsa.gov/blog/rss",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Recovery",
+      "bucket": "journalism",
+      "kind": "Public Health",
+      "notes": "Government recovery resources; filter reader-facing hope/recovery items.",
+      "evidence": [
+        "https://www.samhsa.gov/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "faith-recovery"
+      ],
+      "primaryEdition": "faith-recovery",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "crossway-articles",
+      "name": "Crossway Articles",
+      "website": "https://www.crossway.org/",
+      "blog": "https://www.crossway.org/",
+      "newsletter": null,
+      "feed": "https://www.crossway.org/articles/rss/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Christian Discipleship",
+      "bucket": "original",
+      "kind": "Teaching",
+      "notes": "Christian teaching/articles.",
+      "evidence": [
+        "https://www.crossway.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "faith-recovery"
+      ],
+      "primaryEdition": "faith-recovery",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "i-am-second",
+      "name": "I Am Second",
+      "website": "https://www.iamsecond.com/film/the-stories-of-i-am-second/",
+      "blog": "https://www.iamsecond.com/film/the-stories-of-i-am-second/",
+      "newsletter": null,
+      "feed": null,
+      "feedStatus": "manual-only",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Celebrate Recovery",
+      "bucket": "original",
+      "kind": "Testimonies",
+      "notes": "Manual human-reviewed testimony links only.",
+      "evidence": [
+        "https://www.iamsecond.com/film/the-stories-of-i-am-second/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "faith-recovery"
+      ],
+      "primaryEdition": "faith-recovery",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "ask-a-manager",
+      "name": "Ask a Manager",
+      "website": "https://www.askamanager.org/",
+      "blog": "https://www.askamanager.org/",
+      "newsletter": null,
+      "feed": "https://www.askamanager.org/feed",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Starting Over",
+      "bucket": "original",
+      "kind": "Career",
+      "notes": "Career fresh starts; filter hard, summarize advice not reader letters.",
+      "evidence": [
+        "https://www.askamanager.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "tiny-buddha",
+      "name": "Tiny Buddha",
+      "website": "https://tinybuddha.com/",
+      "blog": "https://tinybuddha.com/",
+      "newsletter": null,
+      "feed": "https://tinybuddha.com/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Self-Help",
+      "bucket": "original",
+      "kind": "Essays",
+      "notes": "Personal essays/healing; label secular wisdom framing, human-review sensitivity.",
+      "evidence": [
+        "https://tinybuddha.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "zen-habits",
+      "name": "Zen Habits",
+      "website": "https://zenhabits.net/",
+      "blog": "https://zenhabits.net/",
+      "newsletter": null,
+      "feed": "https://zenhabits.net/index.xml",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Habits",
+      "bucket": "original",
+      "kind": "Essays",
+      "notes": "Habits/simplicity; headline/summary/link only.",
+      "evidence": [
+        "https://zenhabits.net/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "good-news-network",
+      "name": "Good News Network",
+      "website": "https://www.goodnewsnetwork.org/",
+      "blog": "https://www.goodnewsnetwork.org/",
+      "newsletter": null,
+      "feed": "https://www.goodnewsnetwork.org/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Starting Over",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Positive news; filter hard and verify claims.",
+      "evidence": [
+        "https://www.goodnewsnetwork.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "nih-news-in-health-starting",
+      "name": "NIH News in Health",
+      "website": "https://newsinhealth.nih.gov/",
+      "blog": "https://newsinhealth.nih.gov/",
+      "newsletter": null,
+      "feed": "https://newsinhealth.nih.gov/rss",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Health & Energy",
+      "bucket": "journalism",
+      "kind": "Health",
+      "notes": "Practical health; NIH sharing encouraged with acknowledgement. Primary home Starting Over for rebuilding health.",
+      "evidence": [
+        "https://newsinhealth.nih.gov/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "mayo-clinic-news-network",
+      "name": "Mayo Clinic News Network",
+      "website": "https://newsnetwork.mayoclinic.org/",
+      "blog": "https://newsnetwork.mayoclinic.org/",
+      "newsletter": null,
+      "feed": "https://newsnetwork.mayoclinic.org/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Health & Energy",
+      "bucket": "journalism",
+      "kind": "Health",
+      "notes": "Institutional health news; label source, medical disclaimer in edition description.",
+      "evidence": [
+        "https://newsnetwork.mayoclinic.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "cleveland-clinic-health-essentials",
+      "name": "Cleveland Clinic Health Essentials",
+      "website": "https://health.clevelandclinic.org/",
+      "blog": "https://health.clevelandclinic.org/",
+      "newsletter": null,
+      "feed": "https://health.clevelandclinic.org/feed.xml",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Health & Energy",
+      "bucket": "journalism",
+      "kind": "Health",
+      "notes": "Consumer health explainers; summary/link only.",
+      "evidence": [
+        "https://health.clevelandclinic.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "cfpb-newsroom",
+      "name": "Consumer Financial Protection Bureau — Newsroom",
+      "website": "https://www.consumerfinance.gov/",
+      "blog": "https://www.consumerfinance.gov/",
+      "newsletter": null,
+      "feed": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Money",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Government consumer-finance actions/alerts.",
+      "evidence": [
+        "https://www.consumerfinance.gov/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "practical-life"
+      ],
+      "primaryEdition": "practical-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "nerdwallet",
+      "name": "NerdWallet",
+      "website": "https://www.nerdwallet.com/",
+      "blog": "https://www.nerdwallet.com/",
+      "newsletter": null,
+      "feed": "https://www.nerdwallet.com/blog/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Money",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Commercial personal finance; flag affiliate/commercial recommendations.",
+      "evidence": [
+        "https://www.nerdwallet.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "practical-life"
+      ],
+      "primaryEdition": "practical-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "bogleheads-blog",
+      "name": "Bogleheads Blog",
+      "website": "https://www.bogleheads.org/",
+      "blog": "https://www.bogleheads.org/",
+      "newsletter": null,
+      "feed": "https://www.bogleheads.org/blog/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Money",
+      "bucket": "original",
+      "kind": "Education",
+      "notes": "Community investing education; not financial advice.",
+      "evidence": [
+        "https://www.bogleheads.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "practical-life"
+      ],
+      "primaryEdition": "practical-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "mit-sloan-review",
+      "name": "MIT Sloan Management Review",
+      "website": "https://sloanreview.mit.edu/",
+      "blog": "https://sloanreview.mit.edu/",
+      "newsletter": null,
+      "feed": "https://sloanreview.mit.edu/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Work",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Management/work; check article access, summary/link only.",
+      "evidence": [
+        "https://sloanreview.mit.edu/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "practical-life"
+      ],
+      "primaryEdition": "practical-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "bls-latest-numbers",
+      "name": "U.S. Bureau of Labor Statistics — Latest Numbers",
+      "website": "https://www.bls.gov/",
+      "blog": "https://www.bls.gov/",
+      "newsletter": null,
+      "feed": "https://www.bls.gov/feed/bls_latest.rss",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Work",
+      "bucket": "journalism",
+      "kind": "Data",
+      "notes": "Official labor/price indicators; preserve release dates.",
+      "evidence": [
+        "https://www.bls.gov/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "practical-life"
+      ],
+      "primaryEdition": "practical-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "cdc-travel-notices",
+      "name": "CDC Travelers’ Health — Travel Notices",
+      "website": "https://wwwnc.cdc.gov/travel/",
+      "blog": "https://wwwnc.cdc.gov/travel/",
+      "newsletter": null,
+      "feed": "https://wwwnc.cdc.gov/travel/rss/notices.xml",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Practical Life",
+      "bucket": "journalism",
+      "kind": "Alerts",
+      "notes": "Travel health notices; preserve dates/levels.",
+      "evidence": [
+        "https://wwwnc.cdc.gov/travel/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "practical-life"
+      ],
+      "primaryEdition": "practical-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "usda-latest-releases",
+      "name": "USDA — Latest News Releases",
+      "website": "https://www.usda.gov/",
+      "blog": "https://www.usda.gov/",
+      "newsletter": null,
+      "feed": "https://www.usda.gov/rss/latest-releases.xml",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Home",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Food/home/rural programs; filter relevance. Food logistics home here, rebuilding food in Starting Over.",
+      "evidence": [
+        "https://www.usda.gov/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "practical-life"
+      ],
+      "primaryEdition": "practical-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "family-handyman",
+      "name": "Family Handyman",
+      "website": "https://www.familyhandyman.com/",
+      "blog": "https://www.familyhandyman.com/",
+      "newsletter": null,
+      "feed": "https://www.familyhandyman.com/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Home",
+      "bucket": "original",
+      "kind": "How-To",
+      "notes": "DIY/home; summary/link only, safety/code framing.",
+      "evidence": [
+        "https://www.familyhandyman.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "practical-life"
+      ],
+      "primaryEdition": "practical-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "popular-mechanics-home",
+      "name": "Popular Mechanics — Home",
+      "website": "https://www.popularmechanics.com/",
+      "blog": "https://www.popularmechanics.com/",
+      "newsletter": null,
+      "feed": "https://www.popularmechanics.com/rss/home.xml",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Home",
+      "bucket": "journalism",
+      "kind": "How-To",
+      "notes": "Disabled: metered/subscription risk.",
+      "evidence": [
+        "https://www.popularmechanics.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "practical-life"
+      ],
+      "primaryEdition": "practical-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "website": "https://lifehacker.com/",
+      "blog": "https://lifehacker.com/",
+      "newsletter": null,
+      "feed": "https://lifehacker.com/feed/rss",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Skills",
+      "bucket": "original",
+      "kind": "How-To",
+      "notes": "High volume practical advice; filter/dedupe, summary/link only.",
+      "evidence": [
+        "https://lifehacker.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "practical-life"
+      ],
+      "primaryEdition": "practical-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "how-to-geek",
+      "name": "How-To Geek",
+      "website": "https://www.howtogeek.com/",
+      "blog": "https://www.howtogeek.com/",
+      "newsletter": null,
+      "feed": "https://www.howtogeek.com/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Skills",
+      "bucket": "original",
+      "kind": "How-To",
+      "notes": "Tech how-tos; filter to practical home/work tech.",
+      "evidence": [
+        "https://www.howtogeek.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "practical-life"
+      ],
+      "primaryEdition": "practical-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "smithsonian-magazine",
+      "name": "Smithsonian Magazine",
+      "website": "https://www.smithsonianmag.com/",
+      "blog": "https://www.smithsonianmag.com/",
+      "newsletter": null,
+      "feed": "https://www.smithsonianmag.com/rss/latest_articles/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Practical Life",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Useful ideas/science/history; curate fit.",
+      "evidence": [
+        "https://www.smithsonianmag.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "practical-life"
+      ],
+      "primaryEdition": "practical-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "atlas-obscura",
+      "name": "Atlas Obscura",
+      "website": "https://www.atlasobscura.com/",
+      "blog": "https://www.atlasobscura.com/",
+      "newsletter": null,
+      "feed": "https://www.atlasobscura.com/feeds/latest",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Practical Life",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Places/curiosity; label place entries vs reported articles.",
+      "evidence": [
+        "https://www.atlasobscura.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "practical-life"
+      ],
+      "primaryEdition": "practical-life",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "greater-good",
+      "name": "Greater Good Science Center",
+      "website": "https://greatergood.berkeley.edu/",
+      "blog": "https://greatergood.berkeley.edu/",
+      "newsletter": null,
+      "feed": "https://greatergood.berkeley.edu/site/rss/articles",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Mindset",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "UC Berkeley habits, gratitude, resilience, relationships. Articles feed only.",
+      "evidence": [
+        "https://greatergood.berkeley.edu/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "npr-health",
+      "name": "NPR Health",
+      "website": "https://www.npr.org/sections/health/",
+      "blog": "https://www.npr.org/sections/health/",
+      "newsletter": null,
+      "feed": "https://feeds.npr.org/1128/rss.xml",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Health & Energy",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Filtered to wellness, sleep, movement, mental health and nutrition; policy/industry belongs elsewhere.",
+      "evidence": [
+        "https://www.npr.org/sections/health/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "npr-food",
+      "name": "NPR Food",
+      "website": "https://www.npr.org/sections/food/",
+      "blog": "https://www.npr.org/sections/food/",
+      "newsletter": null,
+      "feed": "https://www.npr.org/rss/rss.php?id=1053",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Food & Nourishment",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Home cooking/nutrition primary home Starting Over; culture/restaurant items excluded by include rules.",
+      "evidence": [
+        "https://www.npr.org/sections/food/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "harvard-health-blog",
+      "name": "Harvard Health Blog",
+      "website": "https://www.health.harvard.edu/blog",
+      "blog": "https://www.health.harvard.edu/blog",
+      "newsletter": null,
+      "feed": "https://www.health.harvard.edu/blog/feed",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Health & Energy",
+      "bucket": "original",
+      "kind": "Health",
+      "notes": "Manual/disabled until article access verified; subscription upsells.",
+      "evidence": [
+        "https://www.health.harvard.edu/blog"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "apa-press-releases",
+      "name": "American Psychological Association",
+      "website": "https://www.apa.org/",
+      "blog": "https://www.apa.org/",
+      "newsletter": null,
+      "feed": "https://www.apa.org/news/press/releases/press-release-rss.xml",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Mindset",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Study-based mindset items; press-release tone, use sparingly.",
+      "evidence": [
+        "https://www.apa.org/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "budget-bytes",
+      "name": "Budget Bytes",
+      "website": "https://www.budgetbytes.com/",
+      "blog": "https://www.budgetbytes.com/",
+      "newsletter": null,
+      "feed": "https://www.budgetbytes.com/feed/",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Cooking at Home",
+      "bucket": "original",
+      "kind": "Recipes",
+      "notes": "Budget-friendly home cooking supporting a rebuilt life.",
+      "evidence": [
+        "https://www.budgetbytes.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "the-kitchn",
+      "name": "The Kitchn",
+      "website": "https://www.thekitchn.com/",
+      "blog": "https://www.thekitchn.com/",
+      "newsletter": null,
+      "feed": "https://www.thekitchn.com/main.rss",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Cooking at Home",
+      "bucket": "original",
+      "kind": "Recipes",
+      "notes": "High volume/commerce: source cap applies; simple dinners/meal prep/pantry only by include rules.",
+      "evidence": [
+        "https://www.thekitchn.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "serious-eats",
+      "name": "Serious Eats",
+      "website": "https://www.seriouseats.com/",
+      "blog": "https://www.seriouseats.com/",
+      "newsletter": null,
+      "feed": "https://feeds-api.dotdashmeredith.com/v1/rss/google/ad57d421-0ff5-41e7-a5da-f2167b6d7f7a",
+      "feedStatus": "verified-public-feed-2026-12-23",
+      "enabled": true,
+      "accessReviewed": true,
+      "archiveOnly": false,
+      "category": "Cooking at Home",
+      "bucket": "journalism",
+      "kind": "Reporting",
+      "notes": "Technique/home cooking; opaque feed URL may rotate, health check in feed output.",
+      "evidence": [
+        "https://www.seriouseats.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
+    },
+    {
+      "id": "eatingwell",
+      "name": "EatingWell",
+      "website": "https://www.eatingwell.com/",
+      "blog": "https://www.eatingwell.com/",
+      "newsletter": null,
+      "feed": null,
+      "feedStatus": "manual-only",
+      "enabled": false,
+      "accessReviewed": false,
+      "archiveOnly": false,
+      "category": "Food & Nourishment",
+      "bucket": "original",
+      "kind": "Recipes",
+      "notes": "Manual-only until unpaginated feed verified; do not encode paginated feed URL.",
+      "evidence": [
+        "https://www.eatingwell.com/"
+      ],
+      "sampleFeedDate": "2026-12-23",
+      "editions": [
+        "starting-over"
+      ],
+      "primaryEdition": "starting-over",
+      "testimonyAutomation": false
     }
   ]
 }
