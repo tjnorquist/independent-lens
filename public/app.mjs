@@ -22,7 +22,7 @@ const prefersDark=matchMedia('(prefers-color-scheme: dark)');
 function setTheme(value){
   const t=value==='dark'?'dark':'light';
   document.documentElement.dataset.theme=t;
-  document.querySelector('meta[name="theme-color"]').content=t==='dark'?'#18221b':'#f4f0e6';
+  document.querySelector('meta[name="theme-color"]').content=t==='dark'?'#081426':'#0d1b33';
   themeControl.setAttribute('aria-label',t==='dark'?'Switch to light mode':'Switch to dark mode');
   themeControl.title=t==='dark'?'Light mode':'Dark mode';
 }
