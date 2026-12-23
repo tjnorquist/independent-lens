@@ -161,6 +161,26 @@ Crawl-delay: 2""")
             with self.assertRaises(ValueError):
                 f.update(root, offline=True, now=WHEN)
 
+    def test_cross_edition_dedupe_and_caps(self):
+        today = date(2026, 12, 23)
+        registry = {"version": 1, "articles": {"x": {
+            "edition": "prospecting-local-life", "url": "https://example.org/story",
+            "title": "New gallery opens in Waukegan", "titleKey": f.normalized_title_key("New gallery opens in Waukegan"),
+            "source": "local paper", "addedOn": "2026-12-23", "expiresOn": "2026-12-26"}}}
+        card = {"id": "y", "title": "Waukegan new gallery opens", "author": "A", "source": "Other",
+                "category": "Politics", "url": "https://example.org/other?utm_source=x", "publishedAt": "2026-12-23", "addedOn": "2026-12-23"}
+        self.assertTrue(f.assigned_elsewhere(card, card["source"], registry, "main", today))
+        same_source = dict(card, title="Different headline entirely", source="Local Paper")
+        self.assertTrue(f.assigned_elsewhere(same_source, same_source["source"], registry, "main", today))
+
+    def test_substack_never_enabled(self):
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            source = dict(SOURCE, feed="https://example.substack.com/feed", website="https://example.substack.com/")
+            f.atomic_json(root / "sources.json", {"sources": [source]})
+            out = f.update(root, offline=True, now=WHEN)
+            self.assertEqual(out["health"]["enabledSources"], 0)
+
 
 if __name__ == "__main__":
     unittest.main()
