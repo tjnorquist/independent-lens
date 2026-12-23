@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "timezone": "America/Chicago",
+  "updatedAt": "2026-12-23T12:30:00+00:00",
+  "editionDate": "2026-12-23",
+  "reflection": null,
+  "articles": [],
+  "health": {
+    "mode": "seed-only",
+    "lastAttemptAt": null,
+    "sourceCount": 13,
+    "enabledSources": 12,
+    "failedSources": 0,
+    "activeArticles": 0,
+    "newToday": 0,
+    "sources": [],
+    "withdrawn": {},
+    "unconfirmedActive": {},
+    "status": "offline"
+  }
+}

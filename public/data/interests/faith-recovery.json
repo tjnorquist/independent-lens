@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "timezone": "America/Chicago",
+  "updatedAt": "2026-12-23T12:30:00+00:00",
+  "editionDate": "2026-12-23",
+  "reflection": null,
+  "articles": [
+    {
+      "title": "I Am Second stories",
+      "author": "I Am Second",
+      "source": "I Am Second",
+      "category": "Celebrate Recovery",
+      "url": "https://www.iamsecond.com/film/the-stories-of-i-am-second/",
+      "publishedAt": "2026-12-23",
+      "addedOn": "2026-12-23",
+      "expiresOn": "2026-12-26",
+      "summary": "Short films and stories of transformation. Human-reviewed link only; each story stays with its original publisher.",
+      "why": "Encouragement for the walk: real people, real change, told in their own setting.",
+      "kind": "original",
+      "archive": false,
+      "format": "Testimonies · Manual link",
+      "id": "fb8305c1a129d646d5b3799c",
+      "image": null,
+      "imageCredit": null
+    },
+    {
+      "title": "Celebrate Recovery testimonies — human-reviewed stories",
+      "author": "Celebrate Recovery",
+      "source": "Celebrate Recovery",
+      "category": "Celebrate Recovery",
+      "url": "https://celebraterecovery.com/testimonies/",
+      "publishedAt": "2026-12-23",
+      "addedOn": "2026-12-23",
+      "expiresOn": "2026-12-26",
+      "summary": "Celebrate Recovery's public testimony hub. Stories here are shared with consent; this edition links to them for human-reviewed reading and never automates or republishes testimony text.",
+      "why": "Start here for Christ-centred 12-step hope, then follow the discipleship and recovery-tools sources in this edition for daily next steps.",
+      "kind": "original",
+      "archive": false,
+      "format": "Testimonies · Manual link",
+      "id": "59df5cabac80af8bbd84a4b0",
+      "image": null,
+      "imageCredit": null
+    }
+  ],
+  "health": {
+    "mode": "seed-only",
+    "lastAttemptAt": null,
+    "sourceCount": 9,
+    "enabledSources": 7,
+    "failedSources": 0,
+    "activeArticles": 2,
+    "newToday": 2,
+    "sources": [],
+    "withdrawn": {},
+    "unconfirmedActive": {},
+    "status": "offline"
+  }
+}

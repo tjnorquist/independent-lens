@@ -1,3 +1,24 @@
 {
-  "feeds": []
+  "feeds": [
+    {
+      "id": "prospecting-local-life",
+      "name": "Prospecting & Local Life",
+      "description": "Lake and McHenry County local life with a big arts focus — galleries, theatre, music, art walks, classes, public art and local makers — mixed with public prospecting signals: openings, construction, expansions, permits, relocations and venue changes. Public signals only; no private contacts or notes. Each story lives in one primary edition."
+    },
+    {
+      "id": "faith-recovery",
+      "name": "Faith & Recovery",
+      "description": "Celebrate Recovery, 12-step recovery, Christian discipleship, encouragement, Scripture-shaped teaching and practical next steps. Testimonies are human-reviewed links only, respecting anonymity and consent; they are never automated."
+    },
+    {
+      "id": "starting-over",
+      "name": "Starting Over",
+      "description": "Personal rebuilding: self-help, habits, mindset, recovery-adjacent encouragement, health and energy, and food that supports a rebuilt life — simple nourishing meals, cooking at home and budget-friendly eating. Food mainly about budget/home logistics lives in Practical Life instead."
+    },
+    {
+      "id": "practical-life",
+      "name": "Practical Life",
+      "description": "Money, work, home systems, skills and broader practical how-tos. If a food piece is mainly personal rebuilding or self-care, it lives in Starting Over; budget and home-logistics food lives here."
+    }
+  ]
 }
