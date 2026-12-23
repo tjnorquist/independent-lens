@@ -1,0 +1,35 @@
+{
+  "verifiedAt": "2026-12-23T12:30:00Z",
+  "articles": [
+    {
+      "title": "Celebrate Recovery testimonies — human-reviewed stories",
+      "author": "Celebrate Recovery",
+      "source": "Celebrate Recovery",
+      "category": "Celebrate Recovery",
+      "url": "https://celebraterecovery.com/testimonies/",
+      "publishedAt": "2026-12-23",
+      "addedOn": "2026-12-23",
+      "expiresOn": "2027-01-22",
+      "summary": "Celebrate Recovery's public testimony hub. Stories here are shared with consent; this edition links to them for human-reviewed reading and never automates or republishes testimony text.",
+      "why": "Start here for Christ-centred 12-step hope, then follow the discipleship and recovery-tools sources in this edition for daily next steps.",
+      "kind": "original",
+      "archive": false,
+      "format": "Testimonies · Manual link"
+    },
+    {
+      "title": "I Am Second stories",
+      "author": "I Am Second",
+      "source": "I Am Second",
+      "category": "Celebrate Recovery",
+      "url": "https://www.iamsecond.com/film/the-stories-of-i-am-second/",
+      "publishedAt": "2026-12-23",
+      "addedOn": "2026-12-23",
+      "expiresOn": "2027-01-22",
+      "summary": "Short films and stories of transformation. Human-reviewed link only; each story stays with its original publisher.",
+      "why": "Encouragement for the walk: real people, real change, told in their own setting.",
+      "kind": "original",
+      "archive": false,
+      "format": "Testimonies · Manual link"
+    }
+  ]
+}
