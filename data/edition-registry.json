@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "articles": {
+    "ec7298edadff897e6cbdb5b3": {
+      "edition": "prospecting-local-life",
+      "url": "https://www.cityofhope.org/locations/chicago/newsroom/press-releases/City-of-Hope-Cancer-Center-Chicago-to-Open-Hope-Gallery",
+      "title": "Hope Gallery grand opening at City of Hope, Zion",
+      "titleKey": "city gallery grand hope opening zion",
+      "source": "city of hope",
+      "addedOn": "2026-12-23",
+      "expiresOn": "2026-12-26"
+    },
+    "df7bf6ae8a3e238617ff1169": {
+      "edition": "prospecting-local-life",
+      "url": "https://www.fourstories.co/",
+      "title": "Four Stories gallery and gathering space in Libertyville",
+      "titleKey": "and four gallery gathering libertyville space stories",
+      "source": "four stories",
+      "addedOn": "2026-12-23",
+      "expiresOn": "2026-12-26"
+    },
+    "5075597134197c89e85e7811": {
+      "edition": "prospecting-local-life",
+      "url": "https://lakecountytea.com/news/lincolnshire-urban-air-adventure-park-toms-price-48000-square-feet-september-2027",
+      "title": "Urban Air approved for former Toms Price building in Lincolnshire",
+      "titleKey": "air approved building for former lincolnshire price toms urban",
+      "source": "the lake county tea",
+      "addedOn": "2026-12-23",
+      "expiresOn": "2026-12-26"
+    },
+    "44958099ccfee08b0790e348": {
+      "edition": "prospecting-local-life",
+      "url": "https://lakecountytea.com/news/waukegan-clc-urban-farm-center-january-2027-24000-square-feet-food-kitchen",
+      "title": "CLC Urban Farm Center opens daily to the public in January",
+      "titleKey": "center clc daily farm january opens the urban",
+      "source": "the lake county tea",
+      "addedOn": "2026-12-23",
+      "expiresOn": "2026-12-26"
+    },
+    "021d884e16b06e45180d5e00": {
+      "edition": "prospecting-local-life",
+      "url": "https://lakecountytea.com/news/vernon-hills-dutch-bros-coffee-hawthorn-mall-26-car-drive-thru-plans-december-2026",
+      "title": "Dutch Bros proposed at Hawthorn Mall in Vernon Hills",
+      "titleKey": "bros dutch hawthorn hills mall proposed vernon",
+      "source": "the lake county tea",
+      "addedOn": "2026-12-23",
+      "expiresOn": "2026-12-26"
+    },
+    "293496fa6f1831472595aa71": {
+      "edition": "prospecting-local-life",
+      "url": "https://www.cushmanwakefield.com/en/united-states/news/2026/12/cushman-and-wakefield-brokers-industrial-projects-in-lake-county",
+      "title": "Bath Concepts and hand2mind break ground on 1.3M sq ft in Lake County",
+      "titleKey": "and bath break concepts county ground hand2mind lake",
+      "source": "cushman & wakefield",
+      "addedOn": "2026-12-23",
+      "expiresOn": "2026-12-26"
+    },
+    "29dfe9770adc17d8d5382b9f": {
+      "edition": "prospecting-local-life",
+      "url": "https://www.visitlakecounty.org/dunnmuseum",
+      "title": "Abuelita's Kitchen: Mexican Food Stories at Dunn Museum",
+      "titleKey": "abuelita's dunn food kitchen mexican museum stories",
+      "source": "visit lake county",
+      "addedOn": "2026-12-23",
+      "expiresOn": "2026-12-26"
+    },
+    "2e7096a366479376bd63c01d": {
+      "edition": "prospecting-local-life",
+      "url": "https://artslinknorth.com/event/the-reveal-the-sublime-uncertainty-of-almost-knowing",
+      "title": "THE REVEAL print biennial at ShadowBoxX Gallery, Waukegan",
+      "titleKey": "biennial gallery print reveal shadowboxx the waukegan",
+      "source": "artslink north",
+      "addedOn": "2026-12-23",
+      "expiresOn": "2026-12-26"
+    },
+    "91d9eaa14e680c9a24abbb98": {
+      "edition": "prospecting-local-life",
+      "url": "https://corporate.target.com/about/locations/about-our-stores/east-north-central-region",
+      "title": "Target approved in Johnsburg; village minutes point to March 2028 opening",
+      "titleKey": "2028 approved johnsburg march minutes opening target village",
+      "source": "village of johnsburg",
+      "addedOn": "2026-12-23",
+      "expiresOn": "2026-12-26"
+    },
+    "fb8305c1a129d646d5b3799c": {
+      "edition": "faith-recovery",
+      "url": "https://www.iamsecond.com/film/the-stories-of-i-am-second",
+      "title": "I Am Second stories",
+      "titleKey": "second stories",
+      "source": "i am second",
+      "addedOn": "2026-12-23",
+      "expiresOn": "2026-12-26"
+    },
+    "59df5cabac80af8bbd84a4b0": {
+      "edition": "faith-recovery",
+      "url": "https://celebraterecovery.com/testimonies",
+      "title": "Celebrate Recovery testimonies — human-reviewed stories",
+      "titleKey": "celebrate human-reviewed recovery stories testimonies",
+      "source": "celebrate recovery",
+      "addedOn": "2026-12-23",
+      "expiresOn": "2026-12-26"
+    }
+  }
+}
