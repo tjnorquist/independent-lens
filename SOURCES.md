@@ -19,3 +19,8 @@
 - [Celebrate Recovery's Testimonies](https://celebraterecovery.com/testimonies/) is a human-reviewed source. Its [ministry guidance](https://celebraterecovery.com/dna/) emphasizes anonymity, confidentiality, and consent. Do not automate publication of testimonies.
 
 Recurring editorial targets do not override either access checks or quality. Small editions are preferable to filler.
+
+
+## Dec 23, 2026 edition rebuild
+
+Sources are assigned one primary edition in `sources.json` (`primaryEdition` / `editions`). Only sources with `enabled: true` and `accessReviewed: true` are polled; the fetcher still honors robots.txt, publisher access signals and paywall checks, and skips uncertain items. No Substack feed is enabled or used. Paywalled, robots-uncertain, podcast-only and manual-only sources remain listed but disabled. Celebrate Recovery and I Am Second testimonies are manual, human-reviewed links only. Local arts sources without a verified RSS feed (ArtsLink North, Visit Lake County, Naturally McHenry County, Grayslake Village Center, Adler Arts Center, CLC Arts, Raue Center) are manual seed sources until a feed is verified in a live browser; do not scrape around robot challenges or guess feed URLs.
