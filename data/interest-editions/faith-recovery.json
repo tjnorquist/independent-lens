@@ -14,7 +14,9 @@
       "why": "Start here for Christ-centred 12-step hope, then follow the discipleship and recovery-tools sources in this edition for daily next steps.",
       "kind": "original",
       "archive": false,
-      "format": "Testimonies · Manual link"
+      "format": "Testimonies · Manual link",
+      "edition": "faith-recovery",
+      "articleType": "Testimonies"
     },
     {
       "title": "I Am Second stories",
@@ -29,7 +31,9 @@
       "why": "Encouragement for the walk: real people, real change, told in their own setting.",
       "kind": "original",
       "archive": false,
-      "format": "Testimonies · Manual link"
+      "format": "Testimonies · Manual link",
+      "edition": "faith-recovery",
+      "articleType": "Stories"
     }
   ]
 }
