@@ -1,5 +1,427 @@
 {
   "version": 1,
-  "seen": {},
-  "active": {}
+  "seen": {
+    "a53c3f674ca231fea62d9b02": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://health.clevelandclinic.org/how-to-get-rid-of-warts"
+      ],
+      "guid": "cleveland-clinic-health-essentials:https://health.clevelandclinic.org/how-to-get-rid-of-warts",
+      "key": "dcd5760bbf1636cf399c5f44",
+      "bucket": "journalism",
+      "source": "cleveland-clinic-health-essentials",
+      "manual": false
+    },
+    "96aa09148448c45492b91f00": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://health.clevelandclinic.org/air-purifier-for-better-breathing"
+      ],
+      "guid": "cleveland-clinic-health-essentials:https://health.clevelandclinic.org/air-purifier-for-better-breathing",
+      "key": "4e50a762428ecb30f51c6f7b",
+      "bucket": "journalism",
+      "source": "cleveland-clinic-health-essentials",
+      "manual": false
+    },
+    "52a6f5d263fe046c7f8a6ba1": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://greatergood.berkeley.edu/article/item/can_you_get_happier_and_more_resilient_in_one_month"
+      ],
+      "guid": "greater-good:https://greatergood.berkeley.edu/article/item/can_you_get_happier_and_more_resilient_in_one_month#When:16:12:00Z",
+      "key": "5d24af7545d80c960a6b0e4a",
+      "bucket": "journalism",
+      "source": "greater-good",
+      "manual": false
+    },
+    "501a6d1a194213091694aa8a": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://greatergood.berkeley.edu/article/item/the_top_science_of_happiness_podcast_episodes_of_2026"
+      ],
+      "guid": "greater-good:https://greatergood.berkeley.edu/article/item/the_top_science_of_happiness_podcast_episodes_of_2026#When:12:14:00Z",
+      "key": "0637515395cb002f66735ec3",
+      "bucket": "journalism",
+      "source": "greater-good",
+      "manual": false
+    },
+    "13389480a7f2ab0263f77d2c": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://reasonstobecheerful.world/bogota-barrios-vitales"
+      ],
+      "guid": "reasons-to-be-cheerful:https://reasonstobecheerful.world/?p=29751",
+      "key": "b096b449cd49dfa178d00530",
+      "bucket": "journalism",
+      "source": "reasons-to-be-cheerful",
+      "manual": false
+    },
+    "c800a6f1732736b0b5f09a52": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature"
+      ],
+      "guid": "reasons-to-be-cheerful:https://reasonstobecheerful.world/?p=29783",
+      "key": "9e74b4b3d6687089b5fdd275",
+      "bucket": "journalism",
+      "source": "reasons-to-be-cheerful",
+      "manual": false
+    },
+    "f3a577d64362484a1c10c18d": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://tinybuddha.com/blog/how-i-learned-to-see-the-value-others-saw-in-me"
+      ],
+      "guid": "tiny-buddha:https://tinybuddha.com/?p=463029",
+      "key": "d490a645afaac748ffc98aaf",
+      "bucket": "original",
+      "source": "tiny-buddha",
+      "manual": false
+    },
+    "c52f833adf2e21f849f1d58c": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://www.budgetbytes.com/dutch-baby"
+      ],
+      "guid": "budget-bytes:https://www.budgetbytes.com/?p=91132",
+      "key": "",
+      "bucket": "original",
+      "source": "budget-bytes",
+      "manual": false
+    },
+    "e192bff4839fb5d9fbddd1dc": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://tinybuddha.com/blog/still-learning-how-to-be-myself-at-72-the-courage-to-grow-my-beard"
+      ],
+      "guid": "tiny-buddha:https://tinybuddha.com/?p=463012",
+      "key": "5c22b5537c4c5345757d4073",
+      "bucket": "original",
+      "source": "tiny-buddha",
+      "manual": false
+    },
+    "15490133ed40a6f8d88eb5c2": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://www.budgetbytes.com/manicotti"
+      ],
+      "guid": "budget-bytes:https://www.budgetbytes.com/?p=171758",
+      "key": "",
+      "bucket": "original",
+      "source": "budget-bytes",
+      "manual": false
+    }
+  },
+  "active": {
+    "a53c3f674ca231fea62d9b02": {
+      "id": "a53c3f674ca231fea62d9b02",
+      "title": "How To Try to Treat a Wart on Your Own",
+      "author": "Cleveland Clinic Health Essentials",
+      "source": "Cleveland Clinic Health Essentials",
+      "category": "Health & Energy",
+      "kind": "journalism",
+      "format": "Health",
+      "archive": false,
+      "url": "https://health.clevelandclinic.org/how-to-get-rid-of-warts",
+      "publishedAt": "2026-12-24T05:02:00+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "You may be able to get rid of a wart on your own by using a salicylic acid product and keeping it covered with duct tape for a few weeks. It touches on piliang, skin, help.",
+      "why": "A rebuilding takeaway you can use today: one small habit, meal or mindset shift that supports the life you are building.",
+      "image": "https://assets.clevelandclinic.org/transform/a30cb857-12d1-416d-8849-f1a0154191b2/get-rid-warts-1084527838?io=transform%3Afit%2Cwidth%3A150%2Cheight%3A150",
+      "imageCredit": "Image via Cleveland Clinic Health Essentials",
+      "imageAlt": "How To Try to Treat a Wart on Your Own",
+      "edition": "starting-over",
+      "articleType": "How-to",
+      "readMinutes": 3,
+      "topics": [
+        "piliang",
+        "skin",
+        "help",
+        "salicylic",
+        "acid"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "96aa09148448c45492b91f00": {
+      "id": "96aa09148448c45492b91f00",
+      "title": "Air Purifiers for Better Breathing: Do They Work?",
+      "author": "Cleveland Clinic Health Essentials",
+      "source": "Cleveland Clinic Health Essentials",
+      "category": "Health & Energy",
+      "kind": "journalism",
+      "format": "Health",
+      "archive": false,
+      "url": "https://health.clevelandclinic.org/air-purifier-for-better-breathing",
+      "publishedAt": "2026-12-24T05:02:00+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "An air purifier may help you breathe better by filtering out airborne irritants that can worsen symptoms of COPD and other lung conditions. It touches on health, taliercio, ozone.",
+      "why": "A rebuilding takeaway you can use today: one small habit, meal or mindset shift that supports the life you are building.",
+      "image": "https://assets.clevelandclinic.org/transform/64cc3e05-f9f2-4456-880d-3dfc331ffcee/GettyImages-1209792325-scaled_jpg?io=transform%3Afit%2Cwidth%3A150%2Cheight%3A150",
+      "imageCredit": "Image via Cleveland Clinic Health Essentials",
+      "imageAlt": "Air Purifiers for Better Breathing: Do They Work?",
+      "edition": "starting-over",
+      "articleType": "Health",
+      "readMinutes": 4,
+      "topics": [
+        "health",
+        "taliercio",
+        "ozone",
+        "conditions",
+        "purifier"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "52a6f5d263fe046c7f8a6ba1": {
+      "id": "52a6f5d263fe046c7f8a6ba1",
+      "title": "Can You Get Happier and More Resilient in One Month?",
+      "author": "Greater Good Science Center",
+      "source": "Greater Good Science Center",
+      "category": "Mindset",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://greatergood.berkeley.edu/article/item/can_you_get_happier_and_more_resilient_in_one_month",
+      "publishedAt": "2026-12-23T16:12:00+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "Our New Year's Pathway to Happiness program helps people increase their well-being and feel more resilient, empathic, and connected to others. It touches on happiness, program, pathway.",
+      "why": "A rebuilding takeaway you can use today: one small habit, meal or mindset shift that supports the life you are building.",
+      "image": "https://ggsc.s3.us-west-2.amazonaws.com/assets/images/new_years_pathway_to_happiness_-_abcdef_-_0a21b39134b316e51cdc0dd96c5e6bca3c0093e9-fb_-_abcdef_-_94b15742ccdfc3b16fb1fe35872167fe8d42c35d.webp",
+      "imageCredit": "Image via Greater Good Science Center",
+      "imageAlt": "Can You Get Happier and More Resilient in One Month?",
+      "edition": "starting-over",
+      "articleType": "News",
+      "readMinutes": 6,
+      "topics": [
+        "happiness",
+        "program",
+        "pathway",
+        "felt",
+        "goal"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "501a6d1a194213091694aa8a": {
+      "id": "501a6d1a194213091694aa8a",
+      "title": "The Top “Science of Happiness” Podcast Episodes of 2026",
+      "author": "Greater Good Science Center",
+      "source": "Greater Good Science Center",
+      "category": "Mindset",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://greatergood.berkeley.edu/article/item/the_top_science_of_happiness_podcast_episodes_of_2026",
+      "publishedAt": "2026-12-22T12:14:00+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "We share our favorite podcast episodes of the year to help you cultivate awe, kindness, and connection. It touches on listen, greater, apple.",
+      "why": "A rebuilding takeaway you can use today: one small habit, meal or mindset shift that supports the life you are building.",
+      "image": "https://ggsc.s3.us-west-2.amazonaws.com/assets/images/top_podcast_episodes_of_2026_-_abcdef_-_0a21b39134b316e51cdc0dd96c5e6bca3c0093e9-fb_-_abcdef_-_94b15742ccdfc3b16fb1fe35872167fe8d42c35d.jpg",
+      "imageCredit": "Image via Greater Good Science Center",
+      "imageAlt": "The Top “Science of Happiness” Podcast Episodes of 2026",
+      "edition": "starting-over",
+      "articleType": "News",
+      "readMinutes": 4,
+      "topics": [
+        "listen",
+        "greater",
+        "apple",
+        "podcasts",
+        "spotify"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "13389480a7f2ab0263f77d2c": {
+      "id": "13389480a7f2ab0263f77d2c",
+      "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+      "author": "Oliver Gordon",
+      "source": "Reasons to be Cheerful",
+      "category": "Starting Over",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+      "publishedAt": "2026-12-21T08:00:20+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "Redesigned public spaces and new traffic patterns can make a neighborhood not just more pedestrian-friendly, but more vibrant and fun. It touches on city, traffic, project.",
+      "why": "A rebuilding takeaway you can use today: one small habit, meal or mindset shift that supports the life you are building.",
+      "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/IMG_20220808_115832071-scaled.jpg",
+      "imageCredit": "Image via Reasons to be Cheerful",
+      "imageAlt": "How Bogotá Took Back Its Streets With Paint and Plants",
+      "edition": "starting-over",
+      "articleType": "News",
+      "readMinutes": 4,
+      "topics": [
+        "city",
+        "traffic",
+        "project",
+        "morales",
+        "felipe"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "c800a6f1732736b0b5f09a52": {
+      "id": "c800a6f1732736b0b5f09a52",
+      "title": "The Traveling Museum of Palestinian Nature",
+      "author": "Jamie Jiang",
+      "source": "Reasons to be Cheerful",
+      "category": "Starting Over",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
+      "publishedAt": "2026-12-18T08:00:27+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "A mobile museum brings the wonder of the Palestinian natural world to people whose lives have been upended by war. It touches on west, qumsiyeh, bank.",
+      "why": "A rebuilding takeaway you can use today: one small habit, meal or mindset shift that supports the life you are building.",
+      "image": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/header-palestine-museum.jpg",
+      "imageCredit": "Image via Reasons to be Cheerful",
+      "imageAlt": "The Traveling Museum of Palestinian Nature",
+      "edition": "starting-over",
+      "articleType": "News",
+      "readMinutes": 7,
+      "topics": [
+        "west",
+        "qumsiyeh",
+        "bank",
+        "mobile",
+        "valley"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "f3a577d64362484a1c10c18d": {
+      "id": "f3a577d64362484a1c10c18d",
+      "title": "How I Learned to See the Value Others Saw in Me",
+      "author": "Christina Wong",
+      "source": "Tiny Buddha",
+      "category": "Self-Help",
+      "kind": "original",
+      "format": "Essays",
+      "archive": false,
+      "url": "https://tinybuddha.com/blog/how-i-learned-to-see-the-value-others-saw-in-me/",
+      "publishedAt": "2026-12-23T16:38:41+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "I minimized my own role in the opportunities I received. And after years of erasing myself in that way, it affected who I believed I was.",
+      "why": "A rebuilding takeaway you can use today: one small habit, meal or mindset shift that supports the life you are building.",
+      "image": "https://cdn.tinybuddha.com/wp-content/uploads/2026/10/Woman-looking-in-mirror.png",
+      "imageCredit": "Image via Tiny Buddha",
+      "imageAlt": "How I Learned to See the Value Others Saw in Me",
+      "edition": "starting-over",
+      "articleType": "Essays",
+      "readMinutes": 6,
+      "topics": [
+        "someone",
+        "myself",
+        "team",
+        "because",
+        "maybe"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "c52f833adf2e21f849f1d58c": {
+      "id": "c52f833adf2e21f849f1d58c",
+      "title": "Dutch Baby",
+      "author": "Marsha McDougal",
+      "source": "Budget Bytes",
+      "category": "Cooking at Home",
+      "kind": "original",
+      "format": "Recipes",
+      "archive": false,
+      "url": "https://www.budgetbytes.com/dutch-baby/",
+      "publishedAt": "2026-12-23T14:30:00+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "This Dutch Baby recipe looks super fancy, but is so easy to make! Perfect anytime you want an extra special breakfast or weekend brunch.",
+      "why": "A rebuilding takeaway you can use today: one small habit, meal or mindset shift that supports the life you are building.",
+      "image": "https://www.budgetbytes.com/wp-content/uploads/2024/02/1-Overhead-Wide-Dutch-Baby.jpg",
+      "imageCredit": "Image via Budget Bytes",
+      "imageAlt": "Dutch Baby",
+      "edition": "starting-over",
+      "articleType": "Recipe",
+      "readMinutes": 5,
+      "topics": [
+        "oven",
+        "skillet",
+        "pancake",
+        "batter",
+        "butter"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "e192bff4839fb5d9fbddd1dc": {
+      "id": "e192bff4839fb5d9fbddd1dc",
+      "title": "Still Learning How to Be Myself at 72 (The Courage to Grow My Beard)",
+      "author": "Tony Collins",
+      "source": "Tiny Buddha",
+      "category": "Self-Help",
+      "kind": "original",
+      "format": "Essays",
+      "archive": false,
+      "url": "https://tinybuddha.com/blog/still-learning-how-to-be-myself-at-72-the-courage-to-grow-my-beard/",
+      "publishedAt": "2026-12-22T16:37:33+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "“You need to cut your beard. It makes you look old.” Someone said that to me recently, and I've been thinking about it ever since.",
+      "why": "A rebuilding takeaway you can use today: one small habit, meal or mindset shift that supports the life you are building.",
+      "image": "https://cdn.tinybuddha.com/wp-content/uploads/2026/12/Beard.png",
+      "imageCredit": "Image via Tiny Buddha",
+      "imageAlt": "Still Learning How to Be Myself at 72 (The Courage to Grow My Beard)",
+      "edition": "starting-over",
+      "articleType": "How-to",
+      "readMinutes": 6,
+      "topics": [
+        "growing",
+        "sometimes",
+        "someone",
+        "hair",
+        "perhaps"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "15490133ed40a6f8d88eb5c2": {
+      "id": "15490133ed40a6f8d88eb5c2",
+      "title": "Manicotti",
+      "author": "Jess Rice",
+      "source": "Budget Bytes",
+      "category": "Cooking at Home",
+      "kind": "original",
+      "format": "Recipes",
+      "archive": false,
+      "url": "https://www.budgetbytes.com/manicotti/",
+      "publishedAt": "2026-12-21T14:30:00+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "Make this easy Manicotti recipe with a creamy three-cheese filling, rich marinara, and tender pasta for a hearty, budget-friendly Italian-American dinner. It touches on pasta, filling, sauce.",
+      "why": "A rebuilding takeaway you can use today: one small habit, meal or mindset shift that supports the life you are building.",
+      "image": "https://www.budgetbytes.com/wp-content/uploads/2026/12/1-Overhead-Wide-Manicotti.jpg",
+      "imageCredit": "Image via Budget Bytes",
+      "imageAlt": "Manicotti",
+      "edition": "starting-over",
+      "articleType": "Recipe",
+      "readMinutes": 6,
+      "topics": [
+        "pasta",
+        "filling",
+        "sauce",
+        "shells",
+        "dish"
+      ],
+      "location": "",
+      "stage": ""
+    }
+  }
 }

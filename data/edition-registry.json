@@ -1,6 +1,159 @@
 {
   "version": 1,
   "articles": {
+    "191d3113ec0f7fb971811319": {
+      "edition": "main",
+      "url": "https://reason.com/2026/12/24/88-senators-just-voted-to-worsen-americas-debt-crisis",
+      "title": "88 Senators Just Voted To Worsen America's Debt Crisis",
+      "titleKey": "america's crisis debt senators voted worsen",
+      "source": "reason",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "5dc3606738d6a903e5d35a0b": {
+      "edition": "main",
+      "url": "https://www.propublica.org/article/propublica-most-read-stories-2026",
+      "title": "The Most Read ProPublica Stories of 2026",
+      "titleKey": "2026 propublica stories the",
+      "source": "propublica",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "00401a5595e78804fda99cea": {
+      "edition": "main",
+      "url": "https://www.jta.org/2026/12/24/ny/manhattans-upper-west-side-may-get-a-more-moderate-jewish-voice-in-congress",
+      "title": "Manhattan’s Upper West Side may get a more moderate Jewish voice in Congress",
+      "titleKey": "congress get jewish manhattan’s may moderate side upper voice west",
+      "source": "jewish telegraphic agency",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "c12eb59fcb8fb073e148ddb1": {
+      "edition": "main",
+      "url": "https://www.theamericanconservative.com/hawley-missed-his-moment",
+      "title": "Hawley Missed His Moment",
+      "titleKey": "hawley his missed moment",
+      "source": "the american conservative",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "7c91c1a996d26918311e9fdb": {
+      "edition": "main",
+      "url": "https://www.ncronline.org/news/5-years-after-hurricane-la-catholics-celebrate-return-home-christmas",
+      "title": "5 years after hurricane, La. Catholics celebrate return 'home for Christmas'",
+      "titleKey": "'home catholics celebrate christmas' for hurricane return",
+      "source": "national catholic reporter",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "53b24579e92e650f0ae63b84": {
+      "edition": "main",
+      "url": "https://www.ncronline.org/opinion/ncr-voices/our-celebrations-may-be-sanitized-there-messiness-heart-christmas",
+      "title": "Our celebrations may be sanitized, but there is messiness at the heart of Christmas",
+      "titleKey": "but celebrations christmas heart may messiness our sanitized the",
+      "source": "national catholic reporter",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "8516cc67fda1091f8b2143ff": {
+      "edition": "main",
+      "url": "https://reason.com/volokh/2026/12/23/government-free-to-restrict-teachers-posters-on-middle-school-walls",
+      "title": "Government Free to Restrict Teachers' Posters on Middle School Walls",
+      "titleKey": "free government middle posters restrict school teachers' walls",
+      "source": "reason",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "dca4b2a84b14546fc15d697a": {
+      "edition": "main",
+      "url": "https://www.jta.org/2026/12/23/politics/jewish-conservatives-say-jd-vance-is-placating-the-far-right-now-hes-getting-hit-from-both-sides",
+      "title": "Jewish conservatives hope far-right criticism of JD Vance boosts Rubio",
+      "titleKey": "boosts conservatives criticism far-right hope jewish rubio vance",
+      "source": "jewish telegraphic agency",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "92db391f9d78355ff96750c3": {
+      "edition": "main",
+      "url": "https://www.pbs.org/newshour/show/the-security-challenges-of-trumps-23-day-stay-at-mar-a-lago",
+      "title": "The security challenges of Trump's 23-day stay at Mar-a-Lago",
+      "titleKey": "23-day challenges mar-a-lago security stay the trump's",
+      "source": "pbs newshour — politics",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "a79ac44ef2441b996b042f94": {
+      "edition": "main",
+      "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
+      "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+      "titleKey": "administration's deport federal halts judge plan refugees somali thousands trump",
+      "source": "pbs newshour — politics",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "1e119836da166bbb55ae3a05": {
+      "edition": "main",
+      "url": "https://baptistnews.com/article/mary-do-we-know",
+      "title": "Mary, do we know?",
+      "titleKey": "mary",
+      "source": "baptist news global",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "df843e22f86532ce7f24b155": {
+      "edition": "main",
+      "url": "https://baptistnews.com/article/what-it-means-for-gods-glory-to-return",
+      "title": "What it means for God’s glory to return",
+      "titleKey": "for glory god’s means return",
+      "source": "baptist news global",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "47c2e22e57322ca60ba162dd": {
+      "edition": "main",
+      "url": "https://capitolnewsillinois.com/news/durbin-returns-to-illinois-as-a-citizen-after-44-years-in-federal-office",
+      "title": "Durbin returns to Illinois ‘as a citizen’ after 44 years in federal office",
+      "titleKey": "citizen’ durbin federal illinois office returns",
+      "source": "capitol news illinois",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "e60b729a664f386e1248de07": {
+      "edition": "main",
+      "url": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation",
+      "title": "One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable”",
+      "titleKey": "dealt devastation ice’s incalculable metro one operation remains surge the",
+      "source": "propublica",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "7bff5ea32cd5523feec7cf74": {
+      "edition": "main",
+      "url": "https://theconversation.com/british-pm-andy-burnham-wants-to-abolish-the-house-of-lords-but-what-exactly-is-the-700-year-old-body-and-can-his-plan-work-299402",
+      "title": "British PM Andy Burnham wants to abolish the House of Lords — but what exactly is the 700-year-old body, and can his plan work?",
+      "titleKey": "700-year-old abolish and andy body british burnham but can exactly his lords plan the wants",
+      "source": "the conversation (us)",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "b3dc23efd6b5873d8df33fe4": {
+      "edition": "main",
+      "url": "https://theconversation.com/what-congress-can-and-cant-do-to-investigate-the-trump-administration-297042",
+      "title": "What Congress can – and can’t – do to investigate the Trump administration",
+      "titleKey": "administration and can can’t congress investigate the trump",
+      "source": "the conversation (us)",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "fc331d79418fbb603472f2d5": {
+      "edition": "prospecting-local-life",
+      "url": "https://chicagoreader.com/visual-arts/art-review/ukrainian-institute-modern-art-jacques-hnizdovsky",
+      "title": "A decades-long commitment to promoting Ukrainian culture",
+      "titleKey": "commitment culture decades-long promoting ukrainian",
+      "source": "chicago reader",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
     "ec7298edadff897e6cbdb5b3": {
       "edition": "prospecting-local-life",
       "url": "https://www.cityofhope.org/locations/chicago/newsroom/press-releases/City-of-Hope-Cancer-Center-Chicago-to-Open-Hope-Gallery",
@@ -82,6 +235,69 @@
       "addedOn": "2026-12-23",
       "expiresOn": "2026-12-26"
     },
+    "c9960e3de7bc75ac7ed5887c": {
+      "edition": "faith-recovery",
+      "url": "https://www.crossway.org/articles/the-meaning-of-christmas-piper",
+      "title": "The Meaning of Christmas",
+      "titleKey": "christmas meaning the",
+      "source": "crossway articles",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "ab2cae10b2a2770409c63b89": {
+      "edition": "faith-recovery",
+      "url": "https://learn.ligonier.org/articles/should-we-celebrate-christmas",
+      "title": "Should We Celebrate Christmas?",
+      "titleKey": "celebrate christmas",
+      "source": "ligonier ministries blog",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "2bb154fd95f9bfe8403ece97": {
+      "edition": "faith-recovery",
+      "url": "https://www.crossway.org/articles/the-most-important-announcement-ever",
+      "title": "The Most Important Announcement Ever",
+      "titleKey": "announcement ever the",
+      "source": "crossway articles",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "bbd45da589727e0dfaf53be8": {
+      "edition": "faith-recovery",
+      "url": "https://learn.ligonier.org/articles/5-things-remember-on-your-way-to-church",
+      "title": "5 Things to Remember on Your Way to Church",
+      "titleKey": "church remember way",
+      "source": "ligonier ministries blog",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "ef900719a94a72e0c2db3973": {
+      "edition": "faith-recovery",
+      "url": "https://blog.youversion.com/2026/12/a-prayer-for-christmas",
+      "title": "A Prayer for Christmas",
+      "titleKey": "christmas for prayer",
+      "source": "youversion blog",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "f54caa3aa62e4639bb049482": {
+      "edition": "faith-recovery",
+      "url": "https://smartrecovery.org/blog/our-own-ability-to-make-choices",
+      "title": "Our Own Ability to Make Choices",
+      "titleKey": "ability choices our own",
+      "source": "smart recovery usa blog",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "bfa17e31ddbee12646ce3829": {
+      "edition": "faith-recovery",
+      "url": "https://smartrecovery.org/blog/different-struggles-same-humanity",
+      "title": "Different Struggles, Same Humanity",
+      "titleKey": "different humanity struggles",
+      "source": "smart recovery usa blog",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
     "fb8305c1a129d646d5b3799c": {
       "edition": "faith-recovery",
       "url": "https://www.iamsecond.com/film/the-stories-of-i-am-second",
@@ -99,6 +315,168 @@
       "source": "celebrate recovery",
       "addedOn": "2026-12-23",
       "expiresOn": "2026-12-26"
+    },
+    "a53c3f674ca231fea62d9b02": {
+      "edition": "starting-over",
+      "url": "https://health.clevelandclinic.org/how-to-get-rid-of-warts",
+      "title": "How To Try to Treat a Wart on Your Own",
+      "titleKey": "how own treat try wart",
+      "source": "cleveland clinic health essentials",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "96aa09148448c45492b91f00": {
+      "edition": "starting-over",
+      "url": "https://health.clevelandclinic.org/air-purifier-for-better-breathing",
+      "title": "Air Purifiers for Better Breathing: Do They Work?",
+      "titleKey": "air better breathing for purifiers",
+      "source": "cleveland clinic health essentials",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "f3a577d64362484a1c10c18d": {
+      "edition": "starting-over",
+      "url": "https://tinybuddha.com/blog/how-i-learned-to-see-the-value-others-saw-in-me",
+      "title": "How I Learned to See the Value Others Saw in Me",
+      "titleKey": "how learned others saw the value",
+      "source": "tiny buddha",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "52a6f5d263fe046c7f8a6ba1": {
+      "edition": "starting-over",
+      "url": "https://greatergood.berkeley.edu/article/item/can_you_get_happier_and_more_resilient_in_one_month",
+      "title": "Can You Get Happier and More Resilient in One Month?",
+      "titleKey": "and can get happier month one resilient you",
+      "source": "greater good science center",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "c52f833adf2e21f849f1d58c": {
+      "edition": "starting-over",
+      "url": "https://www.budgetbytes.com/dutch-baby",
+      "title": "Dutch Baby",
+      "titleKey": "baby dutch",
+      "source": "budget bytes",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "e192bff4839fb5d9fbddd1dc": {
+      "edition": "starting-over",
+      "url": "https://tinybuddha.com/blog/still-learning-how-to-be-myself-at-72-the-courage-to-grow-my-beard",
+      "title": "Still Learning How to Be Myself at 72 (The Courage to Grow My Beard)",
+      "titleKey": "beard courage grow how learning myself the",
+      "source": "tiny buddha",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "501a6d1a194213091694aa8a": {
+      "edition": "starting-over",
+      "url": "https://greatergood.berkeley.edu/article/item/the_top_science_of_happiness_podcast_episodes_of_2026",
+      "title": "The Top “Science of Happiness” Podcast Episodes of 2026",
+      "titleKey": "2026 episodes happiness podcast science the top",
+      "source": "greater good science center",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "15490133ed40a6f8d88eb5c2": {
+      "edition": "starting-over",
+      "url": "https://www.budgetbytes.com/manicotti",
+      "title": "Manicotti",
+      "titleKey": "manicotti",
+      "source": "budget bytes",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "13389480a7f2ab0263f77d2c": {
+      "edition": "starting-over",
+      "url": "https://reasonstobecheerful.world/bogota-barrios-vitales",
+      "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+      "titleKey": "and bogotá how its paint plants streets took",
+      "source": "reasons to be cheerful",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "c800a6f1732736b0b5f09a52": {
+      "edition": "starting-over",
+      "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature",
+      "title": "The Traveling Museum of Palestinian Nature",
+      "titleKey": "museum nature palestinian the traveling",
+      "source": "reasons to be cheerful",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "e49b5ce25b6e9051dbb92cb2": {
+      "edition": "practical-life",
+      "url": "https://www.howtogeek.com/old-pc-parts-that-make-windows-11-feel-painfully-slow-in-2027",
+      "title": "3 old PC parts that make Windows 11 feel painfully slow in 2027",
+      "titleKey": "2027 feel old painfully parts slow windows",
+      "source": "how-to geek",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "52cd4becee1f7e26f6d053c8": {
+      "edition": "practical-life",
+      "url": "https://www.howtogeek.com/microsoft-word-spike-second-clipboard-wish-discovered-years-earlier",
+      "title": "Microsoft Word has a second clipboard I wish I'd discovered years ago",
+      "titleKey": "ago clipboard discovered has i'd microsoft second wish word",
+      "source": "how-to geek",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "d0cc277168495055b49ef444": {
+      "edition": "practical-life",
+      "url": "https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111",
+      "title": "Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026",
+      "titleKey": "007 2026 are but christmas control dangerous exposures kids' lists logged poison potentially squishies the top toys",
+      "source": "smithsonian magazine",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "ec8473dd86d8866476e2d1b5": {
+      "edition": "practical-life",
+      "url": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110",
+      "title": "Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague",
+      "titleKey": "'slav alphonse and are canvases century czech epic' finally getting grand his history mucha's mythology painter permanent prague shows the",
+      "source": "smithsonian magazine",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "7119932e03b8568b4f99911d": {
+      "edition": "practical-life",
+      "url": "https://www.nerdwallet.com/business/credit-cards/learn/wf-signify-business-sponsored",
+      "title": "The Wells Fargo Signify Business Cash® Card: Simple Math That Adds Up to Big Rewards for Business Owners",
+      "titleKey": "adds big business card cash fargo for math owners rewards signify simple the wells",
+      "source": "nerdwallet",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "e7c562084b3385233d0d6fa9": {
+      "edition": "practical-life",
+      "url": "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-wednesday-december-23-2026",
+      "title": "Mortgage Rates Today, Wednesday, December 23: A Little Higher",
+      "titleKey": "december higher mortgage rates wednesday",
+      "source": "nerdwallet",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "8b468723807ba48cf1f1261c": {
+      "edition": "practical-life",
+      "url": "https://www.familyhandyman.com/article/zillow-zestimate-impact-on-home-buying",
+      "title": "How Zillow’s Zestimate Is Shaping Home Buying, for Better or for Worse",
+      "titleKey": "better buying for how shaping worse zestimate zillow’s",
+      "source": "family handyman",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
+    },
+    "321de0b7980349450e8f2059": {
+      "edition": "practical-life",
+      "url": "https://www.familyhandyman.com/article/heat-pump-systems-cost",
+      "title": "The Hidden Costs of Upgrading to a Heat Pump, and Whether They Pay Off",
+      "titleKey": "and costs heat hidden off pay pump the upgrading whether",
+      "source": "family handyman",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27"
     }
   }
 }

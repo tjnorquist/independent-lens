@@ -99,6 +99,17 @@
       "bucket": "original",
       "source": "Four Stories",
       "manual": true
+    },
+    "fc331d79418fbb603472f2d5": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://chicagoreader.com/visual-arts/art-review/ukrainian-institute-modern-art-jacques-hnizdovsky"
+      ],
+      "guid": "chicago-reader:https://chicagoreader.com/?p=11078231",
+      "key": "b30eda0ec9a596b91b508dd0",
+      "bucket": "journalism",
+      "source": "chicago-reader",
+      "manual": false
     }
   },
   "active": {
@@ -263,6 +274,37 @@
       "id": "df7bf6ae8a3e238617ff1169",
       "image": null,
       "imageCredit": null
+    },
+    "fc331d79418fbb603472f2d5": {
+      "id": "fc331d79418fbb603472f2d5",
+      "title": "A decades-long commitment to promoting Ukrainian culture",
+      "author": "Dmitry Samarov",
+      "source": "Chicago Reader",
+      "category": "Arts & Events",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://chicagoreader.com/visual-arts/art-review/ukrainian-institute-modern-art-jacques-hnizdovsky/",
+      "publishedAt": "2026-12-23T14:00:00+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "Two exhibitions fill the East Gallery of the Ukrainian Institute of Modern Art to mark its 55th anniversary. It touches on hnizdovsky, institute, chicago.",
+      "why": "Local life and public lead signals together: note the place, stage and date, then decide if it is worth a visit, a calendar entry or a prospecting follow-up.",
+      "image": "https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/12/Wasyl-Kacurovsky-Untitled-Shapes-on-Orange-Background-2008-scaled.jpg?fit=1874%2C2560&ssl=1",
+      "imageCredit": "Image via Chicago Reader",
+      "imageAlt": "A decades-long commitment to promoting Ukrainian culture",
+      "edition": "prospecting-local-life",
+      "articleType": "Event",
+      "readMinutes": 3,
+      "topics": [
+        "hnizdovsky",
+        "institute",
+        "chicago",
+        "modern",
+        "founders"
+      ],
+      "location": "",
+      "stage": ""
     }
   }
 }

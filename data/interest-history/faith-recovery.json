@@ -22,6 +22,85 @@
       "bucket": "original",
       "source": "I Am Second",
       "manual": true
+    },
+    "c9960e3de7bc75ac7ed5887c": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://www.crossway.org/articles/the-meaning-of-christmas-piper"
+      ],
+      "guid": "crossway-articles:https://www.crossway.org/articles/the-meaning-of-christmas-piper/",
+      "key": "904893158d0f4bda4fa2c402",
+      "bucket": "original",
+      "source": "crossway-articles",
+      "manual": false
+    },
+    "ab2cae10b2a2770409c63b89": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://feeds.feedblitz.com/~/936951251/0/ligonierministriesblog",
+        "https://learn.ligonier.org/articles/should-we-celebrate-christmas"
+      ],
+      "guid": "ligonier-blog:https://learn.ligonier.org/articles/should-we-celebrate-christmas",
+      "key": "121db5b7cebd381a3d1c839e",
+      "bucket": "original",
+      "source": "ligonier-blog",
+      "manual": false
+    },
+    "2bb154fd95f9bfe8403ece97": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://www.crossway.org/articles/the-most-important-announcement-ever"
+      ],
+      "guid": "crossway-articles:https://www.crossway.org/articles/the-most-important-announcement-ever/",
+      "key": "1d36729f41f42f765db73f43",
+      "bucket": "original",
+      "source": "crossway-articles",
+      "manual": false
+    },
+    "bbd45da589727e0dfaf53be8": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://feeds.feedblitz.com/~/977472812/0/ligonierministriesblog",
+        "https://learn.ligonier.org/articles/5-things-remember-on-your-way-to-church"
+      ],
+      "guid": "ligonier-blog:https://learn.ligonier.org/articles/5-things-remember-on-your-way-to-church",
+      "key": "d18a787328088bcde5b3a0c5",
+      "bucket": "original",
+      "source": "ligonier-blog",
+      "manual": false
+    },
+    "f54caa3aa62e4639bb049482": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://smartrecovery.org/blog/our-own-ability-to-make-choices"
+      ],
+      "guid": "smart-recovery-blog:https://smartrecovery.org/blog/our-own-ability-to-make-choices",
+      "key": "e15bbdb049c82e7b36bad12b",
+      "bucket": "original",
+      "source": "smart-recovery-blog",
+      "manual": false
+    },
+    "ef900719a94a72e0c2db3973": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://blog.youversion.com/2026/12/a-prayer-for-christmas"
+      ],
+      "guid": "youversion-blog:https://blog.youversion.com/?p=272730",
+      "key": "355272aad65f95a9b36df7e5",
+      "bucket": "original",
+      "source": "youversion-blog",
+      "manual": false
+    },
+    "bfa17e31ddbee12646ce3829": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://smartrecovery.org/blog/different-struggles-same-humanity"
+      ],
+      "guid": "smart-recovery-blog:https://smartrecovery.org/blog/different-struggles-same-humanity",
+      "key": "77a653da290209d6bd2d91a1",
+      "bucket": "original",
+      "source": "smart-recovery-blog",
+      "manual": false
     }
   },
   "active": {
@@ -60,6 +139,223 @@
       "id": "fb8305c1a129d646d5b3799c",
       "image": null,
       "imageCredit": null
+    },
+    "c9960e3de7bc75ac7ed5887c": {
+      "id": "c9960e3de7bc75ac7ed5887c",
+      "title": "The Meaning of Christmas",
+      "author": "John Piper",
+      "source": "Crossway Articles",
+      "category": "Christian Discipleship",
+      "kind": "original",
+      "format": "Teaching",
+      "archive": false,
+      "url": "https://www.crossway.org/articles/the-meaning-of-christmas-piper/",
+      "publishedAt": "2026-12-24T06:00:00-06:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "Christ is the mediator of a new covenant. This means that his blood—the blood of the covenant—finally and decisively purchased and secured the fulfillment of God’s promises for us.",
+      "why": "For faith and recovery today: take one honest next step — pray, reach out, attend, or practice the teaching in an ordinary moment.",
+      "image": "https://static.crossway.org/articles/images/The_Meaning_of_Christmas.jpg",
+      "imageCredit": "Image via Crossway Articles",
+      "imageAlt": "The Meaning of Christmas",
+      "edition": "faith-recovery",
+      "articleType": "Teaching",
+      "readMinutes": 3,
+      "topics": [
+        "christ",
+        "covenant",
+        "john",
+        "piper",
+        "jesus"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "ab2cae10b2a2770409c63b89": {
+      "id": "ab2cae10b2a2770409c63b89",
+      "title": "Should We Celebrate Christmas?",
+      "author": "Sinclair Ferguson",
+      "source": "Ligonier Ministries Blog",
+      "category": "Christian Discipleship",
+      "kind": "original",
+      "format": "Teaching",
+      "archive": false,
+      "url": "https://learn.ligonier.org/articles/should-we-celebrate-christmas",
+      "publishedAt": "2026-12-24T04:00:00+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "It’s important for us to understand that there are no special holy days now for believers. In the Old Testament, the life of an old covenant believer was punctu",
+      "why": "For faith and recovery today: take one honest next step — pray, reach out, attend, or practice the teaching in an ordinary moment.",
+      "image": "https://images.ctfassets.net/ukqj0ybhazqg/6DnaBwFH2JRHngdUw5e5o4/aa8251b91d58f0af0c3d81af14bbf554/1080x1080_Generic_Collage06_17_Should-We-Celebrate-Christmas.jpg?fm=webp&q=90&w=1500",
+      "imageCredit": "Image via Ligonier Ministries Blog",
+      "imageAlt": "Should We Celebrate Christmas?",
+      "edition": "faith-recovery",
+      "articleType": "Teaching",
+      "readMinutes": 4,
+      "topics": [
+        "days",
+        "holy",
+        "because",
+        "church",
+        "special"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "2bb154fd95f9bfe8403ece97": {
+      "id": "2bb154fd95f9bfe8403ece97",
+      "title": "The Most Important Announcement Ever",
+      "author": "Paul David Tripp",
+      "source": "Crossway Articles",
+      "category": "Christian Discipleship",
+      "kind": "original",
+      "format": "Teaching",
+      "archive": false,
+      "url": "https://www.crossway.org/articles/the-most-important-announcement-ever/",
+      "publishedAt": "2026-12-23T06:00:00-06:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "We were created to exist with the glory of God in view every moment, but we choose to live for the glory of ourselves and chase the glories of creation rather than the glory of the Creator. It touches on glory, peace, shepherds.",
+      "why": "For faith and recovery today: take one honest next step — pray, reach out, attend, or practice the teaching in an ordinary moment.",
+      "image": "https://static.crossway.org/articles/images/the-angelic-announcement.jpg",
+      "imageCredit": "Image via Crossway Articles",
+      "imageAlt": "The Most Important Announcement Ever",
+      "edition": "faith-recovery",
+      "articleType": "Teaching",
+      "readMinutes": 3,
+      "topics": [
+        "glory",
+        "peace",
+        "shepherds",
+        "lord",
+        "david"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "bbd45da589727e0dfaf53be8": {
+      "id": "bbd45da589727e0dfaf53be8",
+      "title": "5 Things to Remember on Your Way to Church",
+      "author": "Jason Helopoulos",
+      "source": "Ligonier Ministries Blog",
+      "category": "Christian Discipleship",
+      "kind": "original",
+      "format": "Teaching",
+      "archive": false,
+      "url": "https://learn.ligonier.org/articles/5-things-remember-on-your-way-to-church",
+      "publishedAt": "2026-12-23T05:00:00+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "Sunday worship is more than just routine. Discover five often-missed realities of corporate worship and learn how church service is a foretaste of the age to come.",
+      "why": "For faith and recovery today: take one honest next step — pray, reach out, attend, or practice the teaching in an ordinary moment.",
+      "image": "https://images.ctfassets.net/ukqj0ybhazqg/65Tuk3wPZYWk3KJfWXIGF3/3dd7b962422c1864021cdb43d57d2587/5-Things-To-Remember-on-Your-Way-to-Church_1920.jpg?fm=webp&q=85&w=1200",
+      "imageCredit": "Image via Ligonier Ministries Blog",
+      "imageAlt": "5 Things to Remember on Your Way to Church",
+      "edition": "faith-recovery",
+      "articleType": "Teaching",
+      "readMinutes": 5,
+      "topics": [
+        "worship",
+        "corporate",
+        "spirit",
+        "christ",
+        "preached"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "f54caa3aa62e4639bb049482": {
+      "id": "f54caa3aa62e4639bb049482",
+      "title": "Our Own Ability to Make Choices",
+      "author": "smart recovery",
+      "source": "SMART Recovery USA Blog",
+      "category": "12 Steps",
+      "kind": "original",
+      "format": "Recovery Tools",
+      "archive": false,
+      "url": "https://smartrecovery.org/blog/our-own-ability-to-make-choices",
+      "publishedAt": "2026-12-21T19:05:51+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "Making a choice to get help with addictive behaviors starts a positive cycle that leads to a more balanced life. It touches on recovery, challenges, smart.",
+      "why": "For faith and recovery today: take one honest next step — pray, reach out, attend, or practice the teaching in an ordinary moment.",
+      "image": "https://smartrecovery.org/hubfs/SMART_Group_Photo_1080x1080%20no%20words.jpg",
+      "imageCredit": "Image via SMART Recovery USA Blog",
+      "imageAlt": "Our Own Ability to Make Choices",
+      "edition": "faith-recovery",
+      "articleType": "Recovery Tools",
+      "readMinutes": 2,
+      "topics": [
+        "recovery",
+        "challenges",
+        "smart",
+        "help",
+        "addiction"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "ef900719a94a72e0c2db3973": {
+      "id": "ef900719a94a72e0c2db3973",
+      "title": "A Prayer for Christmas",
+      "author": "Andrew Virts",
+      "source": "YouVersion Blog",
+      "category": "Christian Discipleship",
+      "kind": "original",
+      "format": "Encouragement",
+      "archive": false,
+      "url": "https://blog.youversion.com/2026/12/a-prayer-for-christmas/",
+      "publishedAt": "2026-12-21T20:23:54+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "Whatever you’re celebrating, carrying, or hoping for this Christmas, you can bring it to God. Reflect on the greatest gift of all with this Prayer.",
+      "why": "For faith and recovery today: take one honest next step — pray, reach out, attend, or practice the teaching in an ordinary moment.",
+      "image": "https://blog.youversion.com/wp-content/uploads/2026/12/Email-Header-A-Prayer-for-Christmas-2026.jpg",
+      "imageCredit": "Image via YouVersion Blog",
+      "imageAlt": "A Prayer for Christmas",
+      "edition": "faith-recovery",
+      "articleType": "Teaching",
+      "readMinutes": 1,
+      "topics": [
+        "hope",
+        "jesus",
+        "gift",
+        "experience",
+        "peace"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "bfa17e31ddbee12646ce3829": {
+      "id": "bfa17e31ddbee12646ce3829",
+      "title": "Different Struggles, Same Humanity",
+      "author": "smart recovery",
+      "source": "SMART Recovery USA Blog",
+      "category": "12 Steps",
+      "kind": "original",
+      "format": "Recovery Tools",
+      "archive": false,
+      "url": "https://smartrecovery.org/blog/different-struggles-same-humanity",
+      "publishedAt": "2026-12-18T13:00:02+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "In recovery we can always pause and consider our choices about how to proceed with an action or thought and avoid making rash decisions It touches on life, smart, change.",
+      "why": "For faith and recovery today: take one honest next step — pray, reach out, attend, or practice the teaching in an ordinary moment.",
+      "image": "https://smartrecovery.org/hubfs/pexels-khanavi-41679079.jpg",
+      "imageCredit": "Image via SMART Recovery USA Blog",
+      "imageAlt": "Different Struggles, Same Humanity",
+      "edition": "faith-recovery",
+      "articleType": "Recovery Tools",
+      "readMinutes": 3,
+      "topics": [
+        "life",
+        "smart",
+        "change",
+        "small",
+        "myself"
+      ],
+      "location": "",
+      "stage": ""
     }
   }
 }

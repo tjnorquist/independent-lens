@@ -1,10 +1,41 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-23T12:30:00+00:00",
-  "editionDate": "2026-12-23",
+  "updatedAt": "2026-12-24T12:46:49.247647+00:00",
+  "editionDate": "2026-12-24",
   "reflection": null,
   "articles": [
+    {
+      "id": "fc331d79418fbb603472f2d5",
+      "title": "A decades-long commitment to promoting Ukrainian culture",
+      "author": "Dmitry Samarov",
+      "source": "Chicago Reader",
+      "category": "Arts & Events",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://chicagoreader.com/visual-arts/art-review/ukrainian-institute-modern-art-jacques-hnizdovsky/",
+      "publishedAt": "2026-12-23T14:00:00+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "Two exhibitions fill the East Gallery of the Ukrainian Institute of Modern Art to mark its 55th anniversary. It touches on hnizdovsky, institute, chicago.",
+      "why": "Local life and public lead signals together: note the place, stage and date, then decide if it is worth a visit, a calendar entry or a prospecting follow-up.",
+      "image": "https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/12/Wasyl-Kacurovsky-Untitled-Shapes-on-Orange-Background-2008-scaled.jpg?fit=1874%2C2560&ssl=1",
+      "imageCredit": "Image via Chicago Reader",
+      "imageAlt": "A decades-long commitment to promoting Ukrainian culture",
+      "edition": "prospecting-local-life",
+      "articleType": "Event",
+      "readMinutes": 3,
+      "topics": [
+        "hnizdovsky",
+        "institute",
+        "chicago",
+        "modern",
+        "founders"
+      ],
+      "location": "",
+      "stage": ""
+    },
     {
       "title": "Hope Gallery grand opening at City of Hope, Zion",
       "author": "City of Hope",
@@ -169,16 +200,100 @@
     }
   ],
   "health": {
-    "mode": "seed-only",
-    "lastAttemptAt": null,
+    "mode": "online",
+    "lastAttemptAt": "2026-12-24T12:46:49.247647+00:00",
     "sourceCount": 16,
     "enabledSources": 7,
-    "failedSources": 0,
-    "activeArticles": 9,
-    "newToday": 9,
-    "sources": [],
+    "failedSources": 2,
+    "activeArticles": 10,
+    "newToday": 1,
+    "sources": [
+      {
+        "id": "lake-county-news",
+        "name": "Lake County, IL — County News",
+        "feed": "https://www.lakecountyil.gov/RSSFeed.aspx?ModID=1&CID=County-News-1",
+        "status": "ok",
+        "eligible": 1,
+        "attempted": 0,
+        "verified": 0,
+        "excluded": {
+          "unapproved article host": 1
+        }
+      },
+      {
+        "id": "lake-county-job-center",
+        "name": "Lake County Job Center News",
+        "feed": "https://www.lakecountyil.gov/RSSFeed.aspx?ModID=1&CID=Job-Center-News-31",
+        "status": "ok",
+        "eligible": 1,
+        "attempted": 1,
+        "verified": 0,
+        "excluded": {
+          "substantive public article not established": 1
+        }
+      },
+      {
+        "id": "lake-county-public-works",
+        "name": "Lake County Public Works Spotlight",
+        "feed": "https://www.lakecountyil.gov/RSSFeed.aspx?ModID=1&CID=Public-Works-Spotlight-51",
+        "status": "ok",
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
+        "excluded": {}
+      },
+      {
+        "id": "fox-lake-news",
+        "name": "Village of Fox Lake News",
+        "feed": "https://il-foxlake2.civicplus.com/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
+        "status": "source unavailable",
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
+        "excluded": {
+          "request failed (URLError)": 1
+        }
+      },
+      {
+        "id": "mcc-events",
+        "name": "McHenry County College Events",
+        "feed": "https://www.mchenry.edu/events/_data/current.rss",
+        "status": "ok",
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
+        "excluded": {
+          "outside publication window": 15
+        }
+      },
+      {
+        "id": "daily-herald",
+        "name": "Daily Herald",
+        "feed": "https://www.dailyherald.com/rssfeed/top-stories/",
+        "status": "source unavailable",
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
+        "excluded": {
+          "HTTP 403": 1
+        }
+      },
+      {
+        "id": "chicago-reader",
+        "name": "Chicago Reader",
+        "feed": "https://chicagoreader.com/feed/",
+        "status": "ok",
+        "eligible": 43,
+        "attempted": 6,
+        "verified": 5,
+        "excluded": {
+          "substantive public article not established": 1,
+          "outside publication window": 7
+        }
+      }
+    ],
     "withdrawn": {},
     "unconfirmedActive": {},
-    "status": "offline"
+    "status": "ok"
   }
 }

@@ -1,5 +1,343 @@
 {
   "version": 1,
-  "seen": {},
-  "active": {}
+  "seen": {
+    "ec8473dd86d8866476e2d1b5": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110"
+      ],
+      "guid": "smithsonian-magazine:https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
+      "key": "7dffaf74392983a63c09f997",
+      "bucket": "journalism",
+      "source": "smithsonian-magazine",
+      "manual": false
+    },
+    "e7c562084b3385233d0d6fa9": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-wednesday-december-23-2026"
+      ],
+      "guid": "nerdwallet:urn:uuid:a7872be0-6264-49e4-893b-59cd2b9f829f",
+      "key": "372fdc1424f5d83ecff5e1fc",
+      "bucket": "journalism",
+      "source": "nerdwallet",
+      "manual": false
+    },
+    "d0cc277168495055b49ef444": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111"
+      ],
+      "guid": "smithsonian-magazine:https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111/",
+      "key": "d46543dcb7aa0b4e623c78e8",
+      "bucket": "journalism",
+      "source": "smithsonian-magazine",
+      "manual": false
+    },
+    "7119932e03b8568b4f99911d": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://www.nerdwallet.com/business/credit-cards/learn/wf-signify-business-sponsored"
+      ],
+      "guid": "nerdwallet:urn:uuid:e2f9f430-c961-44f1-abb5-46282378a73e",
+      "key": "8891cd26716ec659d11b561b",
+      "bucket": "journalism",
+      "source": "nerdwallet",
+      "manual": false
+    },
+    "e49b5ce25b6e9051dbb92cb2": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://www.howtogeek.com/old-pc-parts-that-make-windows-11-feel-painfully-slow-in-2027"
+      ],
+      "guid": "how-to-geek:https://www.howtogeek.com/old-pc-parts-that-make-windows-11-feel-painfully-slow-in-2027/",
+      "key": "310c3b96ac562032c8c306d4",
+      "bucket": "original",
+      "source": "how-to-geek",
+      "manual": false
+    },
+    "52cd4becee1f7e26f6d053c8": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://www.howtogeek.com/microsoft-word-spike-second-clipboard-wish-discovered-years-earlier"
+      ],
+      "guid": "how-to-geek:https://www.howtogeek.com/microsoft-word-spike-second-clipboard-wish-discovered-years-earlier/",
+      "key": "c6ca80b2bcd63e1314efc11b",
+      "bucket": "original",
+      "source": "how-to-geek",
+      "manual": false
+    },
+    "8b468723807ba48cf1f1261c": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://www.familyhandyman.com/article/zillow-zestimate-impact-on-home-buying"
+      ],
+      "guid": "family-handyman:https://www.familyhandyman.com/?p=713579",
+      "key": "41d1d83d755eebc078a3c77a",
+      "bucket": "original",
+      "source": "family-handyman",
+      "manual": false
+    },
+    "321de0b7980349450e8f2059": {
+      "addedOn": "2026-12-24",
+      "aliases": [
+        "https://www.familyhandyman.com/article/heat-pump-systems-cost"
+      ],
+      "guid": "family-handyman:https://www.familyhandyman.com/?p=713294",
+      "key": "8a8d7056b7e581f9c15aca91",
+      "bucket": "original",
+      "source": "family-handyman",
+      "manual": false
+    }
+  },
+  "active": {
+    "ec8473dd86d8866476e2d1b5": {
+      "id": "ec8473dd86d8866476e2d1b5",
+      "title": "Czech Painter Alphonse Mucha's 'Slav Epic' Shows the History and Mythology of a People. After a Century, His 20 Grand Canvases Are Finally Getting a Permanent Home in Prague",
+      "author": "Christian Thorsberg",
+      "source": "Smithsonian Magazine",
+      "category": "Practical Life",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
+      "publishedAt": "2026-12-23T19:00:11+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "Mucha gifted his series of paintings to the city of Prague on the condition that they be displayed in a purpose-built exhibition hall. After legal disputes, a plan is taking shape, but an opening remains years away",
+      "why": "Practical help: look for the one action, number or system you can apply this week.",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/7LKPND0pqskRp20dQYPoPeKBRTE=/420x240/filters:focal(1891x1333:1892x1334)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c0/30/c030bcda-ccb9-4e7f-bb03-1f045b621edb/zavedeni_slovanske_liturgie_na_velke_morave.jpg",
+      "imageCredit": "Image via Smithsonian Magazine",
+      "imageAlt": "The Introduction of the Slavonic Liturgy, 1912, the third painting in Alphonse Mucha's 20-canvas Slav Epic (1910-28)",
+      "edition": "practical-life",
+      "articleType": "News",
+      "readMinutes": 3,
+      "topics": [
+        "mucha",
+        "city",
+        "epic",
+        "slav",
+        "paintings"
+      ],
+      "location": "",
+      "stage": "Opening soon"
+    },
+    "e7c562084b3385233d0d6fa9": {
+      "id": "e7c562084b3385233d0d6fa9",
+      "title": "Mortgage Rates Today, Wednesday, December 23: A Little Higher",
+      "author": "Taylor Getler",
+      "source": "NerdWallet",
+      "category": "Money",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-wednesday-december-23-2026",
+      "publishedAt": "2026-12-23T15:33:18+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "TL;DR: Mortgage rates went up a bit today, and are likely to hover where they are into the new year. It touches on rate, market, payment.",
+      "why": "Practical help: look for the one action, number or system you can apply this week.",
+      "image": "https://www.nerdwallet.com/assets/blog/wp-content/uploads/2025/08/WEDNESDAY-MORTGAGE-RATES-1440x785.jpg",
+      "imageCredit": "Image via NerdWallet",
+      "imageAlt": "Mortgage Rates Today, Wednesday, December 23: A Little Higher",
+      "edition": "practical-life",
+      "articleType": "News",
+      "readMinutes": 5,
+      "topics": [
+        "rate",
+        "market",
+        "payment",
+        "lenders",
+        "lower"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "d0cc277168495055b49ef444": {
+      "id": "d0cc277168495055b49ef444",
+      "title": "Squishies Are at the Top of Kids' Christmas Lists, but Poison Control Logged 21,007 Potentially Dangerous Exposures to the Toys in 2026",
+      "author": "Gabby Shell",
+      "source": "Smithsonian Magazine",
+      "category": "Practical Life",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111/",
+      "publishedAt": "2026-12-23T19:34:17+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "A viral trend encourages children to microwave the gel-filled toys, which can cause them to explode. Consumer Product Safety Commission has issued a warning against attempting or imitating the videos after an increase in gel-related burns",
+      "why": "Practical help: look for the one action, number or system you can apply this week.",
+      "image": "https://th-thumbnailer.cdn-si-edu.com/5Omyh34EeO2hlEmAx5HWEJRBLFo=/420x240/filters:focal(3008x2005:3009x2006)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b4/28/b42878d7-bd4f-40bb-a618-ece1598212b7/squishy.jpg",
+      "imageCredit": "Image via Smithsonian Magazine",
+      "imageAlt": "What's more, counterfeit squishy toys are unregulated and might contain excessive levels of hazardous substances, such as lead, and be more prone to breakage.",
+      "edition": "practical-life",
+      "articleType": "News",
+      "readMinutes": 4,
+      "topics": [
+        "squishy",
+        "children",
+        "burns",
+        "cpsc",
+        "popularity"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "7119932e03b8568b4f99911d": {
+      "id": "7119932e03b8568b4f99911d",
+      "title": "The Wells Fargo Signify Business Cash® Card: Simple Math That Adds Up to Big Rewards for Business Owners",
+      "author": "Erin Hurd",
+      "source": "NerdWallet",
+      "category": "Money",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://www.nerdwallet.com/business/credit-cards/learn/wf-signify-business-sponsored",
+      "publishedAt": "2026-12-23T17:33:13+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "Using your business’s employer identification number, or EIN, when you apply for a business credit card is a smart play for many reasons. First, your EIN helps draw a clear…",
+      "why": "Practical help: look for the one action, number or system you can apply this week.",
+      "image": "https://www.nerdwallet.com/assets/blog/wp-content/uploads/2021/12/GettyImages-1069854388-2400x1440.jpg",
+      "imageCredit": "Image via NerdWallet",
+      "imageAlt": "The Wells Fargo Signify Business Cash® Card: Simple Math That Adds Up to Big Rewards for Business Owners",
+      "edition": "practical-life",
+      "articleType": "News",
+      "readMinutes": 7,
+      "topics": [
+        "spend",
+        "earn",
+        "spending",
+        "cards",
+        "purchases"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "e49b5ce25b6e9051dbb92cb2": {
+      "id": "e49b5ce25b6e9051dbb92cb2",
+      "title": "3 old PC parts that make Windows 11 feel painfully slow in 2027",
+      "author": "Ismar Hrnjicevic",
+      "source": "How-To Geek",
+      "category": "Skills",
+      "kind": "original",
+      "format": "How-To",
+      "archive": false,
+      "url": "https://www.howtogeek.com/old-pc-parts-that-make-windows-11-feel-painfully-slow-in-2027/",
+      "publishedAt": "2026-12-24T12:30:15+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "There's a difference between keeping old hardware alive and making yourself suffer. It touches on cpus, minimum, drive.",
+      "why": "Practical help: look for the one action, number or system you can apply this week.",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/affinity.jpg",
+      "imageCredit": "Image via How-To Geek",
+      "imageAlt": "3 old PC parts that make Windows 11 feel painfully slow in 2027",
+      "edition": "practical-life",
+      "articleType": "How-to",
+      "readMinutes": 6,
+      "topics": [
+        "cpus",
+        "minimum",
+        "drive",
+        "ryzen",
+        "running"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "52cd4becee1f7e26f6d053c8": {
+      "id": "52cd4becee1f7e26f6d053c8",
+      "title": "Microsoft Word has a second clipboard I wish I'd discovered years ago",
+      "author": "Tony Phillips",
+      "source": "How-To Geek",
+      "category": "Skills",
+      "kind": "original",
+      "format": "How-To",
+      "archive": false,
+      "url": "https://www.howtogeek.com/microsoft-word-spike-second-clipboard-wish-discovered-years-earlier/",
+      "publishedAt": "2026-12-24T12:00:15+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "Meet Spike, Word's built-in feature that collects what you cut so you can paste the whole batch at once. It touches on spike, document, paragraph.",
+      "why": "Practical help: look for the one action, number or system you can apply this week.",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/microsoft-word-spike-hero-laptop-photo.jpg",
+      "imageCredit": "Image via How-To Geek",
+      "imageAlt": "Microsoft Word has a second clipboard I wish I'd discovered years ago",
+      "edition": "practical-life",
+      "articleType": "How-to",
+      "readMinutes": 6,
+      "topics": [
+        "spike",
+        "document",
+        "paragraph",
+        "ctrl",
+        "without"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "8b468723807ba48cf1f1261c": {
+      "id": "8b468723807ba48cf1f1261c",
+      "title": "How Zillow’s Zestimate Is Shaping Home Buying, for Better or for Worse",
+      "author": "Harrison Kral",
+      "source": "Family Handyman",
+      "category": "Home",
+      "kind": "original",
+      "format": "How-To",
+      "archive": false,
+      "url": "https://www.familyhandyman.com/article/zillow-zestimate-impact-on-home-buying/",
+      "publishedAt": "2026-12-22T18:53:09+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "How accurate are Zestimates, and how powerful is Zillow? We explore the real estate giant's expanding role in the housing market.",
+      "why": "Practical help: look for the one action, number or system you can apply this week.",
+      "image": "https://www.familyhandyman.com/wp-content/uploads/2026/12/Theres-a-Quiet-Giant-Ruling-Over-Real-Estate_AdobeStock_490657589_Editorial_Use_Only.jpg",
+      "imageCredit": "Image via Family Handyman",
+      "imageAlt": "How Zillow’s Zestimate Is Shaping Home Buying, for Better or for Worse",
+      "edition": "practical-life",
+      "articleType": "Lead signal",
+      "readMinutes": 16,
+      "topics": [
+        "zillow",
+        "real",
+        "estate",
+        "agents",
+        "market"
+      ],
+      "location": "",
+      "stage": "Expansion"
+    },
+    "321de0b7980349450e8f2059": {
+      "id": "321de0b7980349450e8f2059",
+      "title": "The Hidden Costs of Upgrading to a Heat Pump, and Whether They Pay Off",
+      "author": "Karuna Eberl",
+      "source": "Family Handyman",
+      "category": "Home",
+      "kind": "original",
+      "format": "How-To",
+      "archive": false,
+      "url": "https://www.familyhandyman.com/article/heat-pump-systems-cost/",
+      "publishedAt": "2026-12-22T16:27:14+00:00",
+      "addedOn": "2026-12-24",
+      "expiresOn": "2026-12-27",
+      "summary": "Heat-pumps are environmental heroes that can also cut heating and cooling bills by thousands annually. But they’re not the perfect fit for every situation. Here’s how to know if a heat pump is the right choice for your home.",
+      "why": "Practical help: look for the one action, number or system you can apply this week.",
+      "image": "https://www.familyhandyman.com/wp-content/uploads/2026/12/Home-2-0-Heat-Pump-HVAC-Systems_FT.jpg",
+      "imageCredit": "Image via Family Handyman",
+      "imageAlt": "The Hidden Costs of Upgrading to a Heat Pump, and Whether They Pay Off",
+      "edition": "practical-life",
+      "articleType": "How-to",
+      "readMinutes": 8,
+      "topics": [
+        "pumps",
+        "hvac",
+        "gabrielli",
+        "heating",
+        "electric"
+      ],
+      "location": "",
+      "stage": ""
+    }
+  }
 }
