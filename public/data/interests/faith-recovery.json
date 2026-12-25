@@ -1,8 +1,8 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-24T12:47:42.660218+00:00",
-  "editionDate": "2026-12-24",
+  "updatedAt": "2026-12-25T12:43:22.339072+00:00",
+  "editionDate": "2026-12-25",
   "reflection": null,
   "articles": [
     {
@@ -261,12 +261,12 @@
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-24T12:47:42.660218+00:00",
+    "lastAttemptAt": "2026-12-25T12:43:22.339072+00:00",
     "sourceCount": 9,
     "enabledSources": 7,
     "failedSources": 3,
     "activeArticles": 9,
-    "newToday": 7,
+    "newToday": 0,
     "sources": [
       {
         "id": "desiring-god",
@@ -297,7 +297,7 @@
         "name": "Ligonier Ministries Blog",
         "feed": "https://feeds.feedblitz.com/ligonierministriesblog",
         "status": "ok",
-        "eligible": 13,
+        "eligible": 11,
         "attempted": 6,
         "verified": 6,
         "excluded": {
@@ -309,11 +309,11 @@
         "name": "YouVersion Blog",
         "feed": "https://blog.youversion.com/feed/",
         "status": "ok",
-        "eligible": 8,
+        "eligible": 7,
         "attempted": 6,
-        "verified": 1,
+        "verified": 0,
         "excluded": {
-          "substantive public article not established": 5,
+          "substantive public article not established": 6,
           "outside publication window": 2
         }
       },
@@ -322,9 +322,9 @@
         "name": "SMART Recovery USA Blog",
         "feed": "https://smartrecovery.org/blog/rss.xml",
         "status": "ok",
-        "eligible": 3,
-        "attempted": 3,
-        "verified": 3,
+        "eligible": 1,
+        "attempted": 1,
+        "verified": 1,
         "excluded": {
           "outside publication window": 7
         }
@@ -346,7 +346,7 @@
         "name": "Crossway Articles",
         "feed": "https://www.crossway.org/articles/rss/",
         "status": "ok",
-        "eligible": 15,
+        "eligible": 13,
         "attempted": 6,
         "verified": 5,
         "excluded": {

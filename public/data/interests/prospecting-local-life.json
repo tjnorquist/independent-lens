@@ -1,8 +1,8 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-24T12:46:49.247647+00:00",
-  "editionDate": "2026-12-24",
+  "updatedAt": "2026-12-25T12:42:28.961138+00:00",
+  "editionDate": "2026-12-25",
   "reflection": null,
   "articles": [
     {
@@ -201,12 +201,12 @@
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-24T12:46:49.247647+00:00",
+    "lastAttemptAt": "2026-12-25T12:42:28.961138+00:00",
     "sourceCount": 16,
     "enabledSources": 7,
     "failedSources": 2,
     "activeArticles": 10,
-    "newToday": 1,
+    "newToday": 0,
     "sources": [
       {
         "id": "lake-county-news",
@@ -283,12 +283,12 @@
         "name": "Chicago Reader",
         "feed": "https://chicagoreader.com/feed/",
         "status": "ok",
-        "eligible": 43,
+        "eligible": 39,
         "attempted": 6,
         "verified": 5,
         "excluded": {
           "substantive public article not established": 1,
-          "outside publication window": 7
+          "outside publication window": 10
         }
       }
     ],

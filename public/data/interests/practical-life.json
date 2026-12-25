@@ -1,8 +1,8 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-24T12:49:17.104388+00:00",
-  "editionDate": "2026-12-24",
+  "updatedAt": "2026-12-25T12:45:18.726504+00:00",
+  "editionDate": "2026-12-25",
   "reflection": null,
   "articles": [
     {
@@ -256,12 +256,12 @@
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-24T12:49:17.104388+00:00",
+    "lastAttemptAt": "2026-12-25T12:45:18.726504+00:00",
     "sourceCount": 13,
     "enabledSources": 12,
     "failedSources": 3,
     "activeArticles": 8,
-    "newToday": 8,
+    "newToday": 0,
     "sources": [
       {
         "id": "cfpb-newsroom",
@@ -280,7 +280,7 @@
         "name": "NerdWallet",
         "feed": "https://www.nerdwallet.com/blog/feed/",
         "status": "ok",
-        "eligible": 10,
+        "eligible": 8,
         "attempted": 6,
         "verified": 6,
         "excluded": {}
@@ -350,11 +350,11 @@
         "name": "Family Handyman",
         "feed": "https://www.familyhandyman.com/feed/",
         "status": "ok",
-        "eligible": 18,
+        "eligible": 14,
         "attempted": 6,
         "verified": 6,
         "excluded": {
-          "outside publication window": 12
+          "outside publication window": 14
         }
       },
       {
@@ -384,7 +384,7 @@
         "name": "Smithsonian Magazine",
         "feed": "https://www.smithsonianmag.com/rss/latest_articles/",
         "status": "ok",
-        "eligible": 10,
+        "eligible": 8,
         "attempted": 6,
         "verified": 6,
         "excluded": {}

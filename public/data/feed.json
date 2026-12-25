@@ -1,8 +1,8 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-24T12:45:37.709924+00:00",
-  "editionDate": "2026-12-24",
+  "updatedAt": "2026-12-25T12:41:07.899260+00:00",
+  "editionDate": "2026-12-25",
   "reflection": null,
   "articles": [
     {
@@ -316,68 +316,6 @@
       "stage": ""
     },
     {
-      "id": "1e119836da166bbb55ae3a05",
-      "title": "Mary, do we know?",
-      "author": "Grady L. Throneberry",
-      "source": "Baptist News Global",
-      "category": "Faith in Public Life",
-      "kind": "journalism",
-      "format": "Reporting",
-      "archive": false,
-      "url": "https://baptistnews.com/article/mary-do-we-know/",
-      "publishedAt": "2026-12-23T14:12:36+00:00",
-      "addedOn": "2026-12-24",
-      "expiresOn": "2026-12-27",
-      "summary": "If you want to know what following Jesus looks like, do not start with a voter guide. It touches on jesus, song, faith.",
-      "why": "Read the original account and assess its evidence and perspective for yourself.",
-      "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/shutterstock_2795568947-Mary-Angel-Gabriel-2.jpg?fit=2136%2C864&ssl=1",
-      "imageCredit": "Image via Baptist News Global",
-      "imageAlt": "imagen biblica sin incluir textos del evangelio Lucas 1, 26-38",
-      "edition": "main",
-      "articleType": "Opinion",
-      "readMinutes": 6,
-      "topics": [
-        "jesus",
-        "song",
-        "faith",
-        "question",
-        "blind"
-      ],
-      "location": "",
-      "stage": ""
-    },
-    {
-      "id": "df843e22f86532ce7f24b155",
-      "title": "What it means for God’s glory to return",
-      "author": "Josh Olds",
-      "source": "Baptist News Global",
-      "category": "Faith in Public Life",
-      "kind": "journalism",
-      "format": "Reporting",
-      "archive": false,
-      "url": "https://baptistnews.com/article/what-it-means-for-gods-glory-to-return/",
-      "publishedAt": "2026-12-23T13:40:08+00:00",
-      "addedOn": "2026-12-24",
-      "expiresOn": "2026-12-27",
-      "summary": "“And the word became flesh and made his dwelling among us and we beheld his glory.” It touches on presence, temple, tabernacle.",
-      "why": "Read the original account and assess its evidence and perspective for yourself.",
-      "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/shutterstock_2557832221-Baby-Jesus-e1798032158962.jpg?fit=1024%2C794&ssl=1",
-      "imageCredit": "Image via Baptist News Global",
-      "imageAlt": "(AI generated through Shutterstock.com)",
-      "edition": "main",
-      "articleType": "Opinion",
-      "readMinutes": 8,
-      "topics": [
-        "presence",
-        "temple",
-        "tabernacle",
-        "baby",
-        "lord"
-      ],
-      "location": "",
-      "stage": ""
-    },
-    {
       "id": "47c2e22e57322ca60ba162dd",
       "title": "Durbin returns to Illinois ‘as a citizen’ after 44 years in federal office",
       "author": "Brenden Moore",
@@ -504,19 +442,19 @@
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-24T12:45:37.709924+00:00",
+    "lastAttemptAt": "2026-12-25T12:41:07.899260+00:00",
     "sourceCount": 68,
     "enabledSources": 13,
-    "failedSources": 2,
-    "activeArticles": 16,
-    "newToday": 16,
+    "failedSources": 3,
+    "activeArticles": 14,
+    "newToday": 0,
     "sources": [
       {
         "id": "propublica",
         "name": "ProPublica",
         "feed": "https://www.propublica.org/feeds/propublica/main",
         "status": "ok",
-        "eligible": 20,
+        "eligible": 18,
         "attempted": 6,
         "verified": 6,
         "excluded": {}
@@ -538,11 +476,11 @@
         "name": "Reason",
         "feed": "https://reason.com/feed/",
         "status": "ok",
-        "eligible": 45,
+        "eligible": 44,
         "attempted": 6,
-        "verified": 3,
+        "verified": 4,
         "excluded": {
-          "substantive public article not established": 3
+          "substantive public article not established": 2
         }
       },
       {
@@ -550,7 +488,7 @@
         "name": "The American Conservative",
         "feed": "https://www.theamericanconservative.com/feed/",
         "status": "ok",
-        "eligible": 10,
+        "eligible": 9,
         "attempted": 6,
         "verified": 6,
         "excluded": {}
@@ -572,7 +510,7 @@
         "name": "PBS NewsHour — Politics",
         "feed": "https://www.pbs.org/newshour/feeds/rss/politics",
         "status": "ok",
-        "eligible": 20,
+        "eligible": 18,
         "attempted": 6,
         "verified": 6,
         "excluded": {}
@@ -582,19 +520,17 @@
         "name": "The Conversation (US)",
         "feed": "https://theconversation.com/us/articles.atom",
         "status": "ok",
-        "eligible": 50,
+        "eligible": 48,
         "attempted": 6,
-        "verified": 5,
-        "excluded": {
-          "substantive public article not established": 1
-        }
+        "verified": 6,
+        "excluded": {}
       },
       {
         "id": "capitol-news-illinois",
         "name": "Capitol News Illinois",
         "feed": "https://capitolnewsillinois.com/feed/",
         "status": "ok",
-        "eligible": 10,
+        "eligible": 9,
         "attempted": 6,
         "verified": 6,
         "excluded": {}
@@ -615,12 +551,12 @@
         "id": "baptist-news-global",
         "name": "Baptist News Global",
         "feed": "https://baptistnews.com/feed/",
-        "status": "ok",
-        "eligible": 12,
-        "attempted": 6,
-        "verified": 2,
+        "status": "source unavailable",
+        "eligible": 0,
+        "attempted": 0,
+        "verified": 0,
         "excluded": {
-          "substantive public article not established": 4
+          "HTTP 403": 1
         }
       },
       {
@@ -640,7 +576,7 @@
         "name": "National Catholic Reporter",
         "feed": "https://www.ncronline.org/rss.xml",
         "status": "ok",
-        "eligible": 25,
+        "eligible": 23,
         "attempted": 6,
         "verified": 6,
         "excluded": {}
@@ -650,7 +586,7 @@
         "name": "Jewish Telegraphic Agency",
         "feed": "https://www.jta.org/feed",
         "status": "ok",
-        "eligible": 20,
+        "eligible": 18,
         "attempted": 6,
         "verified": 5,
         "excluded": {
@@ -659,7 +595,7 @@
       }
     ],
     "withdrawn": {
-      "source no longer approved": 4
+      "HTTP 403": 2
     },
     "unconfirmedActive": {},
     "status": "ok"

@@ -91,24 +91,6 @@
       "addedOn": "2026-12-24",
       "expiresOn": "2026-12-27"
     },
-    "1e119836da166bbb55ae3a05": {
-      "edition": "main",
-      "url": "https://baptistnews.com/article/mary-do-we-know",
-      "title": "Mary, do we know?",
-      "titleKey": "mary",
-      "source": "baptist news global",
-      "addedOn": "2026-12-24",
-      "expiresOn": "2026-12-27"
-    },
-    "df843e22f86532ce7f24b155": {
-      "edition": "main",
-      "url": "https://baptistnews.com/article/what-it-means-for-gods-glory-to-return",
-      "title": "What it means for God’s glory to return",
-      "titleKey": "for glory god’s means return",
-      "source": "baptist news global",
-      "addedOn": "2026-12-24",
-      "expiresOn": "2026-12-27"
-    },
     "47c2e22e57322ca60ba162dd": {
       "edition": "main",
       "url": "https://capitolnewsillinois.com/news/durbin-returns-to-illinois-as-a-citizen-after-44-years-in-federal-office",
@@ -315,6 +297,24 @@
       "source": "celebrate recovery",
       "addedOn": "2026-12-23",
       "expiresOn": "2026-12-26"
+    },
+    "cab5b5a7e16ec3f7667419d5": {
+      "edition": "starting-over",
+      "url": "https://www.goodnewsnetwork.org/events061225",
+      "title": "Good News in History, December 25",
+      "titleKey": "december history",
+      "source": "good news network",
+      "addedOn": "2026-12-25",
+      "expiresOn": "2026-12-28"
+    },
+    "ad50b743017a2fe18f54bf5c": {
+      "edition": "starting-over",
+      "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river",
+      "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+      "titleKey": "absence eurasian han otters return river sees seoul the",
+      "source": "good news network",
+      "addedOn": "2026-12-25",
+      "expiresOn": "2026-12-28"
     },
     "a53c3f674ca231fea62d9b02": {
       "edition": "starting-over",

@@ -110,6 +110,28 @@
       "bucket": "original",
       "source": "budget-bytes",
       "manual": false
+    },
+    "cab5b5a7e16ec3f7667419d5": {
+      "addedOn": "2026-12-25",
+      "aliases": [
+        "https://www.goodnewsnetwork.org/events061225"
+      ],
+      "guid": "good-news-network:https://www.goodnewsnetwork.org/events061225/",
+      "key": "afd870f16ea6fa9f49d49a89",
+      "bucket": "journalism",
+      "source": "good-news-network",
+      "manual": false
+    },
+    "ad50b743017a2fe18f54bf5c": {
+      "addedOn": "2026-12-25",
+      "aliases": [
+        "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river"
+      ],
+      "guid": "good-news-network:https://www.goodnewsnetwork.org/?p=245309",
+      "key": "62b8837d45f124c9f5a7f581",
+      "bucket": "journalism",
+      "source": "good-news-network",
+      "manual": false
     }
   },
   "active": {
@@ -419,6 +441,68 @@
         "sauce",
         "shells",
         "dish"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "cab5b5a7e16ec3f7667419d5": {
+      "id": "cab5b5a7e16ec3f7667419d5",
+      "title": "Good News in History, December 25",
+      "author": "Good News Network",
+      "source": "Good News Network",
+      "category": "Starting Over",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://www.goodnewsnetwork.org/events061225/",
+      "publishedAt": "2026-12-25T08:00:00+00:00",
+      "addedOn": "2026-12-25",
+      "expiresOn": "2026-12-28",
+      "summary": "This daily column at GNN.org features all the good news, anniversaries and notable birthdays from this day in history—December 25. It touches on barton, best, soldiers.",
+      "why": "A rebuilding takeaway you can use today: one small habit, meal or mindset shift that supports the life you are building.",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/02/Washington_Crossing_the_Delaware_by_Emanuel_Leutze_MMA-NYC_1851-Copy.jpg",
+      "imageCredit": "Image via Good News Network",
+      "imageAlt": "Good News in History, December 25",
+      "edition": "starting-over",
+      "articleType": "News",
+      "readMinutes": 5,
+      "topics": [
+        "barton",
+        "best",
+        "soldiers",
+        "film",
+        "american"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "ad50b743017a2fe18f54bf5c": {
+      "id": "ad50b743017a2fe18f54bf5c",
+      "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+      "author": "Andy Corbley",
+      "source": "Good News Network",
+      "category": "Starting Over",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+      "publishedAt": "2026-12-24T16:30:59+00:00",
+      "addedOn": "2026-12-25",
+      "expiresOn": "2026-12-28",
+      "summary": "People walking beside the Han can now also encounter water deer, snakes raccoon dogs hunting for insects, and even endangered cranes. It touches on city, otter, wildlife.",
+      "why": "A rebuilding takeaway you can use today: one small habit, meal or mindset shift that supports the life you are building.",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-pair-of-otters-in-the-Han-River-in-Seoul-Image-by-©-hangnamori-via-iNaturalist-CC-BY-NC-4.0.jpg",
+      "imageCredit": "Image via Good News Network",
+      "imageAlt": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+      "edition": "starting-over",
+      "articleType": "News",
+      "readMinutes": 3,
+      "topics": [
+        "city",
+        "otter",
+        "wildlife",
+        "banks",
+        "along"
       ],
       "location": "",
       "stage": ""

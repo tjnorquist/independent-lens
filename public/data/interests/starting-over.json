@@ -1,10 +1,72 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-24T12:48:06.039395+00:00",
-  "editionDate": "2026-12-24",
+  "updatedAt": "2026-12-25T12:43:47.555683+00:00",
+  "editionDate": "2026-12-25",
   "reflection": null,
   "articles": [
+    {
+      "id": "cab5b5a7e16ec3f7667419d5",
+      "title": "Good News in History, December 25",
+      "author": "Good News Network",
+      "source": "Good News Network",
+      "category": "Starting Over",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://www.goodnewsnetwork.org/events061225/",
+      "publishedAt": "2026-12-25T08:00:00+00:00",
+      "addedOn": "2026-12-25",
+      "expiresOn": "2026-12-28",
+      "summary": "This daily column at GNN.org features all the good news, anniversaries and notable birthdays from this day in history—December 25. It touches on barton, best, soldiers.",
+      "why": "A rebuilding takeaway you can use today: one small habit, meal or mindset shift that supports the life you are building.",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/02/Washington_Crossing_the_Delaware_by_Emanuel_Leutze_MMA-NYC_1851-Copy.jpg",
+      "imageCredit": "Image via Good News Network",
+      "imageAlt": "Good News in History, December 25",
+      "edition": "starting-over",
+      "articleType": "News",
+      "readMinutes": 5,
+      "topics": [
+        "barton",
+        "best",
+        "soldiers",
+        "film",
+        "american"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    {
+      "id": "ad50b743017a2fe18f54bf5c",
+      "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+      "author": "Andy Corbley",
+      "source": "Good News Network",
+      "category": "Starting Over",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+      "publishedAt": "2026-12-24T16:30:59+00:00",
+      "addedOn": "2026-12-25",
+      "expiresOn": "2026-12-28",
+      "summary": "People walking beside the Han can now also encounter water deer, snakes raccoon dogs hunting for insects, and even endangered cranes. It touches on city, otter, wildlife.",
+      "why": "A rebuilding takeaway you can use today: one small habit, meal or mindset shift that supports the life you are building.",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-pair-of-otters-in-the-Han-River-in-Seoul-Image-by-©-hangnamori-via-iNaturalist-CC-BY-NC-4.0.jpg",
+      "imageCredit": "Image via Good News Network",
+      "imageAlt": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+      "edition": "starting-over",
+      "articleType": "News",
+      "readMinutes": 3,
+      "topics": [
+        "city",
+        "otter",
+        "wildlife",
+        "banks",
+        "along"
+      ],
+      "location": "",
+      "stage": ""
+    },
     {
       "id": "a53c3f674ca231fea62d9b02",
       "title": "How To Try to Treat a Wart on Your Own",
@@ -318,24 +380,24 @@
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-24T12:48:06.039395+00:00",
+    "lastAttemptAt": "2026-12-25T12:43:47.555683+00:00",
     "sourceCount": 17,
     "enabledSources": 15,
-    "failedSources": 5,
-    "activeArticles": 10,
-    "newToday": 10,
+    "failedSources": 4,
+    "activeArticles": 12,
+    "newToday": 2,
     "sources": [
       {
         "id": "reasons-to-be-cheerful",
         "name": "Reasons to be Cheerful",
         "feed": "https://reasonstobecheerful.world/feed/",
         "status": "ok",
-        "eligible": 7,
-        "attempted": 6,
-        "verified": 5,
+        "eligible": 4,
+        "attempted": 4,
+        "verified": 3,
         "excluded": {
           "substantive public article not established": 1,
-          "outside publication window": 3
+          "outside publication window": 4
         }
       },
       {
@@ -355,9 +417,9 @@
         "name": "Tiny Buddha",
         "feed": "https://tinybuddha.com/feed/",
         "status": "ok",
-        "eligible": 6,
-        "attempted": 6,
-        "verified": 6,
+        "eligible": 4,
+        "attempted": 4,
+        "verified": 4,
         "excluded": {
           "outside publication window": 4
         }
@@ -378,13 +440,11 @@
         "id": "good-news-network",
         "name": "Good News Network",
         "feed": "https://www.goodnewsnetwork.org/feed/",
-        "status": "source unavailable",
-        "eligible": 0,
-        "attempted": 0,
-        "verified": 0,
-        "excluded": {
-          "request failed (TimeoutError)": 1
-        }
+        "status": "ok",
+        "eligible": 50,
+        "attempted": 6,
+        "verified": 6,
+        "excluded": {}
       },
       {
         "id": "nih-news-in-health-starting",
@@ -413,11 +473,11 @@
         "name": "Cleveland Clinic Health Essentials",
         "feed": "https://health.clevelandclinic.org/feed.xml",
         "status": "ok",
-        "eligible": 28,
+        "eligible": 23,
         "attempted": 6,
         "verified": 6,
         "excluded": {
-          "outside publication window": 22
+          "outside publication window": 25
         }
       },
       {
@@ -425,11 +485,11 @@
         "name": "Greater Good Science Center",
         "feed": "https://greatergood.berkeley.edu/site/rss/articles",
         "status": "ok",
-        "eligible": 7,
-        "attempted": 6,
-        "verified": 6,
+        "eligible": 4,
+        "attempted": 4,
+        "verified": 4,
         "excluded": {
-          "outside publication window": 43
+          "outside publication window": 44
         }
       },
       {
@@ -474,11 +534,11 @@
         "name": "Budget Bytes",
         "feed": "https://www.budgetbytes.com/feed/",
         "status": "ok",
-        "eligible": 9,
+        "eligible": 6,
         "attempted": 6,
         "verified": 6,
         "excluded": {
-          "outside publication window": 1
+          "outside publication window": 2
         }
       },
       {
