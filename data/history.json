@@ -1507,6 +1507,28 @@
       "bucket": "journalism",
       "source": "the-conversation-us",
       "manual": false
+    },
+    "d2fd307735b35efe6b4e5d98": {
+      "addedOn": "2026-12-26",
+      "aliases": [
+        "https://baptistnews.com/article/and-then-theres-jesus"
+      ],
+      "guid": "baptist-news-global:https://baptistnews.com/?p=203547",
+      "key": "9b477d02b049df5fdcc3d3a7",
+      "bucket": "journalism",
+      "source": "baptist-news-global",
+      "manual": false
+    },
+    "eb562e0ae72c15cf7a623937": {
+      "addedOn": "2026-12-26",
+      "aliases": [
+        "https://baptistnews.com/article/in-ukraine-homes-lit-by-candles-they-did-not-choose"
+      ],
+      "guid": "baptist-news-global:https://baptistnews.com/?p=203541",
+      "key": "cf856f3c5a0e99ca08426061",
+      "bucket": "journalism",
+      "source": "baptist-news-global",
+      "manual": false
     }
   },
   "active": {
@@ -1940,6 +1962,68 @@
         "peers",
         "parliament",
         "role"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "d2fd307735b35efe6b4e5d98": {
+      "id": "d2fd307735b35efe6b4e5d98",
+      "title": "And then there’s Jesus",
+      "author": "Bill Leonard, Senior Columnist",
+      "source": "Baptist News Global",
+      "category": "Faith in Public Life",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://baptistnews.com/article/and-then-theres-jesus/",
+      "publishedAt": "2026-12-23T12:54:23+00:00",
+      "addedOn": "2026-12-26",
+      "expiresOn": "2026-12-29",
+      "summary": "Each year Advent ends, and then there’s Jesus. Luke’s Gospel says of the shepherds and the rest of us, “And they came with haste and found Mary and Joseph, and the babe lying in a manger.” In his 2006 book, What Jesus Meant, Garry Wills wrote: Not only is (Jesus) born into an oppressed people,...",
+      "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/shutterstock_2785451979-Jesus.jpg?fit=1000%2C596&ssl=1",
+      "imageCredit": "Image via Baptist News Global",
+      "imageAlt": "(Shutterstock.com)",
+      "edition": "main",
+      "articleType": "Opinion",
+      "readMinutes": 7,
+      "topics": [
+        "came",
+        "christ",
+        "holy",
+        "lives",
+        "joseph"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    "eb562e0ae72c15cf7a623937": {
+      "id": "eb562e0ae72c15cf7a623937",
+      "title": "In Ukraine, homes lit by candles they did not choose",
+      "author": "Sandra Fields",
+      "source": "Baptist News Global",
+      "category": "Faith in Public Life",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://baptistnews.com/article/in-ukraine-homes-lit-by-candles-they-did-not-choose/",
+      "publishedAt": "2026-12-23T03:01:44+00:00",
+      "addedOn": "2026-12-26",
+      "expiresOn": "2026-12-29",
+      "summary": "how many Americans have considered what it means to organize nearly every aspect of daily life around the availability of electricity. It touches on ukrainian, electricity, christmas.",
+      "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/Screenshot_20261214-144700.jpg?fit=2200%2C916&ssl=1",
+      "imageCredit": "Image via Baptist News Global",
+      "imageAlt": "Screenshot_20261214-144700",
+      "edition": "main",
+      "articleType": "Opinion",
+      "readMinutes": 4,
+      "topics": [
+        "ukrainian",
+        "electricity",
+        "christmas",
+        "trauma",
+        "suffering"
       ],
       "location": "",
       "stage": ""

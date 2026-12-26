@@ -1,10 +1,72 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-25T12:41:07.899260+00:00",
-  "editionDate": "2026-12-25",
+  "updatedAt": "2026-12-26T12:37:42.081489+00:00",
+  "editionDate": "2026-12-26",
   "reflection": null,
   "articles": [
+    {
+      "id": "d2fd307735b35efe6b4e5d98",
+      "title": "And then there’s Jesus",
+      "author": "Bill Leonard, Senior Columnist",
+      "source": "Baptist News Global",
+      "category": "Faith in Public Life",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://baptistnews.com/article/and-then-theres-jesus/",
+      "publishedAt": "2026-12-23T12:54:23+00:00",
+      "addedOn": "2026-12-26",
+      "expiresOn": "2026-12-29",
+      "summary": "Each year Advent ends, and then there’s Jesus. Luke’s Gospel says of the shepherds and the rest of us, “And they came with haste and found Mary and Joseph, and the babe lying in a manger.” In his 2006 book, What Jesus Meant, Garry Wills wrote: Not only is (Jesus) born into an oppressed people,...",
+      "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/shutterstock_2785451979-Jesus.jpg?fit=1000%2C596&ssl=1",
+      "imageCredit": "Image via Baptist News Global",
+      "imageAlt": "(Shutterstock.com)",
+      "edition": "main",
+      "articleType": "Opinion",
+      "readMinutes": 7,
+      "topics": [
+        "came",
+        "christ",
+        "holy",
+        "lives",
+        "joseph"
+      ],
+      "location": "",
+      "stage": ""
+    },
+    {
+      "id": "eb562e0ae72c15cf7a623937",
+      "title": "In Ukraine, homes lit by candles they did not choose",
+      "author": "Sandra Fields",
+      "source": "Baptist News Global",
+      "category": "Faith in Public Life",
+      "kind": "journalism",
+      "format": "Reporting",
+      "archive": false,
+      "url": "https://baptistnews.com/article/in-ukraine-homes-lit-by-candles-they-did-not-choose/",
+      "publishedAt": "2026-12-23T03:01:44+00:00",
+      "addedOn": "2026-12-26",
+      "expiresOn": "2026-12-29",
+      "summary": "how many Americans have considered what it means to organize nearly every aspect of daily life around the availability of electricity. It touches on ukrainian, electricity, christmas.",
+      "why": "Read the original account and assess its evidence and perspective for yourself.",
+      "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/Screenshot_20261214-144700.jpg?fit=2200%2C916&ssl=1",
+      "imageCredit": "Image via Baptist News Global",
+      "imageAlt": "Screenshot_20261214-144700",
+      "edition": "main",
+      "articleType": "Opinion",
+      "readMinutes": 4,
+      "topics": [
+        "ukrainian",
+        "electricity",
+        "christmas",
+        "trauma",
+        "suffering"
+      ],
+      "location": "",
+      "stage": ""
+    },
     {
       "id": "191d3113ec0f7fb971811319",
       "title": "88 Senators Just Voted To Worsen America's Debt Crisis",
@@ -442,12 +504,12 @@
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-25T12:41:07.899260+00:00",
+    "lastAttemptAt": "2026-12-26T12:37:42.081489+00:00",
     "sourceCount": 68,
     "enabledSources": 13,
-    "failedSources": 3,
-    "activeArticles": 14,
-    "newToday": 0,
+    "failedSources": 2,
+    "activeArticles": 16,
+    "newToday": 2,
     "sources": [
       {
         "id": "propublica",
@@ -488,7 +550,7 @@
         "name": "The American Conservative",
         "feed": "https://www.theamericanconservative.com/feed/",
         "status": "ok",
-        "eligible": 9,
+        "eligible": 10,
         "attempted": 6,
         "verified": 6,
         "excluded": {}
@@ -520,10 +582,12 @@
         "name": "The Conversation (US)",
         "feed": "https://theconversation.com/us/articles.atom",
         "status": "ok",
-        "eligible": 48,
+        "eligible": 44,
         "attempted": 6,
         "verified": 6,
-        "excluded": {}
+        "excluded": {
+          "outside publication window": 4
+        }
       },
       {
         "id": "capitol-news-illinois",
@@ -551,12 +615,12 @@
         "id": "baptist-news-global",
         "name": "Baptist News Global",
         "feed": "https://baptistnews.com/feed/",
-        "status": "source unavailable",
-        "eligible": 0,
-        "attempted": 0,
-        "verified": 0,
+        "status": "ok",
+        "eligible": 10,
+        "attempted": 6,
+        "verified": 2,
         "excluded": {
-          "HTTP 403": 1
+          "substantive public article not established": 4
         }
       },
       {
@@ -594,9 +658,7 @@
         }
       }
     ],
-    "withdrawn": {
-      "HTTP 403": 2
-    },
+    "withdrawn": {},
     "unconfirmedActive": {},
     "status": "ok"
   }

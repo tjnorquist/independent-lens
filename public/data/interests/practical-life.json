@@ -1,8 +1,8 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-25T12:45:18.726504+00:00",
-  "editionDate": "2026-12-25",
+  "updatedAt": "2026-12-26T12:41:37.310418+00:00",
+  "editionDate": "2026-12-26",
   "reflection": null,
   "articles": [
     {
@@ -256,7 +256,7 @@
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-25T12:45:18.726504+00:00",
+    "lastAttemptAt": "2026-12-26T12:41:37.310418+00:00",
     "sourceCount": 13,
     "enabledSources": 12,
     "failedSources": 3,
@@ -350,11 +350,11 @@
         "name": "Family Handyman",
         "feed": "https://www.familyhandyman.com/feed/",
         "status": "ok",
-        "eligible": 14,
+        "eligible": 12,
         "attempted": 6,
         "verified": 6,
         "excluded": {
-          "outside publication window": 14
+          "outside publication window": 16
         }
       },
       {
@@ -394,12 +394,12 @@
         "name": "Atlas Obscura",
         "feed": "https://www.atlasobscura.com/feeds/latest",
         "status": "ok",
-        "eligible": 20,
+        "eligible": 19,
         "attempted": 6,
         "verified": 0,
         "excluded": {
           "publisher flags restricted full text": 6,
-          "outside publication window": 7
+          "outside publication window": 8
         }
       }
     ],

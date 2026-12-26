@@ -1,8 +1,8 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "updatedAt": "2026-12-25T12:43:47.555683+00:00",
-  "editionDate": "2026-12-25",
+  "updatedAt": "2026-12-26T12:40:01.988300+00:00",
+  "editionDate": "2026-12-26",
   "reflection": null,
   "articles": [
     {
@@ -380,24 +380,24 @@
   ],
   "health": {
     "mode": "online",
-    "lastAttemptAt": "2026-12-25T12:43:47.555683+00:00",
+    "lastAttemptAt": "2026-12-26T12:40:01.988300+00:00",
     "sourceCount": 17,
     "enabledSources": 15,
     "failedSources": 4,
     "activeArticles": 12,
-    "newToday": 2,
+    "newToday": 0,
     "sources": [
       {
         "id": "reasons-to-be-cheerful",
         "name": "Reasons to be Cheerful",
         "feed": "https://reasonstobecheerful.world/feed/",
         "status": "ok",
-        "eligible": 4,
-        "attempted": 4,
-        "verified": 3,
+        "eligible": 3,
+        "attempted": 3,
+        "verified": 2,
         "excluded": {
           "substantive public article not established": 1,
-          "outside publication window": 4
+          "outside publication window": 5
         }
       },
       {
@@ -441,7 +441,7 @@
         "name": "Good News Network",
         "feed": "https://www.goodnewsnetwork.org/feed/",
         "status": "ok",
-        "eligible": 50,
+        "eligible": 48,
         "attempted": 6,
         "verified": 6,
         "excluded": {}
@@ -473,11 +473,11 @@
         "name": "Cleveland Clinic Health Essentials",
         "feed": "https://health.clevelandclinic.org/feed.xml",
         "status": "ok",
-        "eligible": 23,
+        "eligible": 20,
         "attempted": 6,
         "verified": 6,
         "excluded": {
-          "outside publication window": 25
+          "outside publication window": 28
         }
       },
       {
@@ -485,11 +485,11 @@
         "name": "Greater Good Science Center",
         "feed": "https://greatergood.berkeley.edu/site/rss/articles",
         "status": "ok",
-        "eligible": 4,
-        "attempted": 4,
-        "verified": 4,
+        "eligible": 3,
+        "attempted": 3,
+        "verified": 3,
         "excluded": {
-          "outside publication window": 44
+          "outside publication window": 45
         }
       },
       {
